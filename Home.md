@@ -8,13 +8,39 @@ The process is currently under discussion.
 
 ## Use Cases
 
-Use cases help drive the development of the PMIx API. Below is a list of use cases that the PMIx community uses for this purpose.
+Use cases help drive the development of the PMIx API.
+To propose a new Use Case please file an Issue for discussion.
 
-Please create a new wiki page to describe each use case.
+Below is a list of use cases that the PMIx community uses for this purpose.
 
 * ...
 
-## Meeting Notes
+## References
+
+* Mailing list(s):
+   * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
+* Prior RFC process:
+   * https://github.com/pmix/RFCs
+* Implementations:
+   * PMIx Reference Implementation (PRI):
+      * Website: https://pmix.org/
+      * Reference implementation: https://github.com/pmix/pmix
+      * Paper: https://doi.org/10.1016/j.parco.2018.08.002
+      * Mailing List: https://groups.google.com/forum/#!forum/pmix
+   * PMI-1 / PMI-2
+      * Wiki: https://wiki.mpich.org/mpich/index.php/PMI_v2_API
+         * https://wiki.mpich.org/mpich/index.php/PMI_v2_Wire_Protocol
+      * Paper: http://www.mcs.anl.gov/~thakur/papers/pmi2.pdf
+      * Flux spec: https://github.com/flux-framework/rfc/blob/master/spec_13.adoc
+
+
+## Meeting Information
+
+PMIx Standard Meeting:
+  * https://www.open-mpi.org/pmix-std-recaptcha/
+  * Friday’s 11am US Eastern / 8am US Pacific
+
+Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
