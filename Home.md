@@ -13,7 +13,7 @@ To propose a new Use Case please file an Issue for discussion.
 
 Below is a list of use cases that the PMIx community uses for this purpose.
 
-* ...
+* [Issue #191](https://github.com/pmix/pmix-standard/issues/191) : Business Card Exchange for Process-to-Process Wire-up
 
 ## References
 
