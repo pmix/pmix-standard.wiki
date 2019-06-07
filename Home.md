@@ -44,6 +44,7 @@ Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2019-06-07|Meeting-2019-06-07]] Meeting
   * [[2019-05-31|Meeting-2019-05-31]] Meeting
   * [[2019-05-24|Meeting-2019-05-24]] Meeting
   * [[2019-05-17|Meeting-2019-05-17]] Meeting
