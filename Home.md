@@ -8,12 +8,14 @@ The process is currently under discussion.
 
 ## Use Cases
 
-Use cases help drive the development of the PMIx API.
-To propose a new Use Case please file an Issue for discussion.
-
-Below is a list of use cases that the PMIx community uses for this purpose.
+Use cases help drive the development of the PMIx API. Below is a list of use cases that the PMIx community has defined so far.
 
 * [Issue #191](https://github.com/pmix/pmix-standard/issues/191) : Business Card Exchange for Process-to-Process Wire-up
+
+Note that this list is not yet comprehensive in its coverage of PMIx use cases. Please see the prior [RFCs](https://github.com/pmix/rfcs) and [papers](https://pmix.org/publications/) for more examples.
+
+To propose a new Use Case please file an Issue for discussion and select the "Use Case" Template.
+You do not need to know the specific PMIx interfaces that might apply to your use case to open an issue for discussion. A general overview of the use case and it's needs is enough to get the conversation going. The PMIx community can help identify existing interfaces/attributes that can be used, and collaborate with you on new interfaces/attributes, where necessary.
 
 ## References
 
@@ -44,6 +46,7 @@ Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2019-06-14|Meeting-2019-06-14]] Meeting
   * [[2019-06-07|Meeting-2019-06-07]] Meeting
   * [[2019-05-31|Meeting-2019-05-31]] Meeting
   * [[2019-05-24|Meeting-2019-05-24]] Meeting
