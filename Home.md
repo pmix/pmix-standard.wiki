@@ -38,11 +38,11 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 
 ## Meeting Information
 
-PMIx Standard Meeting:
-  * https://www.open-mpi.org/pmix-std-recaptcha/
+Weekly PMIx Standard Meeting:
+  * https://recaptcha.open-mpi.org/pmix-std-recaptcha/
   * Friday’s 11am US Eastern / 8am US Pacific
 
-Meeting Notes
+Weekly Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
@@ -69,3 +69,6 @@ Meeting Notes
 * 2018 Meetings
   * [[2018-06-06|Meeting-2018-06-06]] Meeting
   * [[2018-05-09|Meeting-2018-05-09]] Meeting
+
+PMIx Administrative Steering Committee (ASC) Quarterly Meetings
+ * [[2019 - Q4|ASC-Q4-2019-Meeting]] Meeting
