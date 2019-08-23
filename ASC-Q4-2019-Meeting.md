@@ -17,6 +17,10 @@ The Q4 2019 PMIx Standard Administrative Steering Committee (ASC) Meeting will b
  * Overview of the scope of the PMIx Standard v5
  * Call for ASC Membership
  * Electing a Co-Chair (even-year)
- * Electing a Secretary
+ * Electing Secretaries (odd-year, even-year)
  * Electing a Release Manager for PMIx Standard v5
+ * Governance PRs up for a vote:
+   * https://github.com/pmix/governance/pull/4
+ * PMIx Standard PRs up for a vote:
+   * (None at this time)
  * Readings from working groups
