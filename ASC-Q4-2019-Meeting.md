@@ -23,4 +23,5 @@ The Q4 2019 PMIx Standard Administrative Steering Committee (ASC) Meeting will b
    * https://github.com/pmix/governance/pull/4
  * PMIx Standard PRs up for a vote:
    * (None at this time)
+ * Discuss "ASC Operating Procedures" (text pending, will be posted soon)
  * Readings from working groups
