@@ -26,4 +26,7 @@ The Q4 2019 PMIx Standard Administrative Steering Committee (ASC) Meeting will b
  * Set dates for 2020 quarterly meetings
  * Discuss "ASC Operating Procedures"
    * https://github.com/pmix/governance/issues/6
- * Readings from working groups
+ * Working Group Presentations
+   * Implementation agnostic document Working Group
+   * Slicing/Grouping of functionality Working Group
+ * Open call for new Working Groups
