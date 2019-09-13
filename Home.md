@@ -46,6 +46,7 @@ Weekly Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2019-09-13|Meeting-2019-09-13]] Meeting
   * [[2019-09-06|Meeting-2019-09-06]] Meeting
   * 2019-08-30 : No meeting
   * [[2019-08-23|Meeting-2019-08-23]] Meeting
