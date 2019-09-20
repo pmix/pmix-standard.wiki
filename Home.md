@@ -11,6 +11,7 @@ The process is currently under discussion.
 Use cases help drive the development of the PMIx API. Below is a list of use cases that the PMIx community has defined so far.
 
 * [Issue #191](https://github.com/pmix/pmix-standard/issues/191) : Business Card Exchange for Process-to-Process Wire-up
+* [Issue #216](https://github.com/pmix/pmix-standard/issues/216) : Debugging with Parallel Debuggers
 
 Note that this list is not yet comprehensive in its coverage of PMIx use cases. Please see the prior [RFCs](https://github.com/pmix/rfcs) and [papers](https://pmix.org/publications/) for more examples.
 
