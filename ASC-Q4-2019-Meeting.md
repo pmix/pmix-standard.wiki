@@ -11,7 +11,7 @@ The Q4 2019 PMIx Standard Administrative Steering Committee (ASC) Meeting will b
 ## Quick Links
  * Governance Document [[PDF](https://pmix.org/wp-content/uploads/2019/08/pmix-governance.pdf)] [[GitHub Repo](https://github.com/pmix/governance)]
 
-## Agenda (timeline under development)
+## Agenda (timeline in chart below)
  * Overview of the PMIx Standard and the role of the ASC
  * Review PMIx Standard meeting logistics and governance rules
  * Overview of the scope of the PMIx Standard v5
@@ -43,3 +43,33 @@ The Q4 2019 PMIx Standard Administrative Steering Committee (ASC) Meeting will b
  * Discussion: Friday PMIx Standard meetings
    - Frequency of meetings, do we need to move the meeting to a different day/time, and content/purpose/goals.
  * Discussion: Adding ASC standing agenda item for technical presentations.
+
+### Agenda Timeline (Draft - times will be finalized by Oct. 1, 2019)
+
+We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
+
+All times in US Central.
+
+| Start | End   | Topic                                                                                                                 |
+|-------|-------|-----------------------------------------------------------------------------------------------------------------------|
+| 11:00 | 11:05 | Gathering                                                                                                             |
+| 11:05 | 11:45 | Overview of the PMIx Standard and the role of the ASC<br> Review PMIx Standard meeting logistics and governance rules |
+| 11:45 | 12:00 | Overview of the scope of the PMIx Standard v5                                                                         |
+| 12:00 | 12:15 | Call for ASC Membership                                                                                               |
+| 12:15 | 12:45 | Elections                                                                                                             |
+|       |       | * Co-Chair (even-year) 2020-2022                                                                                      |
+|       |       | * Secretary (odd-year) 2019-2021                                                                                      |
+|       |       | * Secretary(even-year) 2020-2022                                                                                      |
+|       |       | * Release Manager for PMIx Standard v5                                                                                |
+| 12:45 | 1:00  | Discuss "ASC Operating Procedures"<br>https://github.com/pmix/governance/issues/6                                        |
+| 1:15  | 1:30  | Governance PRs up for a vote:                                                                                         |
+|       |       | * https://github.com/pmix/governance/pull/4                                                                           |
+|       |       | * https://github.com/pmix/governance/pull/7                                                                           |
+| 1:30  | 1:45  | __**(break)**__                                                                                                       |
+| 1:45  | 2:00  | Set dates for 2020 quarterly meetings                                                                                 |
+| 2:00  | 3:00  | Working Group: Implementation agnostic document                                                                       |
+| 3:00  | 4:00  | Working Group: Slicing/Grouping of functionality                                                                      |
+| 4:00  | (end) | Discussion Items:                                                                                                     |
+|       |       | * Open call for new Working Groups                                                                                    |
+|       |       | * Discussion: Friday PMIx Standard meetings                                                                           |
+|       |       | * Discussion: Adding ASC standing agenda item for technical presentations |
