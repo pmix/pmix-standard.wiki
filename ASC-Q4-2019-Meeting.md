@@ -2,7 +2,7 @@
 
  * **Date**: October 17, 2019
  * **Time**: 11 am - 5 pm US Central Time.
- * **Location**: Virtual Meeting. WebEx information will be posted closer to the date.
+ * **Location**: Virtual Meeting. WebEx information (bottom of the page): [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
 
 ## Overview
 
