@@ -55,6 +55,7 @@ All times in US Central. (Last Update: Oct. 15, 2019)
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
 | 11:00 am | 11:05 | Gathering                                                                                                             |
 | 11:05    | 11:45 | Overview of the PMIx Standard and the role of the ASC<br> Review PMIx Standard meeting logistics and governance rules |
+|          |       | * [Slides](files/2019-10-ASC/2019-10-ASC-Overview.pdf "Overview Slides PDF")                                                                                     |
 | 11:45    | 12:00 | Overview of the scope of the PMIx Standard v5                                                                         |
 | 12:00    | 12:15 | Call for ASC Membership                                                                                               |
 | 12:15    | 12:30 | __**(break)**__                                                                                                       |
