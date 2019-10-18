@@ -1,14 +1,59 @@
-Welcome to the PMIx Standard wiki!
+# Welcome to the PMIx Standard wiki!
+
+* Mailing list(s):
+   * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
 
 ## Standardization Process
 
-The process is currently under discussion.
+The PMIx standardization process is defined in the PMIx Governance document:
 
-* Reference: RFCs [Readme.md](https://github.com/pmix/RFCs/blob/master/README.md)
+ * Current version of the [The PMIx Standard Governance Rules](https://pmix.org/wp-content/uploads/2019/08/pmix-governance.pdf)
+ * [Governance Repo](https://github.com/pmix/governance)
+
+## Active Working Groups
+
+Below is a list of the active working groups along with links to more information about their meeting schedules.
+
+### Implementation Agnostic Document Working Group
+
+ > This working group is reviewing the PMIx standard and reworking the text that assumes or requires a specific implementation of the PMIx standard. The effort is designed to better enable multiple implementations of the PMIx standard to be explored. The group seeks to also better define a separation between the three dimensions of the standard interface namely: clients, tools, and servers.
+
+ * **Working Group Champion**: David Solt (IBM)
+ * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-impl-agnostic
+ * **Meeting**: Tuesday's at 9 am (Central)
+
+### Slicing/Grouping of functionality Working Group
+
+ > Given the size and structure of the PMIx standard document, it can be difficult to find the PMIx components necessary for a given use-case. The goal of this working group is to provide a mechanism for focusing on the aspects of the standard that are of interest to a particular user/use-case.
+
+ * **Working Group Champion**: Stephen Herbein (LLNL)
+ * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-func-slices
+ * **Meeting**: Wednesday's at 11 am (Central)
+
+### Dynamic Workflows Working Group
+
+ > Dynamic Workflow will focus on defining APIs/attributes by which dynamic applications can interact with the system management stack to request allocation changes, spawn and terminate processes, and other actions associated with workflow control. Initial efforts are expected to target Data Analytic (e.g., Spark) paradigms and then extend to look at typical AI (e.g., TensorFlow) operations. Some capability (e.g., PMIx_Allocate_resources and PMIx_Job_control) already exists, and so one of the WGs tasks will be to promote adoption and identify impedance mismatches between the dynamic workflow community and the existing PMIx definitions.
+
+ * **Working Group Champion**: Jai Dayal (Intel)
+ * **Mailing list**: TBD
+ * **Meeting**: TBD
+
+### Storage Working Group
+
+ > Storage will investigate APIs/attributes by which applications, schedulers, and other subsystems can interact with storage subsystems. This can include the parallel file system (e.g., Lustre and GPFS) and non-file-based storage (e.g., DAOS), as well as caching mechanisms (e.g., burst buffers and network-near NVRAM caches). Expected areas might include:
+        * Given a list of files and a uid/gid (or credential), return their accessibility status
+        * Queries on available storage, supported storage strategies, storage subsystem topology, etc.
+        * Delete, move files to specified locations
+        * Specify storage policy for a given job
+
+ * **Working Group Champion**: Shane Snyder (Argonne Nat. Lab.)
+ * **Mailing list**: TBD
+ * **Meeting**: TBD
+
 
 ## Use Cases
 
-Use cases help drive the development of the PMIx API. Below is a list of use cases that the PMIx community has defined so far.
+Use cases help to drive the development of the PMIx API. Below is a list of use cases that the PMIx community has defined thus far.
 
 * [Issue #191](https://github.com/pmix/pmix-standard/issues/191) : Business Card Exchange for Process-to-Process Wire-up
 * [Issue #216](https://github.com/pmix/pmix-standard/issues/216) : Debugging with Parallel Debuggers
@@ -16,34 +61,17 @@ Use cases help drive the development of the PMIx API. Below is a list of use cas
 Note that this list is not yet comprehensive in its coverage of PMIx use cases. Please see the prior [RFCs](https://github.com/pmix/rfcs) and [papers](https://pmix.org/publications/) for more examples.
 
 To propose a new Use Case please file an Issue for discussion and select the "Use Case" Template.
-You do not need to know the specific PMIx interfaces that might apply to your use case to open an issue for discussion. A general overview of the use case and it's needs is enough to get the conversation going. The PMIx community can help identify existing interfaces/attributes that can be used, and collaborate with you on new interfaces/attributes, where necessary.
+You do not need to know the specific PMIx interfaces that might apply to your use case to open an issue for discussion. A general overview of the use case and its needs is enough to get the conversation going. The PMIx community can help identify existing interfaces/attributes that can be used, and collaborate with you on new interfaces/attributes, where necessary.
 
-## References
-
-* Mailing list(s):
-   * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
-* Prior RFC process:
-   * https://github.com/pmix/RFCs
-* Implementations:
-   * PMIx Reference Implementation (PRI):
-      * Website: https://pmix.org/
-      * Reference implementation: https://github.com/pmix/pmix
-      * Paper: https://doi.org/10.1016/j.parco.2018.08.002
-      * Mailing List: https://groups.google.com/forum/#!forum/pmix
-   * PMI-1 / PMI-2
-      * Wiki: https://wiki.mpich.org/mpich/index.php/PMI_v2_API
-         * https://wiki.mpich.org/mpich/index.php/PMI_v2_Wire_Protocol
-      * Paper: http://www.mcs.anl.gov/~thakur/papers/pmi2.pdf
-      * Flux spec: https://github.com/flux-framework/rfc/blob/master/spec_13.adoc
 
 
 ## Meeting Information
 
-Weekly PMIx Standard Meeting:
+Monthly PMIx Standard Meeting:
   * https://recaptcha.open-mpi.org/pmix-std-recaptcha/
   * Friday’s 11am US Eastern / 8am US Pacific
 
-Weekly Meeting Notes
+### Regular Teleconfernce Meeting Notes
 
 * 2019 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
@@ -82,5 +110,23 @@ Weekly Meeting Notes
   * [[2018-06-06|Meeting-2018-06-06]] Meeting
   * [[2018-05-09|Meeting-2018-05-09]] Meeting
 
-PMIx Administrative Steering Committee (ASC) Quarterly Meetings
+### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
  * [[2019 - Q4|ASC-Q4-2019-Meeting]] Meeting
+
+## References
+
+* Mailing list(s):
+   * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
+* Prior RFC process:
+   * https://github.com/pmix/RFCs
+* Implementations:
+   * PMIx Reference Implementation (PRI):
+      * Website: https://pmix.org/
+      * Reference implementation: https://github.com/pmix/pmix
+      * Paper: https://doi.org/10.1016/j.parco.2018.08.002
+      * Mailing List: https://groups.google.com/forum/#!forum/pmix
+   * PMI-1 / PMI-2
+      * Wiki: https://wiki.mpich.org/mpich/index.php/PMI_v2_API
+         * https://wiki.mpich.org/mpich/index.php/PMI_v2_Wire_Protocol
+      * Paper: http://www.mcs.anl.gov/~thakur/papers/pmi2.pdf
+      * Flux spec: https://github.com/flux-framework/rfc/blob/master/spec_13.adoc
