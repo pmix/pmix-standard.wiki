@@ -73,6 +73,7 @@ All times in US Central. (Last Update: Oct. 15, 2019)
 |          |       | * https://github.com/pmix/governance/pull/4                                                                           |
 |          |       | * https://github.com/pmix/governance/pull/7                                                                           |
 | 3:00     | 4:00  | Working Group: Slicing/Grouping of functionality                                                                      |
+|          |       | * [Slides](files/2019-10-ASC/2019-Q4-ASC-Slices-WG.pdf "Slices Working Group Slides PDF")                                                                                     |
 | 4:00     | (end) | Discussion Items:                                                                                                     |
 |          |       | * Open call for new Working Groups                                                                                    |
 |          |       | * Discussion: Friday PMIx Standard meetings                                                                           |
