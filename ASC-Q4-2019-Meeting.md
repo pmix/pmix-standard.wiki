@@ -66,6 +66,7 @@ All times in US Central. (Last Update: Oct. 15, 2019)
 |          |       | * Release Manager for PMIx Standard v5                                                                                |
 | 12:45    | 1:45  | Working Group: Implementation agnostic document                                                                       |
 |          |       | * [Chapter 1](files/2019-10-ASC/pmix-standard-Chapter-1-WIP.pdf "Chapter 1 PDF") Current Draft                                                                                     |
+|          |       | * [Slides](files/2019-10-ASC/2019-Q4-IAWG-PMIX.pdf "IA Working Group Slides PDF")                                                                                     |
 | 1:45     | 2:15  | __**(break)**__                                                                                                       |
 | 2:15     | 2:30  | Set dates for 2020 quarterly meetings                                                                                 |
 | 2:30     | 2:45  | Discuss "ASC Operating Procedures"<br>https://github.com/pmix/governance/issues/6                                     |
