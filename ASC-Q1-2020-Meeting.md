@@ -32,6 +32,7 @@
    * https://github.com/pmix/pmix-standard/pull/192
  * Plenary discussion items
    * ASC meeting - 1 month announcement with 2 week window for changes
+     - https://github.com/pmix/governance/pull/11
    * Use case presentations
      - https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op
  * Working Group Presentations
@@ -76,6 +77,7 @@ All times in US Central. (Last Update: Jan. 9, 2020)
 |  1:00 pm |  1:30 | __**(break)**__
 |  1:30    |  2:30 | Plenary discussion items:
 |          |       |   * ASC meeting: 1 month agenda announcement followed by 2 week window for changes
+|          |       |     - https://github.com/pmix/governance/pull/11
 |          |       |   * Use case presentations: [link](https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op)
 |          |       |     - Business Card Exchange
 |          |       |     - Tools and Debuggers
