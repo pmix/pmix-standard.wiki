@@ -76,15 +76,18 @@ All times in US Central. (Last Update: Jan. 9, 2020)
 |  1:00 pm |  1:30 | __**(break)**__
 |  1:30    |  2:30 | Plenary discussion items:
 |          |       |   * ASC meeting: 1 month agenda announcement followed by 2 week window for changes
-|          |       |   * Use case presentations:
-|          |       |     - https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op
-|  2:30    |  2:45 | WG: Client Separation / Implementation Agnostic Document
-|  2:45    |  3:00 | WG: Slicing/Grouping of functionality
-|  3:00    |  3:15 | WG: Dynamic Workflows
-|  3:15    |  3:30 | WG: Storage
-|  3:30    |  3:35 | Open call for new Working Groups 
+|          |       |   * Use case presentations: [link](https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op)
+|          |       |     - Business Card Exchange
+|          |       |     - Tools and Debuggers
+|          |       |     - Hybrid Programming Models
+|  2:30    |  3:35 | **Working Group Updates:**
+|          |       |  * WG: Client Separation / Implementation Agnostic Document
+|          |       |  * WG: Slicing/Grouping of functionality
+|          |       |  * WG: Dynamic Workflows
+|          |       |  * WG: Storage
+|          |       |  * Open call for new Working Groups 
 |  3:35    |  3:45 |  __**(break)**__
-|          |       | Technical Presentations:
+|          |       | **Technical Presentations:**
 |  3:45    |  4:00 |  * Artem Polyakov (Mellanox) : `PMIx_Get` optimizations [link](https://doi.org/10.1145/3343211.3343220)
 |  4:00    |  4:15 |  * Aurelien Bouteiller (UTK) : Runtime level failure detection and propagation [link](https://doi.org/10.1145/3343211.3343225)
 |  4:15    |  4:30 |  * Geoffroy Vallee : On-node resource manager for containerized HPC workloads [link](https://www.canopie-hpc.org/wp-content/uploads/2019/12/PMIx-Canopie-HPC-2019.pdf)
