@@ -56,7 +56,7 @@
 
 We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
 
-All times in US Central. (Last Update: Jan. 9, 2020)
+All times in US Central. (Last Update: Jan. 10, 2020)
 
 | Start    | End   | Topic                                                                                                                 |
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@ All times in US Central. (Last Update: Jan. 9, 2020)
 |          |       |     * https://github.com/pmix/governance/pull/4
 |          |       |     * https://github.com/pmix/governance/pull/7
 | 11:45    |  1:00 | PMIx Standard Reading:
-|          |       |  * Chapter 1 Modifications: [pdf](files/2020-01-ASC/2020-01-WG-Reading-Chapter-1.pdf "Chapter 1 PDF") https://github.com/pmix/pmix-standard/pull/192
+|          |       |  * Chapter 1 Modifications: [[PDF](files/2020-01-ASC/2020-01-WG-Reading-Chapter-1.pdf "Chapter 1 PDF")] https://github.com/pmix/pmix-standard/pull/192
 |  1:00 pm |  1:30 | __**(break)**__
 |  1:30    |  2:30 | Plenary discussion items:
 |          |       |   * ASC meeting: 1 month agenda announcement followed by 2 week window for changes
