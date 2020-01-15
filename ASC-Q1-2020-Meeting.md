@@ -43,7 +43,7 @@
  * Technical presentations
    * Artem Polyakov (Mellanox) : `PMIx_Get` optimizations [link](https://doi.org/10.1145/3343211.3343220)
    * Aurelien Bouteiller (UTK) : Runtime level failure detection and propagation [link](https://doi.org/10.1145/3343211.3343225)
-   * Geoffroy Vallee : On-node resource manager for containerized HPC workloads [link](https://www.canopie-hpc.org/wp-content/uploads/2019/12/PMIx-Canopie-HPC-2019.pdf)
+   * Geoffroy Vallee : On-node resource manager for containerized HPC workloads [link](http://www.canopie-hpc.org/wp-content/uploads/2019/12/PMIx-Canopie-HPC-2019.pdf)
    * Artem Polyakov (Mellanox) : Modified Bruck Collective for `PMIx_Fence` [link](https://doi.org/10.1145/3343211.3343220)
      - May push to ASC Q2'2020
  * Use case presentations
