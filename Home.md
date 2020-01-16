@@ -14,6 +14,8 @@ The PMIx standardization process is defined in the PMIx Governance document:
 
 Below is a list of the active working groups along with links to more information about their meeting schedules.
 
+The teleconference information is shared via a private link. Contact someone in the working group for the current link.
+
 ### Implementation Agnostic Document Working Group
 
  > This working group is reviewing the PMIx standard and reworking the text that assumes or requires a specific implementation of the PMIx standard. The effort is designed to better enable multiple implementations of the PMIx standard to be explored. The group seeks to also better define a separation between the three dimensions of the standard interface namely: clients, tools, and servers.
@@ -36,7 +38,7 @@ Below is a list of the active working groups along with links to more informatio
 
  * **Working Group Champion**: Jai Dayal (Intel)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
- * **Meeting**: TBD
+ * **Meeting**: Friday's at 1 pm (Central)
 
 ### Storage Working Group
 
@@ -48,7 +50,7 @@ Below is a list of the active working groups along with links to more informatio
 
  * **Working Group Champion**: Shane Snyder (Argonne Nat. Lab.)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-storage
- * **Meeting**: TBD
+ * **Meeting**: Monday's at 3 pm (Central)
 
 
 ## Use Cases
