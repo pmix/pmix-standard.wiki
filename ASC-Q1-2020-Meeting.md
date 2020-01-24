@@ -61,6 +61,7 @@ All times in US Central. (Last Update: Jan. 10, 2020)
 | Start    | End   | Topic                                                                                                                 |
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
 | 11:00 am | 11:05 | Gathering                                                                                                             |
+|          |       | * [Slides](files/2020-01-ASC/2020-01-ASC-Meeting.pdf "Meeting Slides PDF")                                                                                     |
 | 11:05    | 11:15 | 2020 Quarterly Meetings
 | 11:15    | 11:25 | Outreach in 2020
 | 11:25    | 11:30 | PMIx 4.0 release timeline
