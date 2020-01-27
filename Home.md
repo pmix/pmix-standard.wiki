@@ -7,7 +7,7 @@
 
 The PMIx standardization process is defined in the PMIx Governance document:
 
- * Current version of the [The PMIx Standard Governance Rules](https://pmix.org/wp-content/uploads/2019/08/pmix-governance.pdf)
+ * Current version of the [The PMIx Standard Governance Rules](https://pmix.org/wp-content/uploads/2020/01/pmix_governance-2020-01-27.pdf)
  * [Governance Repo](https://github.com/pmix/governance)
 
 ## Active Working Groups
