@@ -300,14 +300,14 @@ All times in US Central. (Last Update: Jan. 10, 2020)
       * JoshH: Comment about removing use of “job-steps” (pg. 15, line 27)
       * Kathryn: Looks like some terms, e.g., Work Load Manager (WLM), need to make sure to be consistent with usage between Ch1 & Ch2.
    * Slicing/Grouping of functionality Working Group
-      * Stephen: [See slides on Functionality Slices](https://drive.google.com/open?id=1R0xPzRvDtx3jfnQQk5Z85x1SU1xjhRU-)
+      * Stephen: [See slides on Functionality Slices WG](https://drive.google.com/open?id=1R0xPzRvDtx3jfnQQk5Z85x1SU1xjhRU-)
    * Dynamic Workflows Working Group
       * Jai: See slides on Dynamic Workflows
       * How PMIx can support applications w/ non-static environments 
       * Focused on what it means to be “dynamic” (e.g., elastic, reconfigurable)
       * See slides for how to join working-group
    * Storage Working Group
-      * Shane: See slides on Storage WG
+      * Shane: [See slides on Storage WG](https://drive.google.com/open?id=1xRsm6JcoXN9ePmM_XlAJX8FWtvsgU9BP)
       * Targeting few items to start: Orchestrating data movement across storage tiers, PMIx event notification use w/ storage systems
       * See slides for meeting details
 * Use case presentations
