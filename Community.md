@@ -19,12 +19,12 @@ Current community members include (in no particular order):
 <div  align="center">
 <table>
  <tr>
-  <td>Intel (Ralph Castain)*</td>
+  <td>Intel (Ralph Castain)</td>
   <td>IBM (Josh Hursey)**</td>
   <td>Mellanox (Artem Polyakov)</td>
  </tr>
  <tr>
-    <td>LLNL (Kathryn Mohror, Stephen Herbein)</td>
+    <td>LLNL (Kathryn Mohror*, Stephen Herbein)</td>
     <td>LANL (Howard Pritchard)</td>
     <td>ORNL (Thomas Naughton)</td>
  </tr>
