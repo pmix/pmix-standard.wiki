@@ -35,8 +35,7 @@ Current community members include (in no particular order):
 </tr>
 <tr>
     <td>Altair (Mike Karo)</td>
-    <td>RogueWave (John DelSignore)</td>
-    <td>Sylabs (Geoffroy Vallee)</td>
+    <td>Perforce (John DelSignore)</td>
 </tr>
 </table>
 </div>
