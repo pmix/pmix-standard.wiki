@@ -31,7 +31,7 @@ Current community members include (in no particular order):
  <tr>
     <td>Stony Brook Univ (Anthony Curtis)</td>
     <td>UnivTenn-Knoxville (Aurelien Bouteiller)</td>
-    <td>ARM (Dirk Schubert)</td>
+    <td>ARM (Dirk Schubert, Geoffroy Vallee)</td>
 </tr>
 <tr>
     <td>Altair (Mike Karo)</td>
