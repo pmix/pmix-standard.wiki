@@ -11,6 +11,7 @@
 
 ## Agenda (timeline in chart below)
  * Discuss 2020 quarterly meetings
+   - Reminder of quarterly meeting dates
    - Discussion of Q4 face-to-face meeting logistics
  * Outreach in 2020
  * PMIx 4.0 release timeline
