@@ -13,9 +13,10 @@
  * Discuss 2020 quarterly meetings
    - Reminder of quarterly meeting dates
    - Discussion of Q4 face-to-face meeting logistics
- * Outreach in 2020
  * PMIx 4.0 release timeline
  * Call for new ASC Members
+ * Vote on new ASC members
+   - LANL
  * Roll call for attendance/vote
    - Review voting eligibility
  * Governance PRs up for a vote:
