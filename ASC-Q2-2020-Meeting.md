@@ -56,6 +56,21 @@ We will try to keep to this timeline as best as we can. However, discussion item
 
 All times in US Central. (Last Update: March 19, 2020)
 
-| Start    | End   | Topic                                                                                                                 |
+|Start   | End   | Topic  |
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| 11:00 am | 11:05 | Gathering                        
+| 11:00 am  | 11:05   | Gathering  |
+| 11:05 am  | 11:15  |  Discuss Quarterlies   |
+| 11:15 am  | 11:25  |  PMIx 4.0 Release Timeline |
+| 11:25 am  | 11:35  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
+| 11:35 am  | 11:45  |  Governance PR Votes |
+| 11:45 am  | 12:00 |  Standard PR Votes |
+| 12:00 pm  | 12:45  |  Standard PR Readings |
+| 12:45 pm  | 1:15  |  Break |
+| 1:15 pm  |  1:45 |  Plenary: Chapter 3 Error Codes |
+| 1:45 pm  | 2:30  |  Plenary: Use Cases |           
+| 2:30 pm  | 3:30  |  Working Group Updates |
+| 3:30 pm   | 3:35  |  Open Call for New Working Groups |
+| 3:35 pm  | 3:45  |  Break |
+| 3:45 pm  | 4:30  |  Technical Presentations |
+| 4:30 pm  | 5:00  |  Additional Discussion Items |
+         
