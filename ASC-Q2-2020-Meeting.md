@@ -54,6 +54,8 @@
 
 We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
 
+**We will start roll call promptly at 11:25 am.**
+
 All times in US Central. (Last Update: March 19, 2020)
 
 |Start   | End   | Topic  |
