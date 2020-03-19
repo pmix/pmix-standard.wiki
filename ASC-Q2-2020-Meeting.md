@@ -10,7 +10,7 @@
  * Governance Document [[PDF](https://pmix.org/wp-content/uploads/2019/08/pmix-governance.pdf)] [[GitHub Repo](https://github.com/pmix/governance)]
 
 ## Agenda (timeline in chart below)
- * Set dates for 2020 quarterly meetings
+ * Discuss 2020 quarterly meetings
    - Discussion of Q4 face-to-face meeting logistics
  * Outreach in 2020
  * PMIx 4.0 release timeline
