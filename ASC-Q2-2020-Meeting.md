@@ -18,6 +18,9 @@
  * Roll call for attendance/vote
    - Review voting eligibility
  * Governance PRs up for a vote:
+   * Reading and First Vote
+     * https://github.com/pmix/governance/pull/11
+        - Adjust ASC quarterly meeting agenda finalization
    * Reading and Second Vote
      * https://github.com/pmix/governance/pull/10
        - A fast track for administrative and minor typo changes
