@@ -27,12 +27,15 @@
      * https://github.com/pmix/governance/pull/10
        - A fast track for administrative and minor typo changes
  * PMIx Standard PRs up for a vote:
-   * (None at this time)
- * PMIx Standard PRs up for a Reading:
+   * First Vote
+       - https://github.com/pmix/pmix-standard/pull/192
+ * PMIx Standard PRs up for a Reading
+   * Reading of Chapter 2 changes from Implementation Agnostic Working Group
+     - https://github.com/pmix/pmix-standard/pull/235 
  * Plenary discussion items
-   * ASC meeting - 1 month announcement with 2 week window for changes
-     - https://github.com/pmix/governance/pull/11
-   * Use case presentations
+   * Implementation Agnostic Document Working Group
+     - Overview of issues with error codes in standard
+   * Slicing/Grouping Working Group Use case presentations
      - https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
