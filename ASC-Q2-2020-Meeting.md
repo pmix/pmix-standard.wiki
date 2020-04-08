@@ -31,7 +31,7 @@
        - https://github.com/pmix/pmix-standard/pull/192
  * PMIx Standard PRs up for a Reading
    * Reading of Chapter 2 changes from Implementation Agnostic Working Group
-     - https://github.com/pmix/pmix-standard/pull/235 
+     - https://github.com/pmix/pmix-standard/pull/235
  * Plenary discussion items
    * Implementation Agnostic Document Working Group
      - Overview of issues with error codes in standard
@@ -43,7 +43,6 @@
    * Dynamic Workflows Working Group
    * Storage Working Group
  * Technical presentations
-
  * Use case presentations
    * (None at this time)
  * Open call for new Working Groups
@@ -61,20 +60,31 @@ All times in US Central. (Last Update: March 19, 2020)
 |Start   | End   | Topic  |
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
-| 11:05 am  | 11:15  |  Discuss Quarterlies   |
+| 11:05 am  | 11:15  |  Discuss Quarterly Meetings  |
 | 11:15 am  | 11:25  |  PMIx 4.0 Release Update |
 | 11:25 am  | 11:35  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
+|           |        |  - Roll call
+|           |        |  - Vote on New ASC Member: LANL |
+|           |        |  - Call for New ASC Members
 | 11:35 am  | 11:45  |  Governance PR Votes |
+|           |        |  - Reading and First vote: https://github.com/pmix/governance/pull/11
+|           |        |  - Second vote: https://github.com/pmix/governance/pull/10
 | 11:45 am  | 12:00  |  Standard PR Votes |
+|           |        |  - First vote: https://github.com/pmix/pmix-standard/pull/192
 | 12:00 pm  | 12:45  |  Standard PR Readings |
+|           |        |  - https://github.com/pmix/pmix-standard/pull/235
 | 12:45 pm  |  1:15  |  _**Break**_ |
 |  1:15 pm  |  1:45  |  Plenary: Chapter 3 Error Codes |
-|  1:45 pm  |  2:30  |  Plenary: Use Cases |           
+|  1:45 pm  |  2:30  |  Plenary: Use Cases |  
+|           |        |  - https://drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op
 |  2:30 pm  |  3:30  |  Working Group Updates |
+|           |        |  - Client Separation / Implementation Agnostic Document Working Group
+|           |        |  - Slicing/Grouping of functionality Working Group
+|           |        |  - Dynamic Workflows Working Group
+|           |        |  - Storage Working Group
 |  3:30 pm  |  3:35  |  Open Call for New Working Groups |
 |  3:35 pm  |  3:45  |  _**Break**_ |
 |  3:45 pm  |  4:30  |  Technical Presentations |
 |           |        |  - Artem Polyakov (Mellanox) "The Optimizations Of PMIx Inter-Node Exchanges" |
 |           |        |  - Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics" |
 |  4:30 pm  |  5:00  |  Additional Discussion Items |
-         
