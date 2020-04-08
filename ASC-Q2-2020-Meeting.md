@@ -13,7 +13,7 @@
  * Discuss 2020 quarterly meetings
    - Reminder of quarterly meeting dates
    - Discussion of Q4 face-to-face meeting logistics
- * PMIx 4.0 release timeline
+ * PMIx 4.0 release update
  * Call for new ASC Members
  * Vote on new ASC members
    - LANL
@@ -62,7 +62,7 @@ All times in US Central. (Last Update: March 19, 2020)
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
 | 11:05 am  | 11:15  |  Discuss Quarterlies   |
-| 11:15 am  | 11:25  |  PMIx 4.0 Release Timeline |
+| 11:15 am  | 11:25  |  PMIx 4.0 Release Update |
 | 11:25 am  | 11:35  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 | 11:35 am  | 11:45  |  Governance PR Votes |
 | 11:45 am  | 12:00  |  Standard PR Votes |
