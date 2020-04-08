@@ -75,5 +75,6 @@ All times in US Central. (Last Update: March 19, 2020)
 |  3:35 pm  |  3:45  |  _**Break**_ |
 |  3:45 pm  |  4:30  |  Technical Presentations |
 |           |        |  - Artem Polyakov (Mellanox) "The Optimizations Of PMIx Inter-Node Exchanges" |
+|           |        |  - Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics" |
 |  4:30 pm  |  5:00  |  Additional Discussion Items |
          
