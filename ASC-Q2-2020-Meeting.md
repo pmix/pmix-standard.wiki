@@ -157,6 +157,7 @@ All times in US Central. (Last Update: March 19, 2020)
 * PMIx Standard PRs up for a vote:
    * First Vote
       * pmix/pmix-standard/pull/192
+   * Link to the slides and PDF that Dave presented: https://drive.google.com/open?id=1gp_1fH6Wl8TAzPGwXqGUhVoAr0KmWJpx
    * Aurelien: comment about how the PMIx server APIs aren’t required and an SMS may choose to completely implement/embed the PMIx server interfaces directly
    * Aurelien: PRI acronym is used but not first defined
       * Dave: that section has been removed so that PRI is no longer mentioned (it’s in the negative part of the diff on Github)
@@ -164,6 +165,7 @@ All times in US Central. (Last Update: March 19, 2020)
 * PMIx Standard PRs up for a Reading
    * Reading of Chapter 2 changes from Implementation Agnostic Working Group
       * pmix/pmix-standard/pull/235
+   * * Link to the slides and PDF that Dave presented: https://drive.google.com/open?id=1gp_1fH6Wl8TAzPGwXqGUhVoAr0KmWJpx
    * “Numerical location” is an odd phrase, recommended changing to “ordinal”
    * Aurelien: Is the term Session not italicized for a specific reason (in the workflow definition)?
       * Dave: The diff macro removes formatting, so we need to confirm that it is italicized in the regular text (without a diff)
@@ -171,6 +173,7 @@ All times in US Central. (Last Update: March 19, 2020)
    * Josh: note that this first PR just changes existing verbiage/definitions without adding any.  Second PR will introduce new terminology
 * Plenary discussion items
    * Implementation Agnostic Document Working Group
+      * Link to the slides and PDF that Dave presented: https://drive.google.com/open?id=1gp_1fH6Wl8TAzPGwXqGUhVoAr0KmWJpx
       * Overview of issues with error codes in standard
       * Stems from work on client separation / API working group efforts (see also slides)
       * Breakdown of different error types by “categories”
