@@ -244,7 +244,7 @@ All times in US Central. (Last Update: March 19, 2020)
          * drive.google.com/drive/folders/1eN7aBxyzPD0a_GJFq1KH2ZHpoONj76op
    * Dynamic Workflows Working Group
       * Jai: Initially looking at some implementation drivers.  There was some effort to use Spark (Intel) + PMIx, but that’s be delayed.  Will be picking up new customer with mOS (Intel) for using PMIx.  Maybe mOS can leverage PMIx for launch strings/attributes (pinning, etc.)  Also, Josh working on Kubernetes (IBM) + PMIx
-      * TODO: add URL to slides
+      * [Link to Slides](https://drive.google.com/open?id=1_F9_7hM_RpchO-422cCnC7u5vb_lFXOp)
       * Looking at various science workflows and runtimes/workflow managers, e.g., Radical Pilot, Swift-T, Spark, Kubernetes
       * New functionality to add to standard: 
          * GPUs - many users hardcode GPU selection, but would be good to have GPUs in the spec would help workflow managers to avoid having to resort to hardcodes.   Common GPU affinity options: Auto, Specific-Devices, NUMA/Socket, etc.
@@ -263,7 +263,7 @@ All times in US Central. (Last Update: March 19, 2020)
       * Ralph - might want to add another attribute to know what type of accelerator you have in this more general form, e.g., is that a GPU or FPGA, etc.
    * Storage Working Group
       * Shane: Brief overview - extend PMIX to support interaction of apps, tools, and RMs with storage hierarchies
-      * TODO: Add URL to slides
+      * [Link to Slides](https://docs.google.com/presentation/d/1-ijKqgxcg-WaM38VMtE20kQYGet4aRyCB2xvLvMhz5c/edit?usp=sharing)
       * Decided to focus effort on integrating the following storage-related functionality
          * A. Storage system query (“What storage systems are available?”)
          * B. Storage system event notification
