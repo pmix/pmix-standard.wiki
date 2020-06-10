@@ -77,6 +77,7 @@ Monthly PMIx Standard Meeting:
 
 * 2020 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2020-06-12|Meeting 2020-06-12]] Meeting
   * [[2020-05-08|Meeting 2020-05-08]] Meeting
   * 2020-04-10 (No Meeting)
   * [[2020-03-13|Meeting 2020-03-13]] Meeting
@@ -124,7 +125,8 @@ Monthly PMIx Standard Meeting:
 ### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
 
  * **2020**
-   * [[2020 - Q4|ASC-Q4-2020-Meeting]] Meeting - Oct. 1 (Face-to-Face co-located with MPI Forum) Austin, TX (Texas Advanced Computing Center)
+   * [[2020 - Q4|ASC-Q4-2020-Meeting]] Meeting - Oct. 1 (Virtual)
+     - This was meant to be a Face-to-Face co-located with MPI Forum in Austin, TX (Texas Advanced Computing Center), but due to COVID-19 the Co-Chairs have decided to move this to a virtual meeting.
    * [[2020 - Q3|ASC-Q3-2020-Meeting]] Meeting - July 22, 2020 (Virtual)
    * [[2020 - Q2|ASC-Q2-2020-Meeting]] Meeting - April 15, 2020 (Virtual)
    * [[2020 - Q1|ASC-Q1-2020-Meeting]] Meeting - Jan. 23, 2020 (Virtual)
