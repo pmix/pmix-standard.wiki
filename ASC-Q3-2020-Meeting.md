@@ -23,6 +23,9 @@
    * Reading and Second Vote
  * PMIx Standard PRs up for a vote:
    * First Vote
+      * https://github.com/pmix/pmix-standard/pull/235
+   * Second Vote
+      * https://github.com/pmix/pmix-standard/pull/192
  * PMIx Standard PRs up for a Reading
  * Plenary discussion items
  * Working Group Presentations
