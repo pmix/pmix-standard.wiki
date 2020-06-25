@@ -20,16 +20,11 @@
    - Review voting eligibility
  * Governance PRs up for a vote:
    * Reading and First Vote
-  
    * Reading and Second Vote
-
  * PMIx Standard PRs up for a vote:
    * First Vote
-
  * PMIx Standard PRs up for a Reading
-
  * Plenary discussion items
-
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
    * Slicing/Grouping of functionality Working Group
