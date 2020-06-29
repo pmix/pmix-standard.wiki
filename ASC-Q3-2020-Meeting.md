@@ -57,24 +57,22 @@ All times in US Central. (Last Update: March 19, 2020)
 |----------|-------|-----------------------------------------------------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
 | 11:05 am  | 11:15  |  Discuss Quarterly Meetings  |
-| 11:15 am  | 11:25  |  PMIx 4.0 Release Update |
-| 11:25 am  | 11:35  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
+| 11:15 am  | 11:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
-|           |        |  - Vote on New ASC Member: LANL |
+|           |        |  - Call for Officer Nominations
 |           |        |  - Call for New ASC Members
-| 11:35 am  | 11:45  |  Governance PR Votes |
-| 11:45 am  | 12:00  |  Standard PR Votes |
-| 12:00 pm  | 12:45  |  Standard PR Readings |
-| 12:45 pm  |  1:15  |  _**Break**_ |
-|  2:30 pm  |  3:30  |  Working Group Updates |
+| 11:25 am  | 11:35  |  Governance PR Votes |
+| 11:35 am  | 11:50  |  Standard PR Votes |
+| 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
+| 12:20 pm  |  1:00  |  _**Break**_ |
+|  1:00 pm  |  2:00  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
-|  3:30 pm  |  3:35  |  Open Call for New Working Groups |
-|  3:35 pm  |  3:45  |  _**Break**_ |
-|  3:45 pm  |  4:30  |  Technical Presentations |
-|  4:30 pm  |  5:00  |  Additional Discussion Items |
+|  2:00 pm  |  2:15  |  Open Call for New Working Groups |
+|  2:15 pm  |  2:45  |  Technical Presentations |
+|  2:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
