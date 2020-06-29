@@ -12,8 +12,10 @@
 ## Agenda (timeline in chart below)
  * Discuss 2020 quarterly meetings
    - Reminder of quarterly meeting dates
-   - Discussion of Q4 face-to-face meeting logistics
+   - Discussion of Q4 virtual meeting logistics
+   - Discuss next quarterly meeting dates
  * PMIx 4.0 release update
+ * Call for officer nominations (1 Co-chair and 1 Secretary position - both "odd year")
  * Call for new ASC Members
  * Vote on new ASC members
  * Roll call for attendance/vote
@@ -21,9 +23,11 @@
  * Governance PRs up for a vote:
    * Reading and First Vote
    * Reading and Second Vote
+      * https://github.com/pmix/governance/pull/11
  * PMIx Standard PRs up for a vote:
    * First Vote
       * https://github.com/pmix/pmix-standard/pull/235
+      * https://github.com/pmix/pmix-standard/pull/235/commits/a1370b884f55e62b32b1e2ff1a11e82a4c40cbdd
    * Second Vote
       * https://github.com/pmix/pmix-standard/pull/192
  * PMIx Standard PRs up for a Reading
@@ -34,6 +38,7 @@
    * Dynamic Workflows Working Group
    * Storage Working Group
  * Technical presentations
+   * Dave Solt, Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics"
  * Use case presentations
    * (None at this time)
  * Open call for new Working Groups
