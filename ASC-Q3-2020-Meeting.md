@@ -32,6 +32,7 @@
       * https://github.com/pmix/pmix-standard/pull/192
  * PMIx Standard PRs up for a Reading
  * Plenary discussion items
+   * Storage working group presentation and discussion
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
    * Slicing/Grouping of functionality Working Group
@@ -65,14 +66,15 @@ All times in US Central. (Last Update: June 29, 2020)
 | 11:35 am  | 11:50  |  Standard PR Votes |
 | 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
 | 12:20 pm  |  1:00  |  _**Break**_ |
-|  1:00 pm  |  2:00  |  Working Group Updates |
+| 1:00 pm   | 2:00   | Plenary: Storage Working Group
+|  2:00 pm  |  3:00  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
-|  2:00 pm  |  2:15  |  Open Call for New Working Groups |
-|  2:15 pm  |  2:45  |  Technical Presentations |
-|  2:45 pm  |  5:00  |  Additional Discussion Items |
+|  3:00 pm  |  3:15  |  Open Call for New Working Groups |
+|  3:15 pm  |  3:45  |  Technical Presentations |
+|  3:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
