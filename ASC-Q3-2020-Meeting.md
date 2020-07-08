@@ -40,7 +40,7 @@
    * Storage Working Group
  * Technical presentations
    * Dave Solt, Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics"
-   * (Tentative) "PMIx Test Suite"
+   * Artem Y. Polyakov, Howard Pritchard, Charles Shereda (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
  * Use case presentations
    * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
  * Open call for new Working Groups
