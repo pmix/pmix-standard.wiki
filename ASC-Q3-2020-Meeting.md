@@ -52,11 +52,12 @@
 We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
 
 **We will start roll call promptly at 11:15 am.**
+After this point, the co-chairs may decide, during the meeting, to adust the timeline based on the discussion.
 
-All times in US Central. (Last Update: June 29, 2020)
+All times in US Central. (Last Update: July 10, 2020)
 
-|Start   | End   | Topic  |
-|----------|-------|-----------------------------------------------------------------------------------------------------------------------|
+|Start      | End    | Topic  |
+|-----------|--------|---------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
 | 11:05 am  | 11:15  |  Discuss Quarterly Meetings  |
 | 11:15 am  | 11:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
@@ -64,18 +65,25 @@ All times in US Central. (Last Update: June 29, 2020)
 |           |        |  - Call for Officer Nominations
 |           |        |  - Call for New ASC Members
 | 11:25 am  | 11:35  |  Governance PR Votes |
+|           |        | * Second Vote: https://github.com/pmix/governance/pull/11
 | 11:35 am  | 11:50  |  Standard PR Votes |
+|           |        | * First Vote: https://github.com/pmix/pmix-standard/pull/235
+|           |        | * Second Vote: https://github.com/pmix/pmix-standard/pull/192
 | 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
 | 12:20 pm  |  1:00  |  _**Break**_ |
-| 1:00 pm   | 2:00   | Plenary: Storage Working Group
-|  2:00 pm  |  3:00  |  Working Group Updates |
+|  1:00 pm  |  2:00  | Plenary: Storage Working Group
+|  2:00 pm  |  2:45  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
-|  3:00 pm  |  3:15  |  Open Call for New Working Groups |
-|  3:15 pm  |  3:45  |  Technical Presentations |
-|  3:45 pm  |  5:00  |  Additional Discussion Items |
+|  2:45 pm  |  3:00  |  Open Call for New Working Groups |
+|  3:00 pm  |  3:15  |  _**Break**_ |
+|  3:15 pm  |  4:45  |  Technical and Use Case Presentations |
+|           |        |   * Dave Solt, Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics"
+|           |        |   * Artem Y. Polyakov, Howard Pritchard, Charles Shereda (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
+|           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
+|  4:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
