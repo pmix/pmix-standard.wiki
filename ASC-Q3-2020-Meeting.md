@@ -14,7 +14,6 @@
    - Reminder of quarterly meeting dates
    - Discussion of Q4 virtual meeting logistics
    - Discuss next quarterly meeting dates
- * PMIx 4.0 release update
  * Call for officer nominations (1 Co-chair and 1 Secretary position - both "odd year")
  * Call for new ASC Members
  * Vote on new ASC members
@@ -31,6 +30,7 @@
    * Second Vote
       * https://github.com/pmix/pmix-standard/pull/192
  * PMIx Standard PRs up for a Reading
+ * PMIx 4.0 release update
  * Plenary discussion items
    * Storage working group presentation and discussion
  * Working Group Presentations
