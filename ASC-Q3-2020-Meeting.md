@@ -66,10 +66,15 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |  - Call for New ASC Members
 | 11:25 am  | 11:35  |  Governance PR Votes |
 |           |        | * Second Vote: https://github.com/pmix/governance/pull/11
+|           |        | * <!-- https://doodle.com/poll/apgnuykk45hsehc2 -->
 | 11:35 am  | 11:50  |  Standard PR Votes |
 |           |        | * First Vote: https://github.com/pmix/pmix-standard/pull/235
+|           |        | * <!-- https://doodle.com/poll/awk7f9nug54efy7h -->
 |           |        | * Second Vote: https://github.com/pmix/pmix-standard/pull/192
+|           |        | * <!-- https://doodle.com/poll/x77y8qpbkk7cdke6 -->
 | 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
+|           |        | * <!-- Include Ch.1 Changes in v4: https://doodle.com/poll/spt8qfs5kr684ymr -->
+|           |        | * <!-- Include Ch.2 Changes in v4: https://doodle.com/poll/zhn5w426f76hmi2n -->
 | 12:20 pm  |  1:00  |  _**Break**_ |
 |  1:00 pm  |  2:00  | Plenary: Storage Working Group
 |  2:00 pm  |  2:45  |  Working Group Updates |
