@@ -73,8 +73,6 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        | * Second Vote: https://github.com/pmix/pmix-standard/pull/192
 |           |        | - https://doodle.com/poll/x77y8qpbkk7cdke6
 | 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
-|           |        | * <!-- Include Ch.1 Changes in v4: https://doodle.com/poll/spt8qfs5kr684ymr -->
-|           |        | * <!-- Include Ch.2 Changes in v4: https://doodle.com/poll/zhn5w426f76hmi2n -->
 | 12:20 pm  |  1:00  |  _**Break**_ |
 |  1:00 pm  |  2:00  | Plenary: Storage Working Group
 |  2:00 pm  |  2:45  |  Working Group Updates |
