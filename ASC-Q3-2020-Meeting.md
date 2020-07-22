@@ -40,7 +40,7 @@
    * Storage Working Group
  * Technical presentations
    * Dave Solt, Josh Hursey (IBM) "Modex Exchange Modes: PMIx_Commit/Fence/Get Semantics"
-   * Artem Y. Polyakov, Howard Pritchard, Charles Shereda (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
+   * Artem Y. Polyakov, Charles Shereda, Howard Pritchard, Boris I. Karasev (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
  * Use case presentations
    * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
  * Open call for new Working Groups
@@ -85,7 +85,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |  3:15 pm  |  4:45  |  Technical and Use Case Presentations |
 |           |        |   * Josh Hursey, David Solt (IBM) "Key-Value Exchange Modes: Put/Commit/Fence/Get Semantics"
 |           |        |     - [Video Link](https://youtu.be/O7Y7H27YoqA)
-|           |        |   * Artem Y. Polyakov, Boris Karasev, Howard Pritchard, Charles Shereda (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
+|           |        |   * Artem Y. Polyakov, Charles Shereda, Howard Pritchard, Boris Karasev (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
 |           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
 |  4:45 pm  |  5:00  |  Additional Discussion Items |
 
