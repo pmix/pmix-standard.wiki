@@ -86,6 +86,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |  3:00 pm  |  3:15  |  _**Break**_ |
 |  3:15 pm  |  4:45  |  Technical and Use Case Presentations |
 |           |        |   * Josh Hursey, David Solt (IBM) "Key-Value Exchange Modes: Put/Commit/Fence/Get Semantics"
+|           |        |     - [Video Link](https://youtu.be/O7Y7H27YoqA)
 |           |        |   * Artem Y. Polyakov, Howard Pritchard, Charles Shereda (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
 |           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
 |  4:45 pm  |  5:00  |  Additional Discussion Items |
