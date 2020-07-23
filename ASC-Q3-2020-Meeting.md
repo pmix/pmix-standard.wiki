@@ -92,7 +92,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |   * Artem Y. Polyakov, Charles Shereda, Howard Pritchard, Boris Karasev (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
 |           |        |     - [Slides](files/2020-07-ASC/2020_07_20_PMIx_ASC_Testing.pdf "PMIx Unit Testing PDF")
 |           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
-|           |        |     - [Slides](files/2020-07-ASC/020-07-22-Taskworks_slide.pdf TaskWorks: An HPC friendly task engine PDF")
+|           |        |     - [Slides](files/2020-07-ASC/2020-07-22-Taskworks_slide.pdf TaskWorks: An HPC friendly task engine PDF")
 |  4:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
