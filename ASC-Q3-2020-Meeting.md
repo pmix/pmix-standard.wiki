@@ -59,6 +59,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
+|          |       | * [Slides](files/2020-07-ASC/2020-07-ASC-Meeting.pdf "Meeting Slides PDF")
 | 11:05 am  | 11:15  |  Discuss Quarterly Meetings  |
 | 11:15 am  | 11:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
@@ -85,7 +86,9 @@ All times in US Central. (Last Update: July 10, 2020)
 |  3:15 pm  |  4:45  |  Technical and Use Case Presentations |
 |           |        |   * Josh Hursey, David Solt (IBM) "Key-Value Exchange Modes: Put/Commit/Fence/Get Semantics"
 |           |        |     - [Video Link](https://youtu.be/O7Y7H27YoqA)
+|           |        |     - [Slides](files/2020-07-ASC/2020-07-22-PMIx-Exchange.pdf "Key-Value Exchange Modes PDF")
 |           |        |   * Artem Y. Polyakov, Charles Shereda, Howard Pritchard, Boris Karasev (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
+|           |        |     - [Slides](files/2020-07-ASC/2020_07_20_PMIx_ASC_Testing.pdf "PMIx Unit Testing PDF")
 |           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
 |  4:45 pm  |  5:00  |  Additional Discussion Items |
 
