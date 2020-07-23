@@ -76,6 +76,8 @@ All times in US Central. (Last Update: July 10, 2020)
 | 11:50 am  | 12:20  |  PMIx 4.0 Release Update |
 | 12:20 pm  |  1:00  |  _**Break**_ |
 |  1:00 pm  |  2:00  | Plenary: Storage Working Group
+|           |        |   * Shane Snyder,  "Integrating storage APIs into PMIx"
+|           |        |     - [Slides](files/2020-07-ASC/2020-07-22-pmix-q3-2020-storage-wg-plenary.pdf" "Integrating storage APIs into PMIx PDF")
 |  2:00 pm  |  2:45  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
@@ -90,6 +92,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |   * Artem Y. Polyakov, Charles Shereda, Howard Pritchard, Boris Karasev (Mellanox/Nvidia, LANL) "PMIx unit testing infrastructure"
 |           |        |     - [Slides](files/2020-07-ASC/2020_07_20_PMIx_ASC_Testing.pdf "PMIx Unit Testing PDF")
 |           |        |   * Kaiyuan Hou, Quincey Koziol, Suren Byna (Northwestern U., LBNL) "TaskWorks: An HPC friendly task engine"
+|           |        |     - [Slides](files/2020-07-ASC/020-07-22-Taskworks_slide.pdf" TaskWorks: An HPC friendly task engine PDF")
 |  4:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
