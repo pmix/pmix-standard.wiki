@@ -77,6 +77,7 @@ Monthly PMIx Standard Meeting:
 
 * 2020 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2020-08-14|Meeting 2020-08-14]] Meeting
   * [[2020-07-10|Meeting 2020-07-10]] Meeting
   * [[2020-06-12|Meeting 2020-06-12]] Meeting
   * [[2020-05-08|Meeting 2020-05-08]] Meeting
