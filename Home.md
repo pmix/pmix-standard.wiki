@@ -39,7 +39,7 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Working Group Champion**: Jai Dayal (Intel)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
  * **Meeting**: Friday's at 1 pm (Central)
- * **[Presentations](https://pmix.org/dynamicwg)**
+ * **[Presentations](https://pmix.org/dynamicswg)**
 ### Storage Working Group
 
  > Storage will investigate APIs/attributes by which applications, schedulers, and other subsystems can interact with storage subsystems. This can include the parallel file system (e.g., Lustre and GPFS) and non-file-based storage (e.g., DAOS), as well as caching mechanisms (e.g., burst buffers and network-near NVRAM caches). Expected areas might include:
