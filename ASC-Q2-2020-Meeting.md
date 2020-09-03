@@ -23,6 +23,8 @@
    * Reading and First Vote
      * https://github.com/pmix/governance/pull/11
         - Adjust ASC quarterly meeting agenda finalization
+     * https://github.com/pmix/governance/pull/18
+        - Introduce Revision Exception Vote 
    * Reading and Second Vote
      * https://github.com/pmix/governance/pull/10
        - A fast track for administrative and minor typo changes
