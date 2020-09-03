@@ -16,7 +16,9 @@
    - Review voting eligibility
  * Call for new ASC Members
  * Election of officers (1 Co-chair and 1 Secretary position - both "odd year")
- * Governance PRs up for a vote: (None)
+ * Governance PRs up for a vote: 
+   * Reading and first vote
+      * https://github.com/pmix/governance/pull/17
  * PMIx Standard PRs up for a vote:
    * First Vote
       * https://github.com/pmix/pmix-standard/pull/235
