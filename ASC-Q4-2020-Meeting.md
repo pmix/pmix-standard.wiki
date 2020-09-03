@@ -1,4 +1,4 @@
-# PMIx Standard Administrative Steering Committee (ASC) Q3 2020 Meeting
+# PMIx Standard Administrative Steering Committee (ASC) 4Q 2020 Meeting
 
  * **Date**: Oct. 1, 2020
  * **Time**: 11 am - 5 pm US Central Daylight Time.
@@ -9,7 +9,7 @@
 ## Quick Links
  * Governance Document [[PDF](https://pmix.org/wp-content/uploads/2019/08/pmix-governance.pdf)] [[GitHub Repo](https://github.com/pmix/governance)]
 
-## Agenda (timeline in chart below)
+## Agenda (timeline in the chart below)
  * Decide on 2021 quarterly meetings
    - Doodle Poll: https://doodle.com/poll/uckuxpumgyhdekt3
  * Roll call for attendance/vote
