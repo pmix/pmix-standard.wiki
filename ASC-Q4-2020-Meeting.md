@@ -19,6 +19,9 @@
  * Governance PRs up for a vote: 
    * Reading and first vote
       * https://github.com/pmix/governance/pull/17
+        - Clarification of timeline for quarterly meetings items
+      * https://github.com/pmix/governance/pull/18
+        - Introduce Revision Exception Vote 
  * PMIx Standard PRs up for a vote:
    * First Vote
       * https://github.com/pmix/pmix-standard/pull/235
