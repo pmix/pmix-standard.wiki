@@ -71,12 +71,13 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 
 Monthly PMIx Standard Meeting:
   * https://recaptcha.open-mpi.org/pmix-std-recaptcha/
-  * Second Friday of the month at 11am US Eastern / 8am US Pacific
+  * Second Thursday of the month at Noon US Eastern / 9am US Pacific
 
 ### Regular Teleconference Meeting Notes
 
 * 2020 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2020-09-10|Meeting 2020-09-10]] Meeting
   * [[2020-08-14|Meeting 2020-08-14]] Meeting
   * [[2020-07-10|Meeting 2020-07-10]] Meeting
   * [[2020-06-12|Meeting 2020-06-12]] Meeting
