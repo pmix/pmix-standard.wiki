@@ -63,23 +63,28 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
 | 11:25 am  | 11:30  |  Election of "odd year" Co-Chair and Secretary positions |
-| 11:30 am  | 12:00  |  Standard PR Votes |
+| 11:30 am  | 12:00  |  Governance PR Reading and First Vote |
+|           |        | * Clarification of timeline for quarterly meetings items
+|           |        |   - https://github.com/pmix/governance/pull/17
+|           |        | * Introduce Revision Exception Vote 
+|           |        |   - https://github.com/pmix/governance/pull/18
+| 12:00 am  | 12:30  |  Standard PR Votes |
 |           |        | * Re-Reading and First Vote: https://github.com/pmix/pmix-standard/pull/235
-| 12:00 am  | 12:05  |  PMIx 3.2 Release Update |
-| 12:05 am  | 12:20  |  PMIx 4.0 Release Update |
-| 12:20 pm  |  1:00  |  _**Break**_ |
-|  1:00 pm  |  1:30  |  Standard PR Readings |
+| 12:30 pm  |  1:15  |  _**Break**_ |
+|  1:15 am  |  1:20  |  PMIx 3.2 Release Update |
+|  1:20 am  |  1:30  |  PMIx 4.0 Release Update |
+|  1:30 pm  |  2:00  |  Standard PR Readings |
 |           |        | * Storage Working Group: Query support
-|  1:30 pm  |  2:15  |  Plenary: Integration of Uses Cases |
-|  2:15 pm  |  3:00  |  Working Group Updates |
+|  2:00 pm  |  2:45  |  Plenary: Integration of Uses Cases |
+|  2:45 pm  |  3:30  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-|  3:00 pm  |  3:15  |  _**Break**_ |
-|  3:15 pm  |  3:45  |  Technical and Use Case Presentations |
-|  3:45 pm  |  5:00  |  Additional Discussion Items |
+|  3:30 pm  |  3:45  |  _**Break**_ |
+|  3:45 pm  |  4:15  |  Technical and Use Case Presentations |
+|  4:15 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
