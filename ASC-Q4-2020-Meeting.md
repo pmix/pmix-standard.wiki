@@ -27,11 +27,12 @@
       * https://github.com/pmix/pmix-standard/pull/235
       * https://github.com/pmix/pmix-standard/pull/235/commits/a1370b884f55e62b32b1e2ff1a11e82a4c40cbdd
    * Second Vote (None)
- * PMIx Standard PRs up for a Reading
  * PMIx 3.2 release update
  * PMIx 4.0 release update
+ * PMIx Standard PRs up for a Reading
+   * Storage Working Group: Query support
  * Plenary discussion items
-   * ...
+   * Slices Working Group: Integration of Uses Cases (30-45 min)
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
    * Slicing/Grouping of functionality Working Group
@@ -67,14 +68,18 @@ All times in US Central. (Last Update: July 10, 2020)
 | 12:00 am  | 12:05  |  PMIx 3.2 Release Update |
 | 12:05 am  | 12:20  |  PMIx 4.0 Release Update |
 | 12:20 pm  |  1:00  |  _**Break**_ |
-|  1:00 pm  |  1:45  |  Working Group Updates |
+|  1:00 pm  |  1:30  |  Standard PR Readings |
+|           |        | * Storage Working Group: Query support
+|  1:30 pm  |  2:15  |  Plenary: Integration of Uses Cases |
+|  2:15 pm  |  3:00  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
-|  1:45 pm  |  2:00  |  Open Call for New Working Groups |
-|  2:00 pm  |  2:30  |  Technical and Use Case Presentations |
-|  2:30 pm  |  5:00  |  Additional Discussion Items |
+|           |        |  * Open Call for New Working Groups |
+|  3:00 pm  |  3:15  |  _**Break**_ |
+|  3:15 pm  |  3:45  |  Technical and Use Case Presentations |
+|  3:45 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
