@@ -12,6 +12,7 @@
 ## Agenda (timeline in the chart below)
  * Decide on 2021 quarterly meetings
    - Doodle Poll: https://doodle.com/poll/uckuxpumgyhdekt3
+   - Discuss splitting the meeting over 2 days
  * Roll call for attendance/vote
    - Review voting eligibility
  * Call for new ASC Members
@@ -68,15 +69,18 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |   - https://github.com/pmix/governance/pull/17
 |           |        | * Introduce Revision Exception Vote 
 |           |        |   - https://github.com/pmix/governance/pull/18
-| 12:00 am  | 12:30  |  Standard PR Votes |
+| 12:00 pm  | 12:30  |  Standard PR Votes |
 |           |        | * Re-Reading and First Vote: https://github.com/pmix/pmix-standard/pull/235
+|           |        |  _**(Release Voting Link)**_ |
 | 12:30 pm  |  1:15  |  _**Break**_ |
-|  1:15 am  |  1:20  |  PMIx 3.2 Release Update |
-|  1:20 am  |  1:30  |  PMIx 4.0 Release Update |
-|  1:30 pm  |  2:00  |  Standard PR Readings |
+|  1:15 pm  |  1:20  |  PMIx 3.2 Release Update |
+|  1:20 pm  |  1:30  |  PMIx 4.0 Release Update |
+|  1:30 pm  |  1:30  |  _**(Announce Voting Results)**_ |
+|  1:30 pm  |  2:15  |  Standard PR Readings |
 |           |        | * Storage Working Group: Query support
-|  2:00 pm  |  2:45  |  Plenary: Integration of Uses Cases |
-|  2:45 pm  |  3:30  |  Working Group Updates |
+|           |        |  - https://github.com/pmix/pmix-standard/issues/277
+|  2:15 pm  |  3:00  |  Plenary: Integration of Uses Cases |
+|  3:00 pm  |  3:30  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
