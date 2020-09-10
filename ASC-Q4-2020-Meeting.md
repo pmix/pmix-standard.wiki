@@ -79,6 +79,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |  1:30 pm  |  2:15  |  Standard PR Readings |
 |           |        | * Storage Working Group: Query support
 |           |        |  - https://github.com/pmix/pmix-standard/issues/277
+|           |        |  - https://github.com/pmix/pmix-standard/pull/280
 |  2:15 pm  |  3:00  |  Plenary: Integration of Uses Cases |
 |  3:00 pm  |  3:30  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
