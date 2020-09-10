@@ -32,6 +32,7 @@
  * PMIx 4.0 release update
  * PMIx Standard PRs up for a Reading
    * Storage Working Group: Query support
+   * https://github.com/pmix/pmix-standard/pull/280
  * Plenary discussion items
    * Slices Working Group: Integration of Uses Cases (30-45 min)
  * Working Group Presentations
