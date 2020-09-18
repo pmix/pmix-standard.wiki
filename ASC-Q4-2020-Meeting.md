@@ -71,7 +71,9 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        | * Introduce Revision Exception Vote 
 |           |        |   - https://github.com/pmix/governance/pull/18
 | 12:00 pm  | 12:30  |  Standard PR Votes |
-|           |        | * Re-Reading and First Vote: https://github.com/pmix/pmix-standard/pull/235
+|           |        | * Re-Reading and First Vote:
+|           |        |   - Old PR: https://github.com/pmix/pmix-standard/pull/235
+|           |        |   - New PR: https://github.com/dsolt/pmix-standard/pull/11
 |           |        |   - PDF in [this PR comment](https://github.com/dsolt/pmix-standard/pull/11#issuecomment-694858956)
 |           |        |  _**(Release Voting Link)**_ |
 | 12:30 pm  |  1:15  |  _**Break**_ |
