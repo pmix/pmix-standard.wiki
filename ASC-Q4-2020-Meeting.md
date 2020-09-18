@@ -72,6 +72,7 @@ All times in US Central. (Last Update: July 10, 2020)
 |           |        |   - https://github.com/pmix/governance/pull/18
 | 12:00 pm  | 12:30  |  Standard PR Votes |
 |           |        | * Re-Reading and First Vote: https://github.com/pmix/pmix-standard/pull/235
+|           |        |   - PDF in [this PR comment](https://github.com/dsolt/pmix-standard/pull/11#issuecomment-694858956)
 |           |        |  _**(Release Voting Link)**_ |
 | 12:30 pm  |  1:15  |  _**Break**_ |
 |  1:15 pm  |  1:20  |  PMIx 3.2 Release Update |
