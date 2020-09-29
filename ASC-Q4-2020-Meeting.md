@@ -82,6 +82,7 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
 | 11:25 am  | 11:30  |  Election of "odd year" Co-Chair and Secretary positions |
+|           |        |  _**(Release Voting Link)**_ |
 | 11:30 am  | 12:00  |  Governance PR Reading and First Vote |
 |           |        | * Clarification of timeline for quarterly meetings items
 |           |        |   - https://github.com/pmix/governance/pull/17
