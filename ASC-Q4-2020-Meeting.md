@@ -13,6 +13,23 @@
  * Decide on 2021 quarterly meetings
    - Doodle Poll: https://doodle.com/poll/uckuxpumgyhdekt3
    - Discuss splitting the meeting over 2 days
+```
+1Q 2021 [Jan 1 - March 31) - Virtual
+ - 1 day: Thurs., Feb. 11
+ - 2 day: Tues., Feb. 16 & Thurs., Feb. 18
+
+2Q 2021 (April 1 - June 30) - Virtual
+ - 1 day: Thurs., May 6
+ - 2 day: Tues., May 11 & Thurs., May 13
+
+3Q 2021 (July 1 - Sept. 30) - Virtual
+ - 1 day: Thurs., July 22
+ - 2 day: Tues., July 20 & Thurs., July 22
+
+4Q 2021 (Oct. 1 - Dec. 31) - Face2Face if possible
+ - 1 day: Thurs., Oct. 21
+ - 2 day: Tues., Oct. 26 & Thurs., Oct. 28
+```
  * Roll call for attendance/vote
    - Review voting eligibility
  * Call for new ASC Members
@@ -55,7 +72,7 @@ We will try to keep to this timeline as best as we can. However, discussion item
 **We will start roll call promptly at 11:15 am.**
 After this point, the co-chairs may decide, during the meeting, to adust the timeline based on the discussion.
 
-All times in US Central. (Last Update: July 10, 2020)
+All times in US Central. (Last Update: Sept. 29, 2020)
 
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
