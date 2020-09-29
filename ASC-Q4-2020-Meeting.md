@@ -41,10 +41,10 @@
       * https://github.com/pmix/governance/pull/18
         - Introduce Revision Exception Vote 
  * PMIx Standard PRs up for a vote:
-   * First Vote
-      * https://github.com/pmix/pmix-standard/pull/235
-      * https://github.com/pmix/pmix-standard/pull/235/commits/a1370b884f55e62b32b1e2ff1a11e82a4c40cbdd
-   * Second Vote (None)
+   * None
+ * PMIx Standard PRs up for a Reading
+    * https://github.com/pmix/pmix-standard/pull/235
+    * https://github.com/pmix/pmix-standard/pull/235/commits/a1370b884f55e62b32b1e2ff1a11e82a4c40cbdd
  * PMIx 3.2 release update
  * PMIx 4.0 release update
  * PMIx Standard PRs up for a Reading
@@ -87,17 +87,16 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 |           |        |   - https://github.com/pmix/governance/pull/17
 |           |        | * Introduce Revision Exception Vote 
 |           |        |   - https://github.com/pmix/governance/pull/18
-| 12:00 pm  | 12:30  |  Standard PR Votes |
-|           |        | * Re-Reading and First Vote:
+|           |        |  _**(Release Voting Link)**_ |
+| 12:00 pm  | 12:30  |  Standard PR Reading |
 |           |        |   - Old PR: https://github.com/pmix/pmix-standard/pull/235
 |           |        |   - New PR: https://github.com/dsolt/pmix-standard/pull/11
 |           |        |   - PDF in [this PR comment](https://github.com/dsolt/pmix-standard/pull/11#issuecomment-694858956)
-|           |        |  _**(Release Voting Link)**_ |
 | 12:30 pm  |  1:15  |  _**Break**_ |
 |  1:15 pm  |  1:20  |  PMIx 3.2 Release Update |
 |  1:20 pm  |  1:30  |  PMIx 4.0 Release Update |
 |  1:30 pm  |  1:30  |  _**(Announce Voting Results)**_ |
-|  1:30 pm  |  2:15  |  Standard PR Readings |
+|  1:30 pm  |  2:15  |  Standard PR Reading |
 |           |        | * Storage Working Group: Query support
 |           |        |  - https://github.com/pmix/pmix-standard/issues/277
 |           |        |  - https://github.com/pmix/pmix-standard/pull/280
