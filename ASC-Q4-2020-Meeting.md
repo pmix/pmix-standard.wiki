@@ -82,35 +82,35 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
 | 11:25 am  | 11:30  |  Election of "odd year" Co-Chair and Secretary positions |
-|           |        |  _**(Release Voting Link)**_ |
+|           |        |  _**[Voting Link - Co-Chair](https://doodle.com/poll/xwqpybkudg4fh5ff)**_ |
+|           |        |  _**[Voting Link - Secretary](https://doodle.com/poll/b4qyyteecwfy7x4z)**_ |
 | 11:30 am  | 12:00  |  Governance PR Reading and First Vote |
 |           |        | * Clarification of timeline for quarterly meetings items
 |           |        |   - https://github.com/pmix/governance/pull/17
 |           |        | * Introduce Revision Exception Vote 
 |           |        |   - https://github.com/pmix/governance/pull/18
-|           |        |  _**(Release Voting Link)**_ |
+|           |        |  _**[Voting Link](https://doodle.com/poll/i9c3t53xgydpq25p)**_ |
 | 12:00 pm  | 12:30  |  Standard PR Reading |
 |           |        |   - Old PR: https://github.com/pmix/pmix-standard/pull/235
 |           |        |   - New PR: https://github.com/dsolt/pmix-standard/pull/11
 |           |        |   - PDF in [this PR comment](https://github.com/dsolt/pmix-standard/pull/11#issuecomment-694858956)
 | 12:30 pm  |  1:15  |  _**Break**_ |
-|  1:15 pm  |  1:20  |  PMIx 3.2 Release Update |
-|  1:20 pm  |  1:30  |  PMIx 4.0 Release Update |
+|  1:15 pm  |  1:20  |  [PMIx 3.2 Release](https://github.com/pmix/pmix-standard/milestone/7) Update |
+|  1:20 pm  |  1:30  |  [PMIx 4.0 Release](https://github.com/pmix/pmix-standard/milestone/3) Update |
 |  1:30 pm  |  1:30  |  _**(Announce Voting Results)**_ |
 |  1:30 pm  |  2:15  |  Standard PR Reading |
 |           |        | * Storage Working Group: Query support
 |           |        |  - https://github.com/pmix/pmix-standard/issues/277
 |           |        |  - https://github.com/pmix/pmix-standard/pull/280
 |  2:15 pm  |  3:00  |  Plenary: Integration of Uses Cases |
+|           |        | * https://github.com/pmix/pmix-wg-slices/pull/1
 |  3:00 pm  |  3:30  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-|  3:30 pm  |  3:45  |  _**Break**_ |
-|  3:45 pm  |  4:15  |  Technical and Use Case Presentations |
-|  4:15 pm  |  5:00  |  Additional Discussion Items |
+|  3:30 pm  |  5:00  |  Additional Discussion Items |
 
 ## Attendees
 
