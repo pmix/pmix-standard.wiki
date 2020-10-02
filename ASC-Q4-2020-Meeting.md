@@ -269,7 +269,7 @@ All times in US Central. (Last Update: Sept. 29, 2020)
     * Slicing/Grouping of functionality Working Group
         * No updates besides plenary
     * Dynamic Workflows Working Group
-        * TODO: link to slide
+        * [Slides](https://drive.google.com/file/d/156WYIJTi3hAs9XcfTNrwv6q_kKuMFNke/view?usp=sharing)
     * Storage Working Group
         * No updates besides reading
 * Open call for new Working Groups
