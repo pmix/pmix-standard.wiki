@@ -114,9 +114,20 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 
 ## Attendees
 
-```
-
-```
+ - Kathryn Mohror (LLNL)
+ - Josh Hursey (IBM)
+ - Howard Pritchard (LANL)
+ - Michael Karo (Altair)
+ - Stephen Herbein (LLNL)
+ - David Solt (IBM)
+ - Aurelien Bouteiller (UTK)
+ - Ralph Castain (Intel)
+ - Thomas Naughton (ORNL)
+ - Shane Snyder (ANL)
+ - Ken Raffenetti (ANL)
+ - Bengisu Elis (TUM)
+ - Artem Polyakov (NVIDIA)
+ - Jai Dayal (Intel)
 
 ## Notes
 
@@ -132,7 +143,7 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 * Roll call for attendance/vote
     * Review voting eligibility
     * Note - Mellanox needs to be updated to Nvidia.
-    * (Kathryn has role / paste in notes)
+    * (Kathryn has roll / paste in notes)
 * Call for new ASC Members
     * none
 * Election of officers (1 Co-chair and 1 Secretary position - both "odd year")
