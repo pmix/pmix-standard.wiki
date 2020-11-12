@@ -75,8 +75,12 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
+* 2021 Meetings
+  * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2020-01-14|Meeting 2020-01-14]] Meeting
 * 2020 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2020-12-10|Meeting 2020-12-10]] Meeting
   * [[2020-11-12|Meeting 2020-11-12]] Meeting
   * 2020-10-09 (No Meeting due to ASC quarterly meeting)
   * [[2020-09-10|Meeting 2020-09-10]] Meeting
