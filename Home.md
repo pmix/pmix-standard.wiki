@@ -145,8 +145,8 @@ Monthly PMIx Standard Meeting:
 ### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
 
  * **2021**
-   * [[2021 - Q1|ASC-Q1-2021-Meeting]] Meeting - Tues., Feb. 16 & Thurs., Feb. 18 (Virtual)
-   * [[2021 - Q2|ASC-Q2-2021-Meeting]] Meeting - Tues., May 11 & Thurs., May 13 (Virtual)
+   * [[2021 - Q1|ASC-Q1-2021-Meeting]] Meeting - Tues., Feb. 16 & Thurs., Feb. 18 (Virtual) 10am-1pm CT each day
+   * [[2021 - Q2|ASC-Q2-2021-Meeting]] Meeting - Tues., May 11 & Thurs., May 13 (Virtual) 10am-1pm CT each day
    * [[2021 - Q3|ASC-Q3-2021-Meeting]] Meeting - Tues., July 20 & Thurs., July 22 (Tentative)
    * [[2021 - Q4|ASC-Q4-2021-Meeting]] Meeting - Tues., Oct. 26 & Thurs., Oct. 28 (Tentative)
  * **2020**
