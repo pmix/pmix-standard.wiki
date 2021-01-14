@@ -88,7 +88,7 @@ Monthly PMIx Standard Meeting:
   * [[2021-04-08|Meeting 2021-04-08]] Meeting
   * [[2021-03-11|Meeting 2021-03-11]] Meeting
   * 2021-02-11 - Canceled for ASC 1Q 2021 Meeting
-  * [[2020-01-14|Meeting 2020-01-14]] Meeting
+  * [[2021-01-14|Meeting 2021-01-14]] Meeting
 * 2020 Meetings
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2020-12-10|Meeting 2020-12-10]] Meeting
