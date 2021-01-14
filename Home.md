@@ -71,7 +71,9 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 
 Monthly PMIx Standard Meeting:
   * https://recaptcha.open-mpi.org/pmix-std-recaptcha/
-  * Second Thursday of the month at Noon US Eastern / 9am US Pacific
+  * Second Thursday of the month at Noon US Eastern / 9am US Pacific 
+   \[[Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)\]
+   \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
 
 ### Regular Teleconference Meeting Notes
 
@@ -143,6 +145,8 @@ Monthly PMIx Standard Meeting:
   * [[2018-05-09|Meeting-2018-05-09]] Meeting
 
 ### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
+ * [Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)
+     \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
 
  * **2021**
    * [[2021 - Q1|ASC-Q1-2021-Meeting]] Meeting - Tues., Feb. 16 & Thurs., Feb. 18 (Virtual) 10am-1pm CT each day
