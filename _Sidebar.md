@@ -1,4 +1,4 @@
-[**Home](https://github.com/pmix/pmix-standard/wiki)
+[**Home**](https://github.com/pmix/pmix-standard/wiki)
 
 [**Working Groups**](https://github.com/pmix/pmix-standard/wiki#active-working-groups)
 
