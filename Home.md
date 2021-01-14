@@ -148,19 +148,19 @@ Monthly PMIx Standard Meeting:
  * [Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)
      \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
 
- * **2021**
+ * **2021** <a name="std_mtg_2021"></a>
    * [[2021 - Q1|ASC-Q1-2021-Meeting]] Meeting - Tues., Feb. 16 & Thurs., Feb. 18 (Virtual) 10am-1pm CT each day
    * [[2021 - Q2|ASC-Q2-2021-Meeting]] Meeting - Tues., May 11 & Thurs., May 13 (Virtual) 10am-1pm CT each day
    * [[2021 - Q3|ASC-Q3-2021-Meeting]] Meeting - Tues., July 20 & Thurs., July 22 (Tentative)
    * [[2021 - Q4|ASC-Q4-2021-Meeting]] Meeting - Tues., Oct. 26 & Thurs., Oct. 28 (Tentative)
                                                   <!-- # TJN: update calendar when tentative Q3/Q4 confirmed -->
- * **2020**
+ * **2020** <a name="std_mtg_2020"></a>
    * [[2020 - Q4|ASC-Q4-2020-Meeting]] Meeting - Oct. 1, 2020 (Virtual)
      - This was meant to be a Face-to-Face co-located with MPI Forum in Austin, TX (Texas Advanced Computing Center), but due to COVID-19 the Co-Chairs have decided to move this to a virtual meeting.
    * [[2020 - Q3|ASC-Q3-2020-Meeting]] Meeting - July 22, 2020 (Virtual)
    * [[2020 - Q2|ASC-Q2-2020-Meeting]] Meeting - April 15, 2020 (Virtual)
    * [[2020 - Q1|ASC-Q1-2020-Meeting]] Meeting - Jan. 23, 2020 (Virtual)
- * **2019**
+ * **2019** <a name="std_mtg_2019"></a>
    * [[2019 - Q4|ASC-Q4-2019-Meeting]] Meeting - Oct. 17, 2019 (Virtual)
 
 ## References
