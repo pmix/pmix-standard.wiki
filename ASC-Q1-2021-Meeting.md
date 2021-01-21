@@ -11,8 +11,6 @@
 
 ## Agenda (timeline in the chart below)
  * Review 2021 quarterly meetings dates and plans
-   - Doodle Poll: https://doodle.com/poll/uckuxpumgyhdekt3
-   - Discuss splitting the meeting over 2 days
 ```
 2Q 2021 (April 1 - June 30) - Virtual
  - 1 day: Thurs., May 6
@@ -30,7 +28,7 @@
    - Review voting eligibility
  * Call for new ASC Members
  * Governance PRs up for a vote: 
-   * Reading and first vote
+   * Second vote
       * https://github.com/pmix/governance/pull/17
         - Clarification of timeline for quarterly meetings items
       * https://github.com/pmix/governance/pull/18
@@ -38,13 +36,13 @@
  * PMIx Standard PRs up for a vote:
    * None
  * PMIx Standard PRs up for a Reading
+   * Storage Working Group: Storage Query Support for provisional acceptance
+      * https://github.com/pmix/pmix-standard/pull/280
+   * Functionality Slices Working Group: Use Case Appendix for provisional acceptance
+      * https://github.com/pmix/pmix-standard/pull/328
  * PMIx 4.0 release announcement
  * PMIx 5.0 release planning/strategy
- * PMIx Standard PRs up for a Reading
-   * Storage Working Group: Query support
-   * https://github.com/pmix/pmix-standard/pull/280
  * Plenary discussion items
-   * Slices Working Group: Integration of Uses Cases (30-45 min)
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
    * Slicing/Grouping of functionality Working Group
