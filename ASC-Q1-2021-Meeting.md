@@ -13,15 +13,12 @@
  * Review 2021 quarterly meetings dates and plans
 ```
 2Q 2021 (April 1 - June 30) - Virtual
- - 1 day: Thurs., May 6
  - 2 day: Tues., May 11 & Thurs., May 13
 
 3Q 2021 (July 1 - Sept. 30) - Virtual
- - 1 day: Thurs., July 22
  - 2 day: Tues., July 20 & Thurs., July 22
 
 4Q 2021 (Oct. 1 - Dec. 31) - Face2Face if possible
- - 1 day: Thurs., Oct. 21
  - 2 day: Tues., Oct. 26 & Thurs., Oct. 28
 ```
  * Roll call for attendance/vote
@@ -36,13 +33,17 @@
  * PMIx Standard PRs up for a vote:
    * None
  * PMIx Standard PRs up for a Reading
-   * Storage Working Group: Storage Query Support for provisional acceptance
+   * Storage Working Group: Storage Query Support for provisional acceptance (~30 min)
       * https://github.com/pmix/pmix-standard/pull/280
-   * Functionality Slices Working Group: Use Case Appendix for provisional acceptance
+   * Functionality Slices Working Group: Use Case Appendix for provisional acceptance (~45 min)
       * https://github.com/pmix/pmix-standard/pull/328
  * PMIx 4.0 release announcement
  * PMIx 5.0 release planning/strategy
  * Plenary discussion items
+   * Governance: Major Descriptive Text Changes Process (~10 min)
+     * https://github.com/pmix/governance/issues/21
+   * Governance: Errata Changes Process (~10 min)
+     * https://github.com/pmix/governance/issues/20
  * Working Group Presentations
    * Client Separation / Implementation Agnostic Document Working Group
    * Slicing/Grouping of functionality Working Group
@@ -65,7 +66,7 @@ After this point, the co-chairs may decide, during the meeting, to adjust the ti
 
 All times in US Central. (Last Update: Jan. 21, 2021)
 
-#### Feb. 16
+#### Feb. 16 (10 am - 1 pm US Central Daylight Time) 
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering  |
@@ -74,7 +75,7 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
 
-#### Feb. 18
+#### Feb. 18 (10 am - 1 pm US Central Daylight Time)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering  |
