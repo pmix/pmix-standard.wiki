@@ -55,3 +55,25 @@
    * ...
  * Discussion items:
    * (None at this time)
+
+### Agenda Timeline (TBD - coming soon!)
+
+We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
+
+**We will start roll call promptly at 10:15 am on Feb. 16.**
+After this point, the co-chairs may decide, during the meeting, to adjust the timeline based on the discussion.
+
+All times in US Central. (Last Update: Jan. 21, 2021)
+
+#### Feb. 16
+|Start      | End    | Topic  |
+|-----------|--------|---------------------------------------------------------------------------|
+| 10:00 am  | 10:05  | Gathering  |
+| 10:05 am  | 10:15  |  Discuss 2021 quarterly meetings |
+| 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
+|           |        |  - Roll call
+|           |        |  - Call for New ASC Members
+
+#### Feb. 18
+|Start      | End    | Topic  |
+|-----------|--------|---------------------------------------------------------------------------|
