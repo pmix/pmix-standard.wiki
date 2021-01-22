@@ -86,11 +86,12 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 | 11:05 am  | 11:50  | PMIx Standard PR Reading: Functionality Slices Working Group |
 |           |        | *  Use Case Appendix for provisional acceptance
 |           |        | - https://github.com/pmix/pmix-standard/pull/328
-| 11:50 am  | 11:55  |  _**(Announce Voting Results)**_ |
-| 11:55 am  | 12:00  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
-| 12:00 pm  | 12:10  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
-| 12:10 pm  | 12:20  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
-| 12:20 pm  |  1:00  |  Additional Discussion Items |
+| 11:50 am  | 12:05  | Break
+| 12:05 pm  | 12:10  |  _**(Announce Voting Results)**_ |
+| 12:10 pm  | 12:15  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
+| 12:15 pm  | 12:25  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
+| 12:25 pm  | 12:35  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
+| 12:35 pm  |  1:00  |  Additional Discussion Items |
 
 
 #### Feb. 18 (10 am - 1 pm US Central Daylight Time)
@@ -108,5 +109,6 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-| 11:10 am  | 11:40  |  Technical Presentation |
-| 11:40 am  |  1:00  |  Additional Discussion Items |
+| 11:10 am  | 11:25  | Break
+| 11:25 am  | 11:55  |  Technical Presentation |
+| 11:55 am  |  1:00  |  Additional Discussion Items |
