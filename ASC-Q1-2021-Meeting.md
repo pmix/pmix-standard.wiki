@@ -79,7 +79,7 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        | - https://github.com/pmix/governance/pull/17
 |           |        | * Introduce Revision Exception Vote
 |           |        | - https://github.com/pmix/governance/pull/18
-|           |        |  <!-- _**[Voting Link](https://...)**_ --> |
+|           |        |  Voting Link (TBD) <!-- _**[Voting Link](https://...)**_ --> |
 | 10:35 am  | 11:05  | PMIx Standard PR Reading: Storage Working Group |
 |           |        | *  Storage Query Support for provisional acceptance
 |           |        | - https://github.com/pmix/pmix-standard/pull/280
