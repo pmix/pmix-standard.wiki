@@ -57,7 +57,7 @@
  * Discussion items:
    * (None at this time)
 
-### Agenda Timeline (TBD - coming soon!)
+### Agenda Timeline (Will be Finalized on Feb. 2, 2021)
 
 We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
 
@@ -74,8 +74,39 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 | 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
+| 10:25 am  | 10:35  | Governance PR Second Vote
+|           |        | * Clarification of timeline for quarterly meetings items
+|           |        | - https://github.com/pmix/governance/pull/17
+|           |        | * Introduce Revision Exception Vote
+|           |        | - https://github.com/pmix/governance/pull/18
+|           |        |  <!-- _**[Voting Link](https://...)**_ --> |
+| 10:35 am  | 11:05  | PMIx Standard PR Reading: Storage Working Group |
+|           |        | *  Storage Query Support for provisional acceptance
+|           |        | - https://github.com/pmix/pmix-standard/pull/280
+| 11:05 am  | 11:50  | PMIx Standard PR Reading: Functionality Slices Working Group |
+|           |        | *  Use Case Appendix for provisional acceptance
+|           |        | - https://github.com/pmix/pmix-standard/pull/328
+| 11:50 am  | 11:55  |  _**(Announce Voting Results)**_ |
+| 11:55 am  | 12:00  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
+| 12:00 pm  | 12:10  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
+| 12:10 pm  | 12:20  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
+| 12:20 pm  |  1:00  |  Additional Discussion Items |
+
 
 #### Feb. 18 (10 am - 1 pm US Central Daylight Time)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering  |
+| 10:05 am  | 10:30  | Plenary: Governance Items
+|           |        | * Governance: Major Descriptive Text Changes Process
+|           |        | - https://github.com/pmix/governance/issues/21
+|           |        | * Governance: Errata Changes Process
+|           |        | - https://github.com/pmix/governance/issues/20
+| 10:30 am  | 11:10  |  Working Group Updates |
+|           |        |  - Client Separation / Implementation Agnostic Document Working Group
+|           |        |  - Slicing/Grouping of functionality Working Group
+|           |        |  - Dynamic Workflows Working Group
+|           |        |  - Storage Working Group
+|           |        |  * Open Call for New Working Groups |
+| 11:10 am  | 11:40  |  Technical Presentation |
+| 11:40 am  |  1:00  |  Additional Discussion Items |
