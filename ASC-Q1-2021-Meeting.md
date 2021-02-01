@@ -110,12 +110,13 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        | * https://github.com/pmix/pmix-standard/pull/333
 |           |        | * https://github.com/pmix/pmix-standard/pull/334
 |           |        | * https://github.com/pmix/pmix-standard/pull/335
-| 10:45 am  | 11:25  |  Working Group Updates |
+| 10:45 am  | 11:15  | Plenary: Rules for non-standardized keys
+| 11:15 am  | 11:30  | Break
+| 11:30 am  | 12:10  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-| 11:25 am  | 11:40  | Break |
-| 11:40 am  | 12:10  |  Technical Presentation |
-| 12:10 pm  |  1:00  |  Additional Discussion Items |
+| 12:10 pm  | 12:40  |  Technical Presentation |
+| 12:40 pm  |  1:00  |  Additional Discussion Items |
