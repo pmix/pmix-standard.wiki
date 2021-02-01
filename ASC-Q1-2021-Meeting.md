@@ -103,12 +103,13 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        | - https://github.com/pmix/governance/issues/21
 |           |        | * Governance: Errata Changes Process
 |           |        | - https://github.com/pmix/governance/issues/20
-| 10:30 am  | 11:10  |  Working Group Updates |
+| 10:30 am  | 10:45  | Plenary: Technical Items (Ralph Castain)
+| 10:45 am  | 11:25  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-| 11:10 am  | 11:25  | Break |
-| 11:25 am  | 11:55  |  Technical Presentation |
-| 11:55 am  |  1:00  |  Additional Discussion Items |
+| 11:25 am  | 11:40  | Break |
+| 11:40 am  | 12:10  |  Technical Presentation |
+| 12:10 pm  |  1:00  |  Additional Discussion Items |
