@@ -104,6 +104,12 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        | * Governance: Errata Changes Process
 |           |        | - https://github.com/pmix/governance/issues/20
 | 10:30 am  | 10:45  | Plenary: Technical Items (Ralph Castain)
+|           |        | * https://github.com/pmix/pmix-standard/pull/325
+|           |        | * https://github.com/pmix/pmix-standard/pull/331
+|           |        | * https://github.com/pmix/pmix-standard/pull/332
+|           |        | * https://github.com/pmix/pmix-standard/pull/333
+|           |        | * https://github.com/pmix/pmix-standard/pull/334
+|           |        | * https://github.com/pmix/pmix-standard/pull/335
 | 10:45 am  | 11:25  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
