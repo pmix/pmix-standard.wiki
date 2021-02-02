@@ -57,19 +57,19 @@
  * Discussion items:
    * (None at this time)
 
-### Agenda Timeline (Will be Finalized on Feb. 2, 2021)
+### Agenda Timeline (Finalized on Feb. 2, 2021)
 
 We will try to keep to this timeline as best as we can. However, discussion items may take longer/shorter than anticipated and as a result, the agenda may need to be adjusted during the meeting.
 
 **We will start roll call promptly at 10:15 am on Feb. 16.**
 After this point, the co-chairs may decide, during the meeting, to adjust the timeline based on the discussion.
 
-All times in US Central. (Last Update: Jan. 21, 2021)
+All times in US Central. (Last Update: Feb. 2, 2021)
 
 #### Feb. 16 (10 am - 1 pm US Central Daylight Time) 
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
-| 10:00 am  | 10:05  | Gathering  |
+| 10:00 am  | 10:05  | Gathering (Josh)  |
 | 10:05 am  | 10:15  |  Discuss 2021 quarterly meetings |
 | 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
@@ -97,8 +97,8 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 #### Feb. 18 (10 am - 1 pm US Central Daylight Time)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
-| 10:00 am  | 10:05  | Gathering  |
-| 10:05 am  | 10:30  | Plenary: Governance Items
+| 10:00 am  | 10:05  | Gathering (Kathryn) |
+| 10:05 am  | 10:30  | Plenary: Governance Items (Josh Hursey)
 |           |        | * Governance: Major Descriptive Text Changes Process
 |           |        | - https://github.com/pmix/governance/issues/21
 |           |        | * Governance: Errata Changes Process
@@ -110,7 +110,7 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        | * https://github.com/pmix/pmix-standard/pull/333
 |           |        | * https://github.com/pmix/pmix-standard/pull/334
 |           |        | * https://github.com/pmix/pmix-standard/pull/335
-| 10:45 am  | 11:15  | Plenary: Rules for non-standardized keys
+| 10:45 am  | 11:15  | Plenary: Rules for non-standardized keys (Dave Solt)
 | 11:15 am  | 11:30  | Break
 | 11:30 am  | 12:10  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
@@ -118,5 +118,4 @@ All times in US Central. (Last Update: Jan. 21, 2021)
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-| 12:10 pm  | 12:40  |  Technical Presentation |
-| 12:40 pm  |  1:00  |  Additional Discussion Items |
+| 12:10 pm  |  1:00  |  Additional Discussion Items |
