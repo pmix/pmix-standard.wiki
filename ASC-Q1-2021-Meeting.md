@@ -86,8 +86,7 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 | 11:05 am  | 11:50  | PMIx Standard PR Reading: Functionality Slices Working Group |
 |           |        | *  Use Case Appendix for provisional acceptance
 |           |        | - https://github.com/pmix/pmix-standard/pull/328
-|           |        |  _**[Voting Link](https://doodle.com/poll/x3wztdfxvnna4n9c)**_ |
-| 11:50 am  | 12:05  | Break | 
+| 11:50 am  | 12:05  | ~Break~ | 
 | 12:05 pm  | 12:10  |  _**(Announce Voting Results)**_ |
 | 12:10 pm  | 12:15  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
 | 12:15 pm  | 12:25  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
@@ -99,24 +98,31 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering (Kathryn) |
-| 10:05 am  | 10:30  | Plenary: Governance Items (Josh Hursey)
+| 10:05 am  | 10:35  | PMIx Standard PR Reading: Storage Working Group |
+|           |        | - https://github.com/pmix/pmix-standard/pull/280
+| 10:35 am  | 11:05  | PMIx Standard PR Reading: Functionality Slices Working Group |
+|           |        | *  Use Case Appendix for provisional acceptance
+|           |        | - https://github.com/pmix/pmix-standard/pull/328
+|           |        |  _**[Voting Link](https://doodle.com/poll/x3wztdfxvnna4n9c)**_ |
+| 11:05 am  | 11:30  | Plenary: Governance Items (Josh Hursey)
 |           |        | * Governance: Major Descriptive Text Changes Process
 |           |        | - https://github.com/pmix/governance/issues/21
 |           |        | * Governance: Errata Changes Process
 |           |        | - https://github.com/pmix/governance/issues/20
-| 10:30 am  | 10:45  | Plenary: Technical Items (Ralph Castain)
+| 11:30 am  | 11:45  | Plenary: Technical Items (Ralph Castain)
 |           |        | * https://github.com/pmix/pmix-standard/pull/325
 |           |        | * https://github.com/pmix/pmix-standard/pull/331
 |           |        | * https://github.com/pmix/pmix-standard/pull/332
 |           |        | * https://github.com/pmix/pmix-standard/pull/333
 |           |        | * https://github.com/pmix/pmix-standard/pull/334
 |           |        | * https://github.com/pmix/pmix-standard/pull/335
-| 10:45 am  | 11:15  | Plenary: Rules for non-standardized keys (Dave Solt)
-| 11:15 am  | 11:30  | Break
-| 11:30 am  | 12:10  |  Working Group Updates |
+| 11:45 am  | 12:00  | Break
+| 12:00 pm  | 12:05  |  _**(Announce Voting Results)**_ |
+| 12:05 pm  | 12:35  | Plenary: Rules for non-standardized keys (Dave Solt)
+| 12:35 pm  | 12:55  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
 |           |        |  - Dynamic Workflows Working Group
 |           |        |  - Storage Working Group
 |           |        |  * Open Call for New Working Groups |
-| 12:10 pm  |  1:00  |  Additional Discussion Items |
+| 12:55 pm  |  1:00  |  Additional Discussion Items |
