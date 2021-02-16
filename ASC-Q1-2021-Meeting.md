@@ -113,9 +113,9 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 |           |        | * https://github.com/pmix/pmix-standard/pull/325
 |           |        | * https://github.com/pmix/pmix-standard/pull/331
 |           |        | * https://github.com/pmix/pmix-standard/pull/332
-|           |        | * https://github.com/pmix/pmix-standard/pull/333
 |           |        | * https://github.com/pmix/pmix-standard/pull/334
 |           |        | * https://github.com/pmix/pmix-standard/pull/335
+|           |        | * ~https://github.com/pmix/pmix-standard/pull/333~ (Withdrawn)
 | 11:45 am  | 12:00  | Break
 | 12:00 pm  | 12:05  |  _**(Announce Voting Results)**_ |
 | 12:05 pm  | 12:35  | Plenary: Rules for non-standardized keys (Dave Solt)
