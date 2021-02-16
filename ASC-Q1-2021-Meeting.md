@@ -79,13 +79,14 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 |           |        | - https://github.com/pmix/governance/pull/17
 |           |        | * Introduce Revision Exception Vote
 |           |        | - https://github.com/pmix/governance/pull/18
-|           |        |  Voting Link (TBD) <!-- _**[Voting Link](https://...)**_ --> |
+|           |        |  _**[Voting Link](https://doodle.com/poll/unr6p5i5g9rxqzum)**_ |
 | 10:35 am  | 11:05  | PMIx Standard PR Reading: Storage Working Group |
 |           |        | *  Storage Query Support for provisional acceptance
 |           |        | - https://github.com/pmix/pmix-standard/pull/280
 | 11:05 am  | 11:50  | PMIx Standard PR Reading: Functionality Slices Working Group |
 |           |        | *  Use Case Appendix for provisional acceptance
 |           |        | - https://github.com/pmix/pmix-standard/pull/328
+|           |        |  _**[Voting Link](https://doodle.com/poll/x3wztdfxvnna4n9c)**_ |
 | 11:50 am  | 12:05  | Break | 
 | 12:05 pm  | 12:10  |  _**(Announce Voting Results)**_ |
 | 12:10 pm  | 12:15  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
