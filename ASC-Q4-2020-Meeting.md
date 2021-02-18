@@ -77,6 +77,7 @@ All times in US Central. (Last Update: Sept. 29, 2020)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 11:00 am  | 11:05  | Gathering  |
+|           |        | * [Slides](files/2020-10-ASC/2020-10-ASC-Meeting.pdf "Meeting Slides PDF")
 | 11:05 am  | 11:15  |  Decide on 2021 quarterly meetings |
 | 11:15 am  | 11:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
