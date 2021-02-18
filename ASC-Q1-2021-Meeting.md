@@ -70,6 +70,7 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering (Josh)  |
+|           |        | * [Slides](files/2021-02-ASC/2021-02-ASC-Meeting.pdf "Meeting Slides PDF")
 | 10:05 am  | 10:15  |  Discuss 2021 quarterly meetings |
 | 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
@@ -99,6 +100,7 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering (Kathryn) |
+|           |        | * [Slides](files/2021-02-ASC/2021-02-ASC-Meeting.pdf "Meeting Slides PDF")
 | 10:05 am  | 10:35  | PMIx Standard PR Reading: Storage Working Group |
 |           |        | - https://github.com/pmix/pmix-standard/pull/280
 | 10:35 am  | 11:05  | PMIx Standard PR Reading: Functionality Slices Working Group |
