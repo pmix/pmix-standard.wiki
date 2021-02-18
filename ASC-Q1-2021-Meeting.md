@@ -91,6 +91,7 @@ All times in US Central. (Last Update: Feb. 2, 2021)
 | 12:10 pm  | 12:15  |  [PMIx 4.0 Released](https://github.com/pmix/pmix-standard/milestone/3) on Dec. 22, 2020 |
 | 12:15 pm  | 12:25  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
 | 12:25 pm  | 12:35  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
+|           |        | * [v5 Slides](files/2021-02-ASC/pmix-v5.pdf "v5 Slides PDF")
 | 12:35 pm  |  1:00  |  Additional Discussion Items |
 
 
