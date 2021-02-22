@@ -36,7 +36,7 @@ The teleconference information is shared via a private link. Contact someone in 
 
  > Dynamic Workflow will focus on defining APIs/attributes by which dynamic applications can interact with the system management stack to request allocation changes, spawn and terminate processes, and other actions associated with workflow control. Initial efforts are expected to target Data Analytic (e.g., Spark) paradigms and then extend to look at typical AI (e.g., TensorFlow) operations. Some capability (e.g., PMIx_Allocate_resources and PMIx_Job_control) already exists, and so one of the WGs tasks will be to promote adoption and identify impedance mismatches between the dynamic workflow community and the existing PMIx definitions.
 
- * **Working Group Champion**: Jai Dayal (Intel)
+ * **Working Group Champion**: Jai Dayal (Intel), **Co Champion**: Kshitij Mehta (ORNL)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
  * **Meeting**: Friday's at 1 pm (Central)
  * **[Presentations](https://pmix.org/dynamicswg)**
