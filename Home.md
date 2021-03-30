@@ -7,7 +7,7 @@
 
 The PMIx standardization process is defined in the PMIx Governance document:
 
- * Current version of the [The PMIx Standard Governance Rules](https://pmix.org/wp-content/uploads/2020/01/pmix_governance-2020-01-27.pdf)
+ * Current version of the [The PMIx Standard Governance Rules](https://github.com/pmix/governance/releases/latest)
  * [Governance Repo](https://github.com/pmix/governance)
 
 ## Active Working Groups
@@ -66,6 +66,20 @@ To propose a new Use Case please file an Issue for discussion and select the "Us
 You do not need to know the specific PMIx interfaces that might apply to your use case to open an issue for discussion. A general overview of the use case and its needs is enough to get the conversation going. The PMIx community can help identify existing interfaces/attributes that can be used, and collaborate with you on new interfaces/attributes, where necessary.
 
 
+## Events
+
+* 2021 Events <a name="events_2021"></a>
+  * **[ECP Community BOF Days](https://www.exascaleproject.org/event/ecp-community-bof-days-2021/): Updates and Roadmap for the PMIx Community**
+    - Wednesday, March 31, 2021 from 11-12:30 US Eastern
+    - Slides
+  * PMIx Year-End 2020 Video
+    - [YouTube Link](https://youtu.be/JrGuvnySJlI)
+* 2020 Events <a name="events_2020"></a>
+  * _to be filled in from the archive_
+* 2019 Events <a name="events_2019"></a>
+  * _to be filled in from the archive_
+* 2018 Events <a name="events_2019"></a>
+  * _to be filled in from the archive_
 
 ## Meeting Information
 
