@@ -71,7 +71,7 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 * 2021 Events <a name="events_2021"></a>
   * **[ECP Community BOF Days](https://www.exascaleproject.org/event/ecp-community-bof-days-2021/): Updates and Roadmap for the PMIx Community**
     - Wednesday, March 31, 2021 from 11-12:30 US Eastern
-    - Slides
+    - [Slides](files/2021-03-ECP "Overview Slides)
   * PMIx Year-End 2020 Video
     - [YouTube Link](https://youtu.be/JrGuvnySJlI)
 * 2020 Events <a name="events_2020"></a>
