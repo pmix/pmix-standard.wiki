@@ -2,6 +2,8 @@
 
 [**Working Groups**](https://github.com/pmix/pmix-standard/wiki#active-working-groups)
 
+[**Events**](https://github.com/pmix/pmix-standard/wiki#events)
+
 **ASC [Quarterly Meetings](https://github.com/pmix/pmix-standard/wiki#pmix-administrative-steering-committee-asc-quarterly-meetings)**
 
  * [2021](https://github.com/pmix/pmix-standard/wiki#std_mtg_2021)
