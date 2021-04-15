@@ -21,24 +21,36 @@
  * Roll call for attendance/vote
    - Review voting eligibility
  * Call for new ASC Members
- * Governance PRs up for a vote: 
-   * Errata Change Process
+ * Governance PRs up for a vote:
+   * Errata Change Process (Josh)
      - https://github.com/pmix/governance/pull/29
-   * Major Text Change Process
+   * Major Text Change Process (Josh)
      - https://github.com/pmix/governance/pull/30
-   * Clarify that there are 2 Secretary positoins
+   * Clarify that there are 2 Secretary positions (Josh)
      - https://github.com/pmix/governance/pull/31
-   * Modify text for formal vote on provisional items
+   * Modify text for formal vote on provisional items (Kathryn)
      - https://github.com/pmix/governance/pull/32
+ * PMIx Standard PRs up for a Reading (Errata)
+   * Remove some stale language (Ralph)
+     - https://github.com/pmix/pmix-standard/pull/325
+ * PMIx Standard PRs up for a Reading (Provisional)
+   * Four missing data management functions (Ralph)
+     - https://github.com/pmix/pmix-standard/pull/332
+   * Add a data type constant for `pmix_nspace_t` (Ralph)
+     - https://github.com/pmix/pmix-standard/pull/334
+   * Add a few simple, but helpful macros (Ralph)
+     - https://github.com/pmix/pmix-standard/pull/331
+   * Provide access to resource usage for processes and nodes (Ralph)
+     - https://github.com/pmix/pmix-standard/pull/335
  * PMIx Standard PRs up for a Reading and First Vote
-   * Clarify three roles of consumers of the PMIx interface
+   * Clarify three roles of consumers of the PMIx interface (Josh)
      - https://github.com/pmix/pmix-standard/pull/327
-   * Chapter 2 text changes
+   * Chapter 2 text changes (Dave)
      - https://github.com/pmix/pmix-standard/pull/347
-   * MPI Sessions Use Case
+   * MPI Sessions Use Case (Swaroop)
      - https://github.com/pmix/pmix-standard/pull/349
  * PMIx Standard PRs up for a Second Vote:
-   * Add appendix with use case descriptions
+   * Add appendix with use case descriptions (Stephen)
      - https://github.com/pmix/pmix-standard/pull/328
  * PMIx 4.1 release planning/strategy
  * PMIx 5.0 release planning/strategy
@@ -64,9 +76,9 @@ We will try to keep to this timeline as best as we can. However, discussion item
 **We will start roll call promptly at 10:15 am on May 11.**
 After this point, the co-chairs may decide, during the meeting, to adjust the timeline based on the discussion.
 
-All times in US Central. (Last Update: --, 2021)
+All times in US Central. (Last Update: April 15, 2021)
 
-#### May 11 (10 am - 1 pm US Central Daylight Time) 
+#### May 11 (10 am - 1 pm US Central Daylight Time)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering (Josh)  |
@@ -74,27 +86,31 @@ All times in US Central. (Last Update: --, 2021)
 | 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
-| 10:25 am  | 10:35  | Governance PR Second Vote
+| 10:25 am  | --:--  | Governance: Reading and First vote
 |           |        | * ...
-| 10:35 am  | 11:05  | PMIx Standard PR Reading |
+| --:-- am  | --:--  | PMIx Standard: Reading and First Vote|
 |           |        | * ...
-| 11:50 am  | 12:05  | ~Break~ | 
-| 12:05 pm  | 12:10  |  _**(Announce Voting Results)**_ |
-| 12:15 pm  | 12:25  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
-| 12:25 pm  | 12:35  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
-| 12:35 pm  |  1:00  |  Additional Discussion Items |
+| --:-- am  | --:--  | PMIx Standard: Second Vote |
+|           |        | * ...
+| --:-- am  | --:--  | ~Break~ |
+| --:-- pm  | --:--  |  _**(Announce Voting Results)**_ |
+| --:-- pm  | --:--  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
+| --:-- pm  | --:--  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
+| --:-- pm  |  1:00  |  Additional Discussion Items |
 
 
 #### May 13 (10 am - 1 pm US Central Daylight Time)
 |Start      | End    | Topic  |
 |-----------|--------|---------------------------------------------------------------------------|
 | 10:00 am  | 10:05  | Gathering (Kathryn) |
-| 10:05 am  | 10:35  | PMIx Standard PR Reading |
+| 10:05 am  | --:--  | Governance: Reading and First vote |
 |           |        | * ...
-| 11:05 am  | 11:30  | Plenary: Governance Items
+| --:-- am  | --:--  | PMIx Standard: Reading and First Vote|
 |           |        | * ...
-| 11:45 am  | 12:00  | Break
-| 12:00 pm  | 12:05  |  _**(Announce Voting Results)**_ |
+| --:-- am  | --:--  | Plenary:
+|           |        | * ...
+| --:-- am  | --:--  | Break
+| --:-- pm  | --:--  |  _**(Announce Voting Results)**_ |
 | 12:35 pm  | 12:55  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
