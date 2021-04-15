@@ -22,11 +22,24 @@
    - Review voting eligibility
  * Call for new ASC Members
  * Governance PRs up for a vote: 
-   * ...
- * PMIx Standard PRs up for a vote:
-   * ...
- * PMIx Standard PRs up for a Reading
-   * ...
+   * Errata Change Process
+     - https://github.com/pmix/governance/pull/29
+   * Major Text Change Process
+     - https://github.com/pmix/governance/pull/30
+   * Clarify that there are 2 Secretary positoins
+     - https://github.com/pmix/governance/pull/31
+   * Modify text for formal vote on provisional items
+     - https://github.com/pmix/governance/pull/32
+ * PMIx Standard PRs up for a Reading and First Vote
+   * Clarify three roles of consumers of the PMIx interface
+     - https://github.com/pmix/pmix-standard/pull/327
+   * Chapter 2 text changes
+     - https://github.com/pmix/pmix-standard/pull/347
+   * MPI Sessions Use Case
+     - https://github.com/pmix/pmix-standard/pull/349
+ * PMIx Standard PRs up for a Second Vote:
+   * Add appendix with use case descriptions
+     - https://github.com/pmix/pmix-standard/pull/328
  * PMIx 4.1 release planning/strategy
  * PMIx 5.0 release planning/strategy
  * Plenary discussion items
