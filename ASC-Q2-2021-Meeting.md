@@ -86,17 +86,39 @@ All times in US Central. (Last Update: April 15, 2021)
 | 10:15 am  | 10:25  |  Roll Call, Vote on New ASC Members, Call for New ASC Members |
 |           |        |  - Roll call
 |           |        |  - Call for New ASC Members
-| 10:25 am  | --:--  | Governance: Reading and First vote
-|           |        | * ...
-| --:-- am  | --:--  | PMIx Standard: Reading and First Vote|
-|           |        | * ...
-| --:-- am  | --:--  | PMIx Standard: Second Vote |
-|           |        | * ...
-| --:-- am  | --:--  | ~Break~ |
-| --:-- pm  | --:--  |  _**(Announce Voting Results)**_ |
-| --:-- pm  | --:--  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
-| --:-- pm  | --:--  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
-| --:-- pm  |  1:00  |  Additional Discussion Items |
+| 10:25 am  | 11:15  | Governance: Reading and First vote
+|           |        | * Errata Change Process (Josh - 15 min)
+|           |        |  - https://github.com/pmix/governance/pull/29
+|           |        | * Major Text Change Process (Josh - 15 min)
+|           |        |  - https://github.com/pmix/governance/pull/30
+|           |        | * Clarify that there are 2 Secretary positions (Josh - 5 min)
+|           |        |  - https://github.com/pmix/governance/pull/31
+|           |        | * Modify text for formal vote on provisional items (Kathryn - 15 min)
+|           |        |  - https://github.com/pmix/governance/pull/32
+| 11:15 am  | 11:20  | PMIx Standard: Reading and First Vote (Errata) |
+|           |        | * Remove some stale language (Ralph - 5 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/325
+| 11:20 am  | 11:25  | PMIx Standard: Second Vote |
+|           |        | * Add appendix with use case descriptions (Stephen - 5 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/328
+| 11:25 am  | 11:30  | ~Break~ |
+| 11:30 am  | 12:15  | PMIx Standard: Reading and First Vote (Provisional)
+|           |        | * Four missing data management functions (Ralph - 15 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/332
+|           |        | * Add a data type constant for `pmix_nspace_t` (Ralph - 5 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/334
+|           |        | * Add a few simple, but helpful macros (Ralph - 10 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/331
+|           |        | * Provide access to resource usage for processes and nodes (Ralph - 15 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/335
+| 12:15 am  | 12:55  | PMIx Standard: Reading and First Vote (Text Changes)
+|           |        | * Clarify three roles of consumers of the PMIx interface (Josh - 10 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/327
+|           |        | * Chapter 2 text changes (Dave - 15 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/347
+|           |        | * MPI Sessions Use Case (Swaroop - 15 min)
+|           |        |  - https://github.com/pmix/pmix-standard/pull/349
+| 12:55 pm  |  1:00  |  Additional Discussion Items |
 
 
 #### May 13 (10 am - 1 pm US Central Daylight Time)
@@ -111,6 +133,8 @@ All times in US Central. (Last Update: April 15, 2021)
 |           |        | * ...
 | --:-- am  | --:--  | Break
 | --:-- pm  | --:--  |  _**(Announce Voting Results)**_ |
+| --:-- pm  | --:--  |  [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) Planning |
+| --:-- pm  | --:--  |  [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) Planning |
 | 12:35 pm  | 12:55  |  Working Group Updates |
 |           |        |  - Client Separation / Implementation Agnostic Document Working Group
 |           |        |  - Slicing/Grouping of functionality Working Group
