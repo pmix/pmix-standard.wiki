@@ -91,6 +91,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Slicing/Grouping of Functionality
    * Dynamic Workflows
    * Storage
+   * Tools 
    * Open Call for New Working Groups
  * Technical and Use Case presentations
    * Role of PMIx with Containers in HPC Environments (Josh ~ 10 min)
