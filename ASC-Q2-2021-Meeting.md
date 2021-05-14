@@ -113,7 +113,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Attendance
 |Person      | Institution    | Day 1 | Day 2 |
-|-----------|--------|--------|-------| -----|
+|------------|----------------|-------|-------|
 |Josh Hursey | (IBM) | Day 1 | Day 2 |
 |Aurelien Bouteiller | (UTK) | Day 1 | Day 2| 
 |Swaroop Pophale | (ORNL) | Day 1 | Day 2 |
@@ -130,16 +130,16 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 1: May 11, 2021
 
-1. Introduction / meeting schedule
-2. Roll call
+### Introduction / meeting schedule
+### Roll call
   * First time: Amazon AWS
-3. PR #328 (Stephen Herbein): appendix with MPI wire-up use case and tools use case; no major changes since last votes, just a rebase
+### PR #328 (Stephen Herbein): appendix with MPI wire-up use case and tools use case; no major changes since last votes, just a rebase
   * No questions
-4. PR #349 (Swaroop Pophale): appendix with MPI Sessions use case; reading
+### PR #349 (Swaroop Pophale): appendix with MPI Sessions use case; reading
   * No questions
-5. PR #327 (Josh Hursey): clarify roles of consumers of the PMIx interface; reading
+### PR #327 (Josh Hursey): clarify roles of consumers of the PMIx interface; reading
   * Q: what about “all-roles”; discussion settled in favor of removing all-roles in favor of fully enumerated roles, revision vote will be held tomorrow
-6. PR #347 (Dave Solt): chapter 2 changes
+### PR #347 (Dave Solt): chapter 2 changes
 Review changes read previously (last year)
   * TODO: insert dave slides
   * Note - dave’s footer says asc q1-2020 meeting, likely initial reading date and read again 5/11/21
@@ -148,30 +148,30 @@ Review changes read previously (last year)
   * Does the new text disallow that clients can create “pmix_xyz” attribute strings? Yes, we should clarify that the clients/tools cannot do that. There is a technical problem because servers use the client interface; and servers should be able to do this? It causes potential namespace conflict problems, but pmix_ is the way we recognize predefined server keys (which have a different behavior); we have not resolved that greater issue yet; we will need to come back to it later.
   * Suggested change (to be added on ticket) fix the symbols problem, defer the string problem to later: Users shall not use the \textbf{\code{"PMIX_"}}, \textbf{\code{"PMIx_"}}, or \textbf{\code{"pmix_"}} prefixes for symbols in their code so as to avoid symbol conflicts with \ac{PMIx} implementations.
 Revision exception vote tomorrow
-7. Governance PR #29: (Josh Hursey) errata changes process; reading
+### Governance PR #29: (Josh Hursey) errata changes process; reading
   * No questions
-8. Governance PR #30: (Josh Hursey) major text changes; reading
+### Governance PR #30: (Josh Hursey) major text changes; reading
   * No  questions
-9. Governance PR #32: (Kathyrn Mohror) Modify text for formal vote on provisional items; reading 
+### Governance PR #32: (Kathyrn Mohror) Modify text for formal vote on provisional items; reading 
   * No questions
-10. PR #332: (Brian Barrett/Ralph) Four missing data management functions; reading
+### PR #332: (Brian Barrett/Ralph) Four missing data management functions; reading
   * Const change will go as revision exception
   * in/out reordering; Ken to propose another param order; we will need to update (unreleased) openPMIX 4.1 and PRTE 2.0
   * Revision exception vote; then provisional vote
-11. PR #334: (Brian Barrett/Ralph) Add a data type constant for pmix_nspace_t ; reading
+### PR #334: (Brian Barrett/Ralph) Add a data type constant for pmix_nspace_t ; reading
   * No questions
-12. PR #331: (Brian Barrett/Ralph)  Add a few simple, but helpful macros; reading
+### PR #331: (Brian Barrett/Ralph)  Add a few simple, but helpful macros; reading
   * XFER comment1 (see ticket); it;s a simple copy
   * XFER comment2 (see ticket); should it be XFER_PROCID or PROCID_XFER?
   * Aurelien will follow-up with PR suggestion, note to also include “d,s” for macro args for clarity
-13. PR #335: (Brian Barrett/Ralph) Provide access to resource usage for processes and nodes ; reading
+### PR #335: (Brian Barrett/Ralph) Provide access to resource usage for processes and nodes ; reading
 Comments related to descriptions for fields (see ticket)
   * Should the reports be in kB? Size_t? Stay as float MB? Size_t should be enough and precise, but less portable than float (if reading data blob from another machine w/ different architecture); 
 Having a structure could ‘lock-in’ current fields, some people expressed that having accessors could be better
   * Comment on ticket : can decorate with RANGE_SESSION etc; people agreed
   * No implementation for some attributes in OpenPMIX
 Need more info about the next step; will discuss it with Ralph Castain before thursday if possible
-14. PR #325 (Biran Barret/Ralph) stale language; reading
+### PR #325 (Biran Barret/Ralph) stale language; reading
   * No questions on content
   * Moving the V4.0 to V4.1 should be another PR
 
