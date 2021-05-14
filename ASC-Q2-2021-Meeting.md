@@ -13,6 +13,8 @@
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated an exact start/end timing is not guaranteed and some items may float to the second day. If you are not able to attend the full meeting and are presenting then please let the co-chairs know and we can plan accordingly.
 
+ * Meeting [Slides](files/2021-05-ASC/2021-05-ASC-Meeting.pdf "PMIx ASC Meeting Slides PDF")
+
 #### Day 1: May 11 (10 am - 1 pm US Central Daylight Time)
 
 |Start      | End    | Topic  |
@@ -100,10 +102,11 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Slicing/Grouping of Functionality
    * Dynamic Workflows
    * Storage
-   * Tools 
+   * Tools
    * Open Call for New Working Groups
  * Technical and Use Case presentations
-   * Role of PMIx with Containers in HPC Environments (Josh ~ 10 min)
+   * Role of PMIx with Containers in HPC Environments (Josh ~ 20 min)
+     - [Video](https://youtu.be/wCbxFaXrKzk "PMIx with Containers Video") , [Slides](files/2021-05-ASC/2021.05.13-PMIx-ASC-2Q-2021-Hursey.pdf "PMIx with Containers Slides PDF")
  * Additional discussion items
 
 # Meeting Notes:
