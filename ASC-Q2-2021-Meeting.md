@@ -111,6 +111,24 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 # Meeting Notes:
 
+## Attendance
+
+Josh Hursey | (IBM) | Day 1 | Day 2
+Aurelien Bouteiller | (UTK) | Day 1 | Day 2
+Swaroop Pophale | (ORNL) | Day 1 | Day 2
+Brian Barrett | (Amazon) | Day 1 |
+Stephen Herbein | (LLNL) | Day 1 | Day 2
+Howard Pritchard | (LANL) | Day 1 | Day 2
+Kathryn Mohror | (LLNL) | Day 1 | Day 2
+Ken Raffenetti | (ANL) | Day 1 | Day 2
+Thomas Naughton | (ORNL) | Day 1 | Day 2
+David Solt | (IBM) | Day 1 | Day 2
+Michael Karo | (Altair) | | Day 2
+Isaías A. Comprés | (TUM) | | Day 2
+
+
 ## Day 1: May 11, 2021
+
+
 
 ## Day 2: May 13, 2021
