@@ -40,6 +40,18 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
  * **Meeting**: Friday's at 1 pm (Central)
  * **[Presentations](https://pmix.org/dynamicswg)**
+
+### Tools Working Group
+
+ > The large scale and dynamic behaviour of current and post-exascale HPC installations require updates to existing tools and the creation of new ones.  This working group will update and extend the tools API to assist in the development of highly-scalable tools. Tool portability will be enhanced.  The tools interface will be extended with feedback and control mechanisms for both design time and online tools.
+
+ * **Working Group Champion**: Isaías A. Comprés (TUM)
+ * **Mailing list**: https://groups.google.com/g/pmix-forum-wg-tools
+ * **Meeting**: TBA in June 2021
+ * **Repository**: https://github.com/pmix/pmix-wg-tools
+
+## Working Groups on Hold
+
 ### Storage Working Group
 
  > Storage will investigate APIs/attributes by which applications, schedulers, and other subsystems can interact with storage subsystems. This can include the parallel file system (e.g., Lustre and GPFS) and non-file-based storage (e.g., DAOS), as well as caching mechanisms (e.g., burst buffers and network-near NVRAM caches). Expected areas might include:
@@ -50,8 +62,6 @@ The teleconference information is shared via a private link. Contact someone in 
 
  * **Working Group Champion**: Shane Snyder (Argonne Nat. Lab.)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-storage
- * **Meeting**: Monday's at 3 pm (Central)
-
 
 ## Use Cases
 
