@@ -1,4 +1,4 @@
-# PMIx Standard Administrative Steering Committee (ASC) 2Q 2021 Meeting
+# PMIx Standard Administrative Steering Committee (ASC) 3Q 2021 Meeting
 
  * **Date**: July 20 & July 22, 2021
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
