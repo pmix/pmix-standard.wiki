@@ -46,7 +46,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Clarify three roles of consumers of the PMIx interface (Josh ~ 5 min)
     - https://github.com/pmix/pmix-standard/pull/327
 * PMIx Standard PRs up for a Reading and First Vote
-  * ...
+  * Return Codes (Dave ~ 15 min)
+    - https://github.com/pmix/pmix-standard/pull/350
 * Governance PRs up for a second vote:
   * Errata Change Process (Josh ~ 5 min)
     - https://github.com/pmix/governance/pull/29
@@ -57,9 +58,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Clarify that there are 2 Secretary positions (Josh ~ 5 min)
     - https://github.com/pmix/governance/pull/31
 * PMIx Standard PRs up for a Reading (Provisional)
-  * ...
+  * None
 * PMIx Standard PRs up for a Reading (Errata)
-  * ...
+  * None
 * Plenary discussion items
   * ...
 * Revision Exception Votes
@@ -75,6 +76,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 4Q 2021 (Oct. 1 - Dec. 31) - Virtual
  - 2 day: Tues., Oct. 26 & Thurs., Oct. 28
 ```
+ * Suggested 2022 quarterly meetings dates and plans
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
