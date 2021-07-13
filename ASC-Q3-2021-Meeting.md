@@ -79,6 +79,23 @@ This meeting has a floating agenda with specific synchronization points to keep 
  - 2 day: Tues., Oct. 26 & Thurs., Oct. 28
 ```
  * Suggested 2022 quarterly meetings dates and plans
+```
+ - 2 day meeting
+ - Suggest Tuesday & Thursday during the week
+1Q 2022
+  - Feb 15 & 17
+  - Feb 22 & 24
+2Q 2022
+  - May 3 & 5
+  - May 10 & 12
+3Q 2022
+  - Aug 9 & 11
+  - Aug 16 & 18
+4Q 2022
+  - Oct. 25 & 27
+  - Nov. 1 & 3
+  - Dec. 5 & 8
+```
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
