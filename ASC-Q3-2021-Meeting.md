@@ -68,6 +68,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Administrative and Working Group Agenda Items
 
+ * SPI Project Link:
+   * [https://www.spi-inc.org/projects/pmix/](https://www.spi-inc.org/projects/pmix/)
  * Review 2021 quarterly meetings dates and plans
 ```
 3Q 2021 (July 1 - Sept. 30) - Virtual
