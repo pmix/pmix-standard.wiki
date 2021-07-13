@@ -19,7 +19,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
-| 10:00 am  | 10:05 am | Gathering (Josh)
+| 10:00 am  | 10:05 am | Gathering (Kathryn)
 | 10:05 am  | 10:10 am | Roll Call (**We will start roll call promptly at this time**)
 | 10:10 am  | 11:30 am | _Discussion of agenda items_
 | 11:30 am  | 11:45 am | **_Break_**
@@ -29,7 +29,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
-| 10:00 am  | 10:05 am | Gathering (Kathryn)
+| 10:00 am  | 10:05 am | Gathering (Josh)
 | 10:05 am  | 11:30 am | _Discussion of agenda items_
 | 11:30 am  | 11:50 am | **_Voting and Break_** [Doodle Vote Link](https://doodle.com/poll/n3uz9spq42u5s3ur)
 | 11:50 am  | 12:30 am | _Administrative and Working Group agenda items_
