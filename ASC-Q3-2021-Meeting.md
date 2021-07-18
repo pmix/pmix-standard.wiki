@@ -107,7 +107,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Client Separation / Implementation Agnostic Document
    * Slicing/Grouping of Functionality
    * Dynamic Workflows
-   * Storage
    * Tools
    * Open Call for New Working Groups
  * Technical and Use Case presentations
