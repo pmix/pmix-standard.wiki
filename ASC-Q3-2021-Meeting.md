@@ -38,6 +38,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
+* 4Q 2021 Meeting Location
+  * Vote on omission of a face-to-face meeting for 2021
 * PMIx Standard PRs up for a Second Vote:
   * MPI Sessions Use Case (Swaroop ~ 5 min)
     - https://github.com/pmix/pmix-standard/pull/349
