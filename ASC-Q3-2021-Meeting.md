@@ -120,20 +120,20 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Attendance
 |Person             | Institution           | Day 1 | Day 2 |
 |-------------------|-----------------------|-------|-------|
-|  Josh Hursey      | IBM                   |   X   |       |
-|  Michael Karo     | Altair                |   X   |       |
-|  Thomas Naughton  | ORNL                  |   X   |       |
-|  Kathryn Mohror   | LLNL                  |   X   |       |
-|  Ken Raffenetti   | ANL                   |   X   |       |
-|  John Delsignore  | Perforce/TotalView    |   X   |       |
-|  Isaias Compres   | TU Munich             |   X   |       |
-|  Stephen Herbein  | LLNL                  |   X   |       |
-|  Thomas Hines     | TTU - "Tenn. Tech."   |   X   |       |
-|  Nat Shineman     | OSU                   |   X   |       |
-|  Dave Solt        | IBM                   |   X   |       |
+|  Josh Hursey      | IBM                   |   X   |   X   |
+|  Michael Karo     | Altair                |   X   |   X   |
+|  Thomas Naughton  | ORNL                  |   X   |   X   |
+|  Kathryn Mohror   | LLNL                  |   X   |   X   |
+|  Ken Raffenetti   | ANL                   |   X   |   X   |
+|  John Delsignore  | Perforce/TotalView    |   X   |   X   |
+|  Isaias Compres   | TU Munich             |   X   |   X   |
+|  Stephen Herbein  | LLNL                  |   X   |   X   |
+|  Thomas Hines     | TTU - "Tenn. Tech."   |   X   |   X   |
+|  Nat Shineman     | OSU                   |   X   |   X   |
+|  Dave Solt        | IBM                   |   X   |   X   |
 |  Guillaume Mercier | Inria                |   X   |       |
-|  Artem Polyakov   | Nvidia                |   X   |       |
-|  Swaroop Pophale  | ORNL                  |   X   |       |
+|  Artem Polyakov   | Nvidia                |   X   |   X   |
+|  Swaroop Pophale  | ORNL                  |   X   |   X   |
 
 
 ## Day 1: July 20, 2021
