@@ -192,4 +192,43 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 2: July 22, 2021
 
-...
+- PMIx Standard is officially a member of SPI
+  - https://www.spi-inc.org/projects/pmix/
+- Fill out the doodle poll for the 2022 quarterly meetings by Oct. 12
+  - https://doodle.com/poll/88df7c6axymabkim
+- Send officer nominations to Co-Chairs by Sept. 21
+- V4.1 release
+  - End of year at the latest
+  - Currently holding to determine if some tool interface updates from OpenPMIx will make it in time for the 4Q meeting.
+    - https://github.com/pmix/pmix-standard/issues/348
+  - Possible to release v4.1 without the tools updates, followed by a 4.2 with the tool updates from OpenPMIx.
+- V5.0 release
+  - Still targeting 4Q 2021 / 1Q 2022
+  - Will include large text changes from working groups that were voted in, use cases, and some provisional items.
+- Working group updates:
+  - Client Separation / Implementation Agnostic (Dave)
+    - Return codes passed first reading: https://github.com/pmix/pmix-standard/pull/350
+    - Working on Chapter 5,6,7 (e.g., fence, put, get, …)
+  - Slicing/Grouping of Functionality (Stephen)
+    - Working on Storage Use case w/ Shane
+    - Working on Debugger Use case updates w/ Ralph feedback, related to proposed change being brought forward
+    - Cross-version compatibility text in progress
+  - Tools (Isaias)
+    - New WG, prelim meeting to meet and greet.
+    - Defining objectives for the group, ideas discussed to develop
+      - Transaction / Malleability API
+      - Expand capabilities of PMIx into existing RMs, e.g., slurm
+      - Consider if MPIR support should be brought into standard
+      - Plan to be use case driven when exploring existing/new APIs
+      - Anticipate maybe post 5.0, to have time to explore
+      - Note: The fitting of existing APIs for the use cases and documenting that will be helpful to understand how to fit things together.
+  - Dynamic Workflows (Jai)
+    - Discussion: future of this WG
+      - Q: Is there someone that might have more time to help w/ leading this effort, or possibly place things on hold?
+      - Are there overlapping use cases with Tools WG, and/or distinct pieces that might be useful to share experiences.
+      - Possibly have WG chairs discuss and revisit at next monthly
+      - See if there are others interested in championing this WG
+  - Call for new WGs?
+    - None
+  - Next monthly meeting Aug. 12, 2021
+  - Next Quarterly meeting Oct 26 & 28, 2021
