@@ -97,7 +97,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 4Q 2022
   - Oct. 25 & 27
   - Nov. 1 & 3
-  - Dec. 5 & 8
+  - Dec. 6 & 8
 ```
  * ASC Membership
    * Vote on new ASC Members
