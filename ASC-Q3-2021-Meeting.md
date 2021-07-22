@@ -230,5 +230,5 @@ This meeting has a floating agenda with specific synchronization points to keep 
       - See if there are others interested in championing this WG
   - Call for new WGs?
     - None
-  - Next monthly meeting Aug. 12, 2021
-  - Next Quarterly meeting Oct 26 & 28, 2021
+- Next monthly meeting Aug. 12, 2021
+- Next Quarterly meeting Oct 26 & 28, 2021
