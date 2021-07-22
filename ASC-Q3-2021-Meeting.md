@@ -13,7 +13,7 @@
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated an exact start/end timing is not guaranteed and some items may float to the second day. If you are not able to attend the full meeting and are presenting then please let the co-chairs know and we can plan accordingly.
 
- * Meeting Slides (will be posted later)
+ * Meeting [Slides](files/2021-07-ASC/2021-07-ASC-Meeting.pdf "PMIx ASC Meeting Slides PDF")
 
 #### Day 1: July 20 (10 am - 1 pm US Central Daylight Time)
 
