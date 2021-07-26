@@ -2,6 +2,8 @@
 
 * Mailing list(s):
    * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
+* SPI Project Link:
+  * [https://www.spi-inc.org/projects/pmix/](https://www.spi-inc.org/projects/pmix/)
 
 ## Standardization Process
 
