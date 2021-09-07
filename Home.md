@@ -111,7 +111,7 @@ Monthly PMIx Standard Meeting:
   * [[2021-11-11|Meeting 2021-11-11]] Meeting
   * [[2021-10-14|Meeting 2021-10-14]] Meeting
   * [[2021-09-09|Meeting 2021-09-09]] Meeting
-  * [[2021-08-12|Meeting 2021-08-12]] Meeting
+  * 2021-08-12 Meeting - Canceled due to conflicts
   * 2021-07-08 - Canceled for ASC 3Q 2021 meeting
   * [[2021-06-10|Meeting 2021-06-10]] Meeting
   * 2021-05-13 - Canceled for ASC 2Q 2021 meeting
