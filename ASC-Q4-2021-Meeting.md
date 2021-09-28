@@ -40,17 +40,26 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * PMIx Standard PRs up for a Second Vote:
   * Return Codes (Dave ~ 5 min)
-    - https://github.com/pmix/pmix-standard/pull/350
+    - [https://github.com/pmix/pmix-standard/pull/350](https://github.com/pmix/pmix-standard/pull/350)
 * PMIx Standard PRs up for a Reading and First Vote
-  * None at this time
+  * Assign specific values to constants (Ralph/IAWG ~ 10 min)
+    - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
+  * Cross-Version Support Use Case (Josh ~ 15 min)
+    - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
 * Governance PRs up for a second vote:
   * None at this time
 * PMIx Standard PRs up for a Reading (Provisional)
   * None
 * PMIx Standard PRs up for a Reading (Errata)
-  * None
+  * Fix cut/paste issue with PMIX_DATA_ARRAY_DESTRUCT (Dave ~ 5 min)
+    - [https://github.com/pmix/pmix-standard/pull/355](https://github.com/pmix/pmix-standard/pull/355)
 * Plenary discussion items
-  * None at this time
+  * PMIx ABI (Josh/Dave/Ralph/John ~ 30-45 min)
+    - Motivating issue: [https://github.com/pmix/pmix-standard/issues/358](https://github.com/pmix/pmix-standard/issues/358)
+    - PR for PMIx constants: [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
+    - Repo to work on a set of headers: [https://github.com/pmix/pmix-abi](https://github.com/pmix/pmix-abi)
+    - Governance guidance: [https://github.com/pmix/governance/pull/34](https://github.com/pmix/governance/pull/34)
+    - Email discussion: [https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ](https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ)
 * Revision Exception Votes
   * None at this time
 
