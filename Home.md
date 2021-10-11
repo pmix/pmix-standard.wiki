@@ -26,23 +26,6 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-impl-agnostic
  * **Meeting**: Tuesday's at 9 am (Central)
 
-### Slicing/Grouping of functionality Working Group
-
- > Given the size and structure of the PMIx standard document, it can be difficult to find the PMIx components necessary for a given use-case. The goal of this working group is to provide a mechanism for focusing on the aspects of the standard that are of interest to a particular user/use-case.
-
- * **Working Group Champion**: Stephen Herbein (LLNL)
- * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-func-slices
- * **Meeting**: Wednesday's at 11 am (Central)
-
-### Dynamic Workflows Working Group
-
- > Dynamic Workflow will focus on defining APIs/attributes by which dynamic applications can interact with the system management stack to request allocation changes, spawn and terminate processes, and other actions associated with workflow control. Initial efforts are expected to target Data Analytic (e.g., Spark) paradigms and then extend to look at typical AI (e.g., TensorFlow) operations. Some capability (e.g., PMIx_Allocate_resources and PMIx_Job_control) already exists, and so one of the WGs tasks will be to promote adoption and identify impedance mismatches between the dynamic workflow community and the existing PMIx definitions.
-
- * **Working Group Champion**: Jai Dayal (Intel), **Co Champion**: Kshitij Mehta (ORNL)
- * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
- * **Meeting**: Friday's at 1 pm (Central)
- * **[Presentations](https://pmix.org/dynamicswg)**
-
 ### Tools Working Group
 
  > The large scale and dynamic behaviour of current and post-exascale HPC installations require updates to existing tools and the creation of new ones.  This working group will update and extend the tools API to assist in the development of highly-scalable tools. Tool portability will be enhanced.  The tools interface will be extended with feedback and control mechanisms for both design time and online tools.
@@ -62,8 +45,24 @@ The teleconference information is shared via a private link. Contact someone in 
         * Delete, move files to specified locations
         * Specify storage policy for a given job
 
- * **Working Group Champion**: Shane Snyder (Argonne Nat. Lab.)
+ * **(Former) Working Group Champion**: Shane Snyder (Argonne Nat. Lab.)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-storage
+
+### Slicing/Grouping of functionality Working Group
+
+ > Given the size and structure of the PMIx standard document, it can be difficult to find the PMIx components necessary for a given use-case. The goal of this working group is to provide a mechanism for focusing on the aspects of the standard that are of interest to a particular user/use-case.
+
+ * **(Former) Working Group Champion**: Stephen Herbein (LLNL)
+ * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-func-slices
+ * **Meeting**: Wednesday's at 11 am (Central)
+
+### Dynamic Workflows Working Group
+
+ > Dynamic Workflow will focus on defining APIs/attributes by which dynamic applications can interact with the system management stack to request allocation changes, spawn and terminate processes, and other actions associated with workflow control. Initial efforts are expected to target Data Analytic (e.g., Spark) paradigms and then extend to look at typical AI (e.g., TensorFlow) operations. Some capability (e.g., PMIx_Allocate_resources and PMIx_Job_control) already exists, and so one of the WGs tasks will be to promote adoption and identify impedance mismatches between the dynamic workflow community and the existing PMIx definitions.
+
+ * **(Former) Working Group Champion**: Jai Dayal (Intel), **Co Champion**: Kshitij Mehta (ORNL)
+ * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
+ * **[Presentations](https://pmix.org/dynamicswg)**
 
 ## Use Cases
 
