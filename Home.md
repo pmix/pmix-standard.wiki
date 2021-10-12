@@ -108,7 +108,7 @@ Monthly PMIx Standard Meeting:
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2021-12-09|Meeting 2021-12-09]] Meeting
   * [[2021-11-11|Meeting 2021-11-11]] Meeting
-  * [[2021-10-14|Meeting 2021-10-14]] Meeting
+  * 2021-10-14 - Canceled for ASC 4Q 2021 meeting
   * [[2021-09-09|Meeting 2021-09-09]] Meeting
   * 2021-08-12 Meeting - Canceled due to conflicts
   * 2021-07-08 - Canceled for ASC 3Q 2021 meeting
