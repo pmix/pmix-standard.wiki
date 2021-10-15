@@ -98,6 +98,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
  * Working Group Updates (~ 10-15 minutes each)
    * Client Separation / Implementation Agnostic Document
    * Tools
+   * Dynamic Workflows
    * Open Call for New Working Groups
  * Technical and Use Case presentations
    * Isaías A. Comprés Ureña: "Experiences with a Slurm and MPICH based Malleability Prototype"
