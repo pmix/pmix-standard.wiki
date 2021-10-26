@@ -24,7 +24,7 @@ The teleconference information is shared via a private link. Contact someone in 
 
  * **Working Group Champion**: David Solt (IBM)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-impl-agnostic
- * **Meeting**: Tuesday's at 9 am (Central)
+ * **Meeting**: Mondays at 1 pm (Central)
 
 ### Tools Working Group
 
