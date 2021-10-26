@@ -31,7 +31,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (Kathryn)
 | 10:05 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:50 am | **_Voting and Break_** [Doodle Vote Link](https://doodle.com)
+| 11:30 am  | 11:50 am | **_Voting and Break_** [Doodle Vote Link](https://doodle.com/poll/yfy37ixh8aervzwg) & [Officer Doodle Vote Link](https://doodle.com/poll/fesiftdua8pia73y)
 | 11:50 am  | 12:30 am | _Administrative and Working Group agenda items_
 | 12:30 am  | 12:45 pm | Technical and Use Case Presentation(s)
 | 12:45 am  |  1:00 pm | Closing discussion and wrap up
@@ -65,33 +65,21 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Administrative and Working Group Agenda Items
 
- * Review 2021 quarterly meetings dates and plans
+ * Review 2022 quarterly meetings dates and plans
 ```
-4Q 2021 (Oct. 1 - Dec. 31) - Virtual
- - 2 day: Tues., Oct. 26 & Thurs., Oct. 28
-```
- * Suggested 2022 quarterly meetings dates and plans
-   * [Doodle Poll](https://doodle.com/poll/88df7c6axymabkim)
-```
- - 2 day meeting
- - Suggest Tuesday & Thursday during the week
-1Q 2022
-  - Feb 15 & 17
-  - Feb 22 & 24
-2Q 2022
-  - May 3 & 5
-  - May 10 & 12
-3Q 2022
-  - Aug 9 & 11
-  - Aug 16 & 18
-4Q 2022
-  - Oct. 25 & 27
-  - Nov. 1 & 3
-  - Dec. 6 & 8
+1Q 2022 - Virtual
+  - Feb 15 & 17 (10 am - 1 pm US Central)
+2Q 2022 - Virtual
+  - May 10 & 12 (10 am - 1 pm US Central)
+3Q 2022 - Virtual (tentative)
+  - Aug 9 & 11 (10 am - 1 pm US Central)
+4Q 2022 - Virtual (tentative)
+  - Oct. 25 & 27 (10 am - 1 pm US Central)
 ```
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
+ * Election of "even year" Co-Chair and Secretary Positions
  * Release Planning
    * [PMIx 4.1 Release](https://github.com/pmix/pmix-standard/milestone/8) (Josh/Ralph ~ 5 min)
    * [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) (Ken/Dave ~ 5 min)
