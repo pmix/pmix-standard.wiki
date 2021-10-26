@@ -42,7 +42,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Return Codes (Dave ~ 5 min)
     - [https://github.com/pmix/pmix-standard/pull/350](https://github.com/pmix/pmix-standard/pull/350)
 * PMIx Standard PRs up for a Reading and First Vote
-  * Assign specific values to constants (Ralph/IAWG ~ 10 min)
+  * Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
     - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
   * Cross-Version Support Use Case (Josh ~ 15 min)
     - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
@@ -54,7 +54,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Fix cut/paste issue with PMIX_DATA_ARRAY_DESTRUCT (Dave ~ 5 min)
     - [https://github.com/pmix/pmix-standard/pull/355](https://github.com/pmix/pmix-standard/pull/355)
 * Plenary discussion items
-  * PMIx ABI (Josh/Dave/Ralph/John ~ 30-45 min)
+  * PMIx ABI (IAWG/Ralph/John ~ 30-45 min)
     - Motivating issue: [https://github.com/pmix/pmix-standard/issues/358](https://github.com/pmix/pmix-standard/issues/358)
     - PR for PMIx constants: [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
     - Repo to work on a set of headers: [https://github.com/pmix/pmix-abi](https://github.com/pmix/pmix-abi)
