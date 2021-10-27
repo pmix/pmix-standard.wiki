@@ -61,7 +61,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - Governance guidance: [https://github.com/pmix/governance/pull/34](https://github.com/pmix/governance/pull/34)
     - Email discussion: [https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ](https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ)
 * Revision Exception Votes
-  * None at this time
+  * Revision exception for assign specific values to constants (Ralph/John/IAWG ~ 10 min)
+    - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
 
 #### Administrative and Working Group Agenda Items
 
