@@ -6,6 +6,7 @@
 
 **ASC [Quarterly Meetings](https://github.com/pmix/pmix-standard/wiki#pmix-administrative-steering-committee-asc-quarterly-meetings)**
 
+ * [2022](https://github.com/pmix/pmix-standard/wiki#std_mtg_2022)
  * [2021](https://github.com/pmix/pmix-standard/wiki#std_mtg_2021)
  * [2020](https://github.com/pmix/pmix-standard/wiki#std_mtg_2020)
  * [2019](https://github.com/pmix/pmix-standard/wiki#std_mtg_2019)
