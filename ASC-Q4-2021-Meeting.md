@@ -189,4 +189,68 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 2: Oct. 28, 2021
 
-- ...
+- Intro
+- Planning for 2022 ASC meetings
+  - tentative dates found here: ASC-Q4-2021-Meeting
+  - https://github.com/pmix/pmix-standard/wiki/ASC-Q4-2021-Meeting#administrative-and-working-group-agenda-items
+- Call for new members and member organizations
+  - Kathryn to reach out to Norbert Eicker (JSC, aka Julich) as he expressed interest
+- Roll call passed
+  - Note: NVIDIA/Mellanox not present at roll-call
+- PR 359 takes a first step by defining values for most constants
+  - https://github.com/pmix/pmix-standard/pull/359
+  - Ralph to remove those constants that need further consideration
+  - Plan for first vote + Revision Exception in 4Q 2021 meeting
+  - Revision exception: pulled out some constants as discussed: changelog:
+    - https://github.com/pmix/pmix-standard/pull/359/commits/a256e08565ffb442e642ee6d0c4e6bb1b4167d32
+    - https://github.com/pmix/pmix-standard/pull/359/commits/296edb46c36ecf6356b341e6005a2521feb021e6
+    - There will be 2 votes yes/no as of tuesday; yes/no as of today
+  - Remark: Keep ABI/wire-protocol (interop) separate for now.
+- ABI Summary from Day 1
+  - General approval for defining an ABI paired with the PMIx Standard
+  - The IAWG will coordinate ABI development effort for now. Those interested should join.
+  - A pipeline approach will be used to bring in the ABI components instead of 1 big change.
+    - Rationale: Make it easier to chip away at the problem and review each segment
+  - Umbrella ABI issue to be used to coordinate the pipeline:
+    - https://github.com/pmix/pmix-standard/issues/365
+  - New issues for work in progress
+    - What do we mean by ABI https://github.com/pmix/pmix-standard/issues/364
+    - pmix_proc_t https://github.com/pmix/pmix-standard/issues/366
+    - pmix_key_t https://github.com/pmix/pmix-standard/issues/367
+- Voting block
+  - Everything passed except of PR 359 w/o revisions (it passed with revision)
+  - Kathryn and Thomas renewed for a new term \o/
+- Discussion about moving changes made to Open PMIx into standard tickets
+  - Ralph is trying to scale back involment in writing standard tickets and focus on implementation
+  - We need more people to step-up and take-on RFC changes into standard tickets/PRs
+  - Release timeline for PMIx 4.2, we’d like to have all these changes integrated
+- Release timeline for PMIx 5.0
+  - Is ABI part of 5.0 or is it not realistic timeline-wise? We have to have 2Qs before we can vote on 5.0
+  - Ralph would prefer to have it in v5, it could be in v6 if we have a strong driver to release v5 early
+  - List of v5 things: Storage support (provisional, will remain provisional barring implementation effort), use-cases, clarifications, nothing very major
+  - Consensus from discussion seems to be add ABI into v5 timeframe, but avoid having other large additions to have scope/time creep
+  - Remark: possibly worth reconsidering governance about large text changes (e.g., use cases) and if it can go into a minor or major release. We want the major text changes to undergo double review voting process but still be eligible for minor release if they are semantic neutral. Aurelien to prepare a PR on this topic.
+- Working Group Updates
+  - IA (David)
+    - Mainly been spending time on ABI items
+    - Return codes pushed through
+    - Review of IN vs. INOUT on APIs may need attention (help wanted item)
+  - Tools (Isaias)
+    - Work w/ debugger
+    - Malleability (see presentation later), not see need currently for additional APIs/attributes
+    - Containers - research project looking into this & use case
+    - Looking into generic topology description/format
+  - Dynamic Workflows (Justin)
+    - Justin W new lead and involved in many projects w/ interest in PMIx and looking at other use cases, to include workflows + MPI, etc.
+    - CANDLE (deep learning app) interesting possibility for using PMIx
+    - ExaWorks is also a possible candidate to leverage PMIx
+    - Working group may return to regular meeting schedule, contact Justin to coordinate.
+    - Tools WG meets bi-weekly at Wed 5pm Germany / 8am Pacific,
+    - Possibly interleave with off week for Tools WG
+- Open call for new WG
+  - No new
+  - Q: Ask if ABI might be good to have as own WG, or keep inside IAWG?
+    - No strong objections, so informally keep in IAWG
+- Technical presentations
+  - Presentation by Isaias
+    - TODO: Insert link to slides
