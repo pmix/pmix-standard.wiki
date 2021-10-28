@@ -98,7 +98,22 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Attendance
 |Person             | Institution           | Day 1 | Day 2 |
 |-------------------|-----------------------|-------|-------|
-|                   |                       |       |       |
+|  Josh Hursey      | IBM                   |  x    |  x    |
+|  Kathryn Mohror   | LLNL                  |  x    |  x    |
+|  Brice Goglin     | Inria                 |  x    |  x    |
+|  David Solt       | IBM                   |  x    |  x    |
+|  Howard Pritchard | LANL                  |  x    |  x    |
+|  Ken Raffenetti   | ANL                   |  x    |  x    |
+|  Nat Shineman     | OSU                   |  x    |  x    |
+|  Ralph Castain    | Nanook                |  x    |  x    |
+|  John Delsignore  | Perforce TotalView    |  x    |  x    |
+|  Justin Wozniak   | ANL                   |       |  x    |
+|  Isaias Compres   | TUM                   |  x    |  x    |
+|  Thomas Naughton  | ORNL                  |  x    |  x    |
+|  Aurelien Bouteiller | UTK                |  x    |  x    |
+|  Albeaus Bayucan  | Altair                |  x    |  x    |
+|  Norbert Eicker   | JSC                   |  x    |  x    |
+|  Jai Dyal         | Intel                 |  x    |  x    |
 
 
 
