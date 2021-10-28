@@ -91,6 +91,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Open Call for New Working Groups
  * Technical and Use Case presentations
    * Isaías A. Comprés Ureña: "Experiences with a Slurm and MPICH based Malleability Prototype"
+     * [Video Recording](https://youtu.be/wPvMB6o7xnM)
  * Additional discussion items
 
 # Meeting Notes:
