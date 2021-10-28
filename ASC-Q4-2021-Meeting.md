@@ -104,7 +104,88 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 1: Oct. 26, 2021
 
-- ...
+- Intro
+- PMIx Standard PRs (2nd votes)
+  - Return Codes
+    - #350 https://github.com/pmix/pmix-standard/pull/350
+    - Comment: Need to apply 1 revision exception to PR (voting will include that revision)
+- PMIx Standard PRs (Readings/1st votes)
+  - Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
+    - https://github.com/pmix/pmix-standard/pull/359
+  - Comment: May bump up against the ABI discussion, could be we need to revisit some points here if things identified needing change here.
+  - Comment: Question about how much this gets you toward ABI, recognized the structures are another key point. (See later discussion)
+  - Ralph: Also may need to consider padding in the structures
+  - John: Also dealt w/ these issues with the OpenMP versioning ABI.  Example: A downloadable header file on the openmp website that details everything for use with debugger/tool.  All needs from debugger side is defined in the header file.
+  - Ralph: Note, the Standard has everything, but question raised if better to create an agnostic header file.  The standard has all those details.
+  - John: The header file can offer convenience.  Some have even used the header to validate the specification/consistency. That header was stand-alone.
+  - See also open ticket https://github.com/pmix/pmix-abi/issues/1 with similar idea
+  - Segue to ABI and look at https://github.com/pmix/pmix-abi for working through this idea for headers.
+  - Started working for example to try and dlopen() openpmix library and use headers as proof of prototype.
+  - Note - ABI discussion being working on in Implementation Agnostic WG, and currently starting with the tool/client side as the driving use case.
+  - Reading through governance guidance regarding ABI: https://github.com/pmix/governance/pull/34
+    - Outline terms and the stages/release points when ABI changes occur
+    - John: Possibly useful to look into “semantic versioning”, (https://semver.org).  Gist: provide interfaces to get the versioning details (major, minor, patch) and that way you can easily get at the version and defines what levels can have capabilities change that introduce breakage.  Allows you to find a version that will work when running things in dynamic scenario.
+    - Ken: Question about how much this is a Standard vs. Implementation issue? A standard can publish the canonical interface for a version, but eventually the implementation is responsible for how you get at the (e.g., the hooks on how to get at the versioning, and underlying capabilities).
+    - Do  need some ability for tools/users to negotiate the versions. Put burden on tools and not users.
+    - Note - Linux rdma_core provides multiple ABI versions and possible good example for library that does this well. Also, see libfabric.
+    - Can be painful, but very useful to the end user
+    - Q: Any concerns about going down this path?
+    - Ralph: Some caution that adding too much burden to supporting this could be a problem in getting it supported/implemented (realistically).
+    - A prototype implementation may be a good way to guide standardization enhancements related to ABI versioning.
+    - The calls are often fairly simple, e.g., get version (maj, min, patch) and then call also call back into the library to see if library can support a given maj/min/patch, and if not then fail out.  Get supported version of library to tool and then have tool ask library if it supports a given version, yes/no.
+    - For OpenPMIx there is a table with backward ABI versioning and works as long as going backward.  This gets tested by packagers.
+    - Q: What about macros?
+    - Those are tougher. A few are very important beyond just convenience.  Maybe good idea to make those as a standardized interface, i.e., standardize those functions under those handy macros.
+    - Gist: Could have macros in the header, but in few cases there are macros that use non-standard functions. So suggestion to possibly take those non-standard underlying functions used in macros and propose those for addition to PMIx (standard), e.g., pmix_info_list_init().
+    - Seems good to have these as generic interfaces and avoid being too prescriptive (e.g., linked lists) in the standard itself.
+    - Gist: Convert macros to standardized API would make things easier (b/c the functionality of the macros are very helpful).
+    - David: In ABI review  -  Also looked at the pmix_value_t, currently a union, and is an item that would not want to add something larger that current largest item (to avoid growing that data structure).  Fairly confident this is not a major issue (fingers crossed).  But hopefully in good shape here.
+    - Josh: The other items is the pmix_proc_t, comments for ABI discussions?
+    - Ralph: Also item that is performance sensitive, b/c proc_t gets used/stored a lot.
+    - John: Are there explicit copy functions for proc_t structures, or are they just directly assignable?
+    - Proc_t’s are static array (256 char array) so know it is a fixed size, so know the stride length when using the data structure.
+    - Comment: PMIX_MAX_NSLEN in spec says minimum of 63 characters, but earlier PR (#359) included a default of 255.  Do we need to change the spec (advise to user, section 3.1).
+    - Are there creative solutions to avoid using these static arrays to avoid large memory consumption?
+    - Discussion of indirection/translation tables, but then how that should be manifested in the standard.
+    - One point raise was possibly using an encoding on the string (e.g., namespace as example) and fixed size prefix in string used to indicate the rest is a location.  Example: “@xyz” means the “@” tells that rest is location.
+    - Something like this was used in the RegEx to have similar encoding.
+    - Discuss some implementation impacts with such changes, e.g., break shared memory pieces due to move from fixed to variable length data.
+    - Q: If switch to pointer for proc_t instead of a fixed size, who is responsible for resource mgmt/cleanup?
+    - Comment that could possibly use reference counting in library b/c you are making PROC_CREATE/PROC_FREE calls that could be used for this.  Possibly something to look into.  But need to keep things lightweight and flexible.
+    - Kathryn enquires if the standardization of constants could cause backward incompatibilities
+      - Ralph: Standardizing things like error constants should be fine
+      - Ralph: Standardizing key sizes, namespace sizes etc could be more problematic; we could defer these to a separate PR were we can double check if that causes issues
+      - This is just one step toward the ABI, it will make the subsequent ABI pr’s easier to read/review
+      - Ralph will do a revision exception change to the PR 359 to remove anything that we still want to discuss and present again on Thursday.
+      - A (new) overarching issue on ABI will have a ‘checklist’ that will track all the attached PRs steps.
+    - Aurelien: What about the abi-header repo being separate from the main standard repo?
+      - David: we did not intend it to be ‘separate’ forever, it is a placeholder for WIP
+      - Josh: we will add some text to the governance document when this is fleshed out
+- Cross-Version Support Use Case (Josh ~ 15 min)
+  - https://github.com/pmix/pmix-standard/pull/357
+  - Read
+  - Aurelien: What is the rationale for the piece of text about other libraries also having cross-version compat issues?
+    - Josh: interactions with users have highlighted that they often misunderstand that PMIX having solved its own cross-version issue doesn’t mean that it can solve all cross-version issues for all libraries
+  - Kathryn: should we add pmix_get_version as one of the ways of checking cross-version compatibility (along with pmix_query_info)
+    - Josh: sure can add to the list
+    - John: is the version string implementation dependent? It can be hard for users to parse arbitrary strings; we could have another issue to look into how to obtain a standardized version (e.g., MAJOR, MINOR, PATCH)
+    - Josh: we could add some text to get_version, get_version_ex etc about standardized formatting before we work on ABI? Consensus is to defer to ABI effort.
+  - This ticket will appear as-is for ballot (revision exception to add get_version changes has been discarded during discussion see above)
+- PMIx Standard PRs(Reading Errata)
+  - Fix cut/paste issue with PMIX_DATA_ARRAY_DESTRUCT (Dave ~ 5 min)
+    - https://github.com/pmix/pmix-standard/pull/355
+    - Read
+    - No comments
+- Plenary discussion items
+  - PMIx ABI (IAWG/Ralph/John ~ 30-45 min)
+    - Motivating issue: https://github.com/pmix/pmix-standard/issues/358
+    - PR for PMIx constants: https://github.com/pmix/pmix-standard/pull/359
+    - Repo to work on a set of headers: https://github.com/pmix/pmix-abi
+      - See notes above, See also #359 discussions
+    - Governance guidance: https://github.com/pmix/governance/pull/34
+      - See notes above
+    - Email discussion: https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ
+
 
 ## Day 2: Oct. 28, 2021
 
