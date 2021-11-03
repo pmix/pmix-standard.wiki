@@ -92,6 +92,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
  * Technical and Use Case presentations
    * Isaías A. Comprés Ureña: "Experiences with a Slurm and MPICH based Malleability Prototype"
      * [Video Recording](https://youtu.be/wPvMB6o7xnM)
+     * [Slides](files/2021-10-ASC/compres-PMIx-ASC-malleab-exp-20211025.pdf "PDF Slides: Experiences with a Slurm and MPICH based Malleability Prototype")
  * Additional discussion items
 
 # Meeting Notes:
