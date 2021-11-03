@@ -106,6 +106,20 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
+* 2022 Meetings <a name="mtg_2021"></a>
+  * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2022-12-08|Meeting 2022-12-08]] Meeting
+  * [[2022-11-10|Meeting 2022-11-10]] Meeting
+  * 2022-10-13 - Canceled for ASC 4Q 2022 meeting
+  * [[2022-09-08|Meeting 2022-09-08]] Meeting
+  * 2022-08-11 - Canceled for ASC 3Q 2022 meeting
+  * [[2022-07-14|Meeting 2022-07-14]] Meeting
+  * [[2022-06-09|Meeting 2022-06-09]] Meeting
+  * 2022-05-12 - Canceled for ASC 2Q 2022 meeting
+  * [[2022-04-14|Meeting 2022-04-14]] Meeting
+  * [[2022-03-10|Meeting 2022-03-10]] Meeting
+  * 2022-02-10 - Canceled for ASC 1Q 2022 Meeting
+  * [[2022-01-13|Meeting 2022-01-13]] Meeting
 * 2021 Meetings <a name="mtg_2021"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2021-12-09|Meeting 2021-12-09]] Meeting
