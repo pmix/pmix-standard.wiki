@@ -220,8 +220,8 @@ Monthly PMIx Standard Meeting:
    * https://github.com/pmix/RFCs
 * Implementations:
    * PMIx Reference Implementation (PRI):
-      * Website: https://pmix.org/
-      * Reference implementation: https://github.com/pmix/pmix
+      * Website: https://openpmix.github.io/
+      * Reference implementation: https://github.com/openpmix/openpmix
       * Paper: https://doi.org/10.1016/j.parco.2018.08.002
       * Mailing List: https://groups.google.com/forum/#!forum/pmix
    * PMI-1 / PMI-2
