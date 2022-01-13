@@ -13,6 +13,7 @@
 
 **ASC [Monthly Meetings](https://github.com/pmix/pmix-standard/wiki#meeting-information)**
 
+ * [2022](https://github.com/pmix/pmix-standard/wiki#mtg_2022)
  * [2021](https://github.com/pmix/pmix-standard/wiki#mtg_2021)
  * [2020](https://github.com/pmix/pmix-standard/wiki#mtg_2020)
  * [2019](https://github.com/pmix/pmix-standard/wiki#mtg_2019)
