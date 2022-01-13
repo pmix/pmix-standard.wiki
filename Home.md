@@ -106,7 +106,7 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
-* 2022 Meetings <a name="mtg_2021"></a>
+* 2022 Meetings <a name="mtg_2022"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2022-12-08|Meeting 2022-12-08]] Meeting
   * [[2022-11-10|Meeting 2022-11-10]] Meeting
