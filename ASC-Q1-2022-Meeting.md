@@ -39,14 +39,22 @@ This meeting has a floating agenda with specific synchronization points to keep 
 #### Agenda Items
 
 * PMIx Standard PRs up for a Second Vote:
+  * Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
+    - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
+  * Cross-Version Support Use Case (Josh ~ 15 min)
+    - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
+* PMIx Standard PRs up for a Reading and First Vote:
   * TBD
-* PMIx Standard PRs up for a Reading and First Vote
+* Governance PRs up for a Second Vote:
   * TBD
-* Governance PRs up for a second vote:
+* Governance PRs up for a Reading and First Vote:
+  * PR 36: RFC: allow major text changes to ship in minor releases (Aurelien)
+    - [https://github.com/pmix/governance/pull/36](https://github.com/pmix/governance/pull/36)
+  * PR 35: Update major release guidance (Ken)
+    - [https://github.com/pmix/governance/pull/35](https://github.com/pmix/governance/pull/35)
+* PMIx Standard PRs up for a Reading (Provisional):
   * TBD
-* PMIx Standard PRs up for a Reading (Provisional)
-  * TBD
-* PMIx Standard PRs up for a Reading (Errata)
+* PMIx Standard PRs up for a Reading (Errata):
   * TBD
 * Plenary discussion items
   * PMIx ABI (IAWG/Ken ~ 30-45 min)
