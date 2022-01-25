@@ -76,7 +76,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - Repo to work on a set of headers: [https://github.com/pmix/pmix-abi](https://github.com/pmix/pmix-abi)
     - Governance guidance: [https://github.com/pmix/governance/pull/34](https://github.com/pmix/governance/pull/34)
     - Email discussion: [https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ](https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ)
-* Revision Exception Votes
+* **Revision Exception Votes**
   * TBD
 
 #### Administrative and Working Group Agenda Items
