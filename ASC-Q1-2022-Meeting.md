@@ -38,25 +38,38 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
-* PMIx Standard PRs up for a Second Vote:
+* **PMIx Standard PRs up for a Second Vote**:
   * Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
     - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
   * Cross-Version Support Use Case (Josh ~ 15 min)
     - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
-* PMIx Standard PRs up for a Reading and First Vote:
-  * TBD
-* Governance PRs up for a Second Vote:
-  * TBD
-* Governance PRs up for a Reading and First Vote:
-  * PR 36: RFC: allow major text changes to ship in minor releases (Aurelien)
-    - [https://github.com/pmix/governance/pull/36](https://github.com/pmix/governance/pull/36)
-  * PR 35: Update major release guidance (Ken)
+* **PMIx Standard PRs up for a Reading and First Vote**:
+  * Touch up debugger attributes and constants (Ralph ~10 min)
+    - [https://github.com/pmix/pmix-standard/pull/382](https://github.com/pmix/pmix-standard/pull/382)
+  * Convert several macros to APIs (Ralph ~10 min)
+    - [https://github.com/pmix/pmix-standard/pull/383](https://github.com/pmix/pmix-standard/pull/383)
+  * Rework of material from Chapters 5-8 (Dave ~45 min)
+    - [https://github.com/pmix/pmix-standard/pull/387](https://github.com/pmix/pmix-standard/pull/387)
+* **Governance PRs up for a Second Vote**:
+  * None
+* **Governance PRs up for a Reading and First Vote**:
+  * PR 35: Update major release guidance (Ken ~5 min)
     - [https://github.com/pmix/governance/pull/35](https://github.com/pmix/governance/pull/35)
-* PMIx Standard PRs up for a Reading (Provisional):
-  * TBD
-* PMIx Standard PRs up for a Reading (Errata):
-  * TBD
-* Plenary discussion items
+  * PR 36: RFC: allow major text changes to ship in minor releases (Aurelien ~5 min)
+    - [https://github.com/pmix/governance/pull/36](https://github.com/pmix/governance/pull/36)
+* **PMIx Standard PRs up for a Reading (Provisional)**:
+  * Add several IOF attributes (Ralph ~5 min)
+    - [https://github.com/pmix/pmix-standard/pull/380](https://github.com/pmix/pmix-standard/pull/380)
+  * Add some missing attributes and one API for server support (Ralph ~5 min)
+    - [https://github.com/pmix/pmix-standard/pull/384](https://github.com/pmix/pmix-standard/pull/384)
+  * Provide static initializers for PMIx structs (Ralph ~5 min)
+    - [https://github.com/pmix/pmix-standard/pull/385](https://github.com/pmix/pmix-standard/pull/385)
+* **PMIx Standard PRs up for a Reading (Errata)**:
+  * Define when PMIX_PARENT_ID is set (Dave ~5 min)
+    - [https://github.com/pmix/pmix-standard/pull/376](https://github.com/pmix/pmix-standard/pull/376)
+  * Clarify PMIX_CMD_LINE in the spawn case (Dave ~5 min)
+    - [https://github.com/pmix/pmix-standard/pull/377](https://github.com/pmix/pmix-standard/pull/377)
+* **Plenary discussion items**
   * PMIx ABI (IAWG/Ken ~ 30-45 min)
     - Motivating issue: [https://github.com/pmix/pmix-standard/issues/358](https://github.com/pmix/pmix-standard/issues/358)
     - PR for PMIx constants: [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
