@@ -49,7 +49,12 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Convert several macros to APIs (Ralph ~10 min)
     - [https://github.com/pmix/pmix-standard/pull/383](https://github.com/pmix/pmix-standard/pull/383)
   * Rework of material from Chapters 5-8 (Dave ~45 min)
-    - [https://github.com/pmix/pmix-standard/pull/387](https://github.com/pmix/pmix-standard/pull/387)
+    - ~[https://github.com/pmix/pmix-standard/pull/387](https://github.com/pmix/pmix-standard/pull/387)~
+    - Above broken into 4 commits to help with review:
+      - [https://github.com/pmix/pmix-standard/pull/390](https://github.com/pmix/pmix-standard/pull/390)
+      - [https://github.com/pmix/pmix-standard/pull/391](https://github.com/pmix/pmix-standard/pull/391)
+      - [https://github.com/pmix/pmix-standard/pull/392](https://github.com/pmix/pmix-standard/pull/392)
+      - [https://github.com/pmix/pmix-standard/pull/393](https://github.com/pmix/pmix-standard/pull/393)
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
