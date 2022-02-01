@@ -9,7 +9,7 @@
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
 
-## Agenda (To be finalized on Feb. 1, 2022)
+## Agenda (Finalized on Feb. 1, 2022)
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated an exact start/end timing is not guaranteed and some items may float to the second day. If you are not able to attend the full meeting and are presenting then please let the co-chairs know and we can plan accordingly.
 
@@ -38,23 +38,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
-* **PMIx Standard PRs up for a Second Vote**:
-  * Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
-    - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
-  * Cross-Version Support Use Case (Josh ~ 15 min)
-    - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
-* **PMIx Standard PRs up for a Reading and First Vote**:
-  * Touch up debugger attributes and constants (Ralph ~10 min)
-    - [https://github.com/pmix/pmix-standard/pull/382](https://github.com/pmix/pmix-standard/pull/382)
-  * Convert several macros to APIs (Ralph ~10 min)
-    - [https://github.com/pmix/pmix-standard/pull/383](https://github.com/pmix/pmix-standard/pull/383)
-  * Rework of material from Chapters 5-8 (Dave ~45 min)
-    - ~[https://github.com/pmix/pmix-standard/pull/387](https://github.com/pmix/pmix-standard/pull/387)~
-    - Above broken into 4 commits to help with review:
-      - [https://github.com/pmix/pmix-standard/pull/390](https://github.com/pmix/pmix-standard/pull/390)
-      - [https://github.com/pmix/pmix-standard/pull/391](https://github.com/pmix/pmix-standard/pull/391)
-      - [https://github.com/pmix/pmix-standard/pull/392](https://github.com/pmix/pmix-standard/pull/392)
-      - [https://github.com/pmix/pmix-standard/pull/393](https://github.com/pmix/pmix-standard/pull/393)
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
@@ -74,6 +57,23 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - [https://github.com/pmix/pmix-standard/pull/376](https://github.com/pmix/pmix-standard/pull/376)
   * Clarify PMIX_CMD_LINE in the spawn case (Dave ~5 min)
     - [https://github.com/pmix/pmix-standard/pull/377](https://github.com/pmix/pmix-standard/pull/377)
+* **PMIx Standard PRs up for a Second Vote**:
+  * Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
+    - [https://github.com/pmix/pmix-standard/pull/359](https://github.com/pmix/pmix-standard/pull/359)
+  * Cross-Version Support Use Case (Josh ~ 15 min)
+    - [https://github.com/pmix/pmix-standard/pull/357](https://github.com/pmix/pmix-standard/pull/357)
+* **PMIx Standard PRs up for a Reading and First Vote**:
+  * Touch up debugger attributes and constants (Ralph ~10 min)
+    - [https://github.com/pmix/pmix-standard/pull/382](https://github.com/pmix/pmix-standard/pull/382)
+  * Convert several macros to APIs (Ralph ~10 min)
+    - [https://github.com/pmix/pmix-standard/pull/383](https://github.com/pmix/pmix-standard/pull/383)
+  * Rework of material from Chapters 5-8 (Dave ~45 min)
+    - ~[https://github.com/pmix/pmix-standard/pull/387](https://github.com/pmix/pmix-standard/pull/387)~
+    - Above broken into 4 commits to help with review:
+      - [https://github.com/pmix/pmix-standard/pull/390](https://github.com/pmix/pmix-standard/pull/390)
+      - [https://github.com/pmix/pmix-standard/pull/391](https://github.com/pmix/pmix-standard/pull/391)
+      - [https://github.com/pmix/pmix-standard/pull/392](https://github.com/pmix/pmix-standard/pull/392)
+      - [https://github.com/pmix/pmix-standard/pull/393](https://github.com/pmix/pmix-standard/pull/393)
 * **Plenary discussion items**
   * PMIx ABI (IAWG/Ken ~ 30-45 min)
     - Motivating issue: [https://github.com/pmix/pmix-standard/issues/358](https://github.com/pmix/pmix-standard/issues/358)
