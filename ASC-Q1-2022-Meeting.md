@@ -31,7 +31,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (Kathryn)
 | 10:05 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:50 am | **_Voting and Break_** [Doodle Vote Link](https://doodle.com/poll/yfy37ixh8aervzwg) & [Officer Doodle Vote Link](https://doodle.com/poll/fesiftdua8pia73y)
+| 11:30 am  | 11:50 am | **_Voting and Break_** [Doodle Vote Link](https://doodle.com/poll/)
 | 11:50 am  | 12:30 am | _Administrative and Working Group agenda items_
 | 12:30 am  | 12:45 pm | Technical and Use Case Presentation(s)
 | 12:45 am  |  1:00 pm | Closing discussion and wrap up
