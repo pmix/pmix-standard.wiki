@@ -124,7 +124,49 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 1: Feb. 15, 2022
 
-- 
+- Introductions / Pointers to notes, attendees doc, etc.
+- Governance PRs up for a Reading and First Vote:
+  - PR 35: Update major release guidance (Ken ~5 min)
+    - https://github.com/pmix/governance/pull/35
+  - PR 36: RFC: allow major text changes to ship in minor releases (Aurelien ~5 min)
+    - https://github.com/pmix/governance/pull/36
+    - Comment - “rebase” may be item to consider in this PR, point raised and clarification was that the only change should be rebase and nothing else to history.
+- PMIx Standard PRs up for a Reading (Provisional):
+  - Add several IOF attributes (Ralph ~5 min)
+    - https://github.com/pmix/pmix-standard/pull/380
+  - Add some missing attributes and one API for server support (Ralph ~5 min)
+    - https://github.com/pmix/pmix-standard/pull/384
+  - Provide static initializers for PMIx structs (Ralph ~5 min)
+    - https://github.com/pmix/pmix-standard/pull/385
+    - Comment - do these static initializers expose a problem with ABI goals?  Example, possibly with differences in alignment with different compilers.  Seems like this also occurs with other system libraries, so this cross-compiler data layout needs to work – so for PMIx ABI purposes, should work in practice (i.e., not alone other shared libs will hit this).
+- PMIx Standard PRs up for a Reading (Errata):
+  - Define when PMIX_PARENT_ID is set (Dave ~5 min)
+    - https://github.com/pmix/pmix-standard/pull/376
+    - Comment - regarding PMIX_PARENT_ID unable to know if not-set or not-supported.  Remark was at the App level this difference is one in the same, and why is not important for App (parent info not available).
+    - Comment - when tested with PRRTE, the parentID was not set.  Seems like just an oversight in the implementation.  Will check implementation.  If later think need to know that parent was a Tool, then could add a new attribute to clarify that case (if needed).
+  - Clarify PMIX_CMD_LINE in the spawn case (Dave ~5 min)
+    - https://github.com/pmix/pmix-standard/pull/377
+- PMIx Standard PRs up for a Second Vote:
+  - Assign specific values to constants (Ralph/John/IAWG ~ 10 min)
+    - https://github.com/pmix/pmix-standard/pull/359
+  - Cross-Version Support Use Case (Josh ~ 15 min)
+    - https://github.com/pmix/pmix-standard/pull/357
+- PMIx Standard PRs up for a Reading and First Vote:
+  - Touch up debugger attributes and constants (Ralph ~10 min)
+    - https://github.com/pmix/pmix-standard/pull/382
+  - Convert several macros to APIs (Ralph ~10 min)
+    - https://github.com/pmix/pmix-standard/pull/383
+    - Some discussion about why we have some inline functions in the abi.h file. This is just an implementation detail, what is specification important in this case is the macro definition, the fact that it gets implemented by having an inline function is irrelevant from a standard point of view.
+    - Change to pmix_setenv will be rolled-back (that is, pmix_setenv will also act as if putenv had been called).
+  - Rework of material from Chapters 5-8 (Dave ~45 min)
+    - https://github.com/pmix/pmix-standard/pull/387
+    - Above broken into 4 commits to help with review:
+      - https://github.com/pmix/pmix-standard/pull/390
+      - https://github.com/pmix/pmix-standard/pull/391
+      - https://github.com/pmix/pmix-standard/pull/392
+      - https://github.com/pmix/pmix-standard/pull/393
+    - NOTE: Stopping at 6.1.3 on 15feb2022 (day1)
+
 
 ## Day 2: Feb. 17, 2022
 
