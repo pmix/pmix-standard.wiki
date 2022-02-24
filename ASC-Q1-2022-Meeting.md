@@ -119,7 +119,20 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Attendance
 |Person             | Institution           | Day 1 | Day 2 |
 |-------------------|-----------------------|-------|-------|
-|                   |                       |       |       |
+|  Josh Hursey      |  IBM                  |  X    |   X   |
+|  Aurelien Bouteiller | UTK                |  X    |   X   |
+|  Michael Karo     |  Altair               |  X    |   X   |
+|  Howard Pritchard |  LANL                 |  X    |   X   |
+|  Ralph Castain    |  Nanook               |  X    |   X   |
+|  David Solt       |  IBM                  |  X    |   X   |
+|  Brice Goglin     |  Inria                |  X    |   X   |
+|  Thomas Naughton  |  ORNL                 |  X    |   X   |
+|  Nat Shineman     |  OSU                  |  X    |   X   |
+|  Ken Raffenetti   |  ANL                  |  X    |   X   |
+|  Norbert Eicker   |  JSC                  |  X    |   X   |
+|  Isaias Compres   |  TU Munich            |  X    |   X   |
+|  Jai Dayal        |  Intel                |  X    |       |
+|  Kathryn Mohror   |  LLNL                 |       |   X   |
 
 
 ## Day 1: Feb. 15, 2022
