@@ -170,4 +170,29 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 2: Feb. 17, 2022
 
-- 
+- PMIx Standard PRs up for a Reading and First Vote:
+  - Rework of material from Chapters 5-8 (Dave ~45 min)
+  - https://github.com/pmix/pmix-standard/pull/387
+  - Above broken into 4 commits to help with review:
+    - https://github.com/pmix/pmix-standard/pull/390
+    - https://github.com/pmix/pmix-standard/pull/391
+    - https://github.com/pmix/pmix-standard/pull/392
+    - https://github.com/pmix/pmix-standard/pull/393
+    - NOTE: Stopping at 6.1.3 on 15feb2022 (day1)
+    - Continue from Day1 (#392)
+    - PR #392 PMIX_LOCAL_PROCS - backout the additions in this PR, create a new PR with the corrected changes that clarify the intent is to get the procs at the given proc, or if not have any proc info can pass host or nodeid to get the target list of procs.
+    - PR #391 - revision exception (see PR comments)
+    - Suggestion for new PR related to #391 to pull Query “Outputs” into new subsection for clarity
+- Plenary discussion items
+  - PMIx ABI (IAWG/Ken ~ 30-45 min)
+    - Motivating issue: https://github.com/pmix/pmix-standard/issues/358
+    - PR for PMIx constants: https://github.com/pmix/pmix-standard/pull/359
+    - Repo to work on a set of headers: https://github.com/pmix/pmix-abi
+    - Governance guidance: https://github.com/pmix/governance/pull/34
+    - Email discussion: https://groups.google.com/g/pmix-forum/c/3FPXZ-k4XMw/m/FDkYWjxCCAAJ
+- Revision Exception Votes
+  - PR #391, PR #392
+- Vote results
+  - Everything passed (391/392 had non-unanimous spread between with/without revision, with revision had more votes so it will be enacted)
+- Administrative and Working Group Agenda Items
+- Review 2022 quarterly meetings dates and plans
