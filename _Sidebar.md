@@ -4,6 +4,8 @@
 
 [**Events**](https://github.com/pmix/pmix-standard/wiki#events)
 
+[**Helpful How To...**](https://github.com/pmix/pmix-standard/wiki/HowToGuide)
+
 **ASC [Quarterly Meetings](https://github.com/pmix/pmix-standard/wiki#pmix-administrative-steering-committee-asc-quarterly-meetings)**
 
  * [2022](https://github.com/pmix/pmix-standard/wiki#std_mtg_2022)
