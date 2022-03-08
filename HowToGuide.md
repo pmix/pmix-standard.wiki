@@ -8,5 +8,5 @@
 
 Create a PDF diff of the last committed change
 ```
-git latexdiff --main pmix-standard.tex --type=CHANGEBAR HEAD~1
+git latexdiff --main pmix-standard.tex HEAD~1
 ```
