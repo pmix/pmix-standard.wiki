@@ -73,6 +73,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * PMIx ABI (IAWG/Ken ~ 20 min)
     - Primary issue: [https://github.com/pmix/pmix-standard/issues/365](https://github.com/pmix/pmix-standard/issues/365)
     - Repo to work on a set of headers: [https://github.com/pmix/pmix-abi](https://github.com/pmix/pmix-abi)
+  * PMIx Publish / Lookup (IAWG/Dave ~ 30 min)
+    - Working PR: [https://github.com/pmix/pmix-standard/pull/398](https://github.com/pmix/pmix-standard/pull/398)
 * **Revision Exception Votes**
   * None
 
