@@ -1,4 +1,4 @@
-# PMIx Standard Administrative Steering Committee (ASC) 1Q 2022 Meeting
+# PMIx Standard Administrative Steering Committee (ASC) 2Q 2022 Meeting
 
  * **Date**: May 10 & May 12, 2022
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
