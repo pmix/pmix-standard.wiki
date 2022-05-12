@@ -106,7 +106,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Dynamic Workflows
    * Open Call for New Working Groups
  * Technical and Use Case presentations
-   * TBD
+   * Isaias Compres "PMIx in the Modular Supercomputing Architecture (MSA)"
  * Additional discussion items
 
 # Meeting Notes:
