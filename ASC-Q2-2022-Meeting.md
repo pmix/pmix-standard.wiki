@@ -241,7 +241,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Open Call for New Working Groups
 - Technical and Use Case presentations
   - PMIx in the Modular Supercomputer Architecture (MSA)
-  - TODO: Add Isaias Slides
+  - [Slides](files/2022-05-ASC/compres-pmix-msa-deepsea.pdf)
   - TODO: Add link to recording
 - Additional discussion items
   - Ralph: we cannot PUT PMIX attributes, hence we have an issue with RMs that do not expose all the required attributes (we would like to put them ourselves if the RM doesn’t do it) -> idea is to enable putting PMIX attributes, prototyping WIP
