@@ -133,9 +133,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 1: May 10, 2022
 
-- ...
-NOTES
-
 - Governance PRs up for a Second Vote:
   - PR 35: Update major release guidance (Ken)
     - https://github.com/pmix/governance/pull/35
