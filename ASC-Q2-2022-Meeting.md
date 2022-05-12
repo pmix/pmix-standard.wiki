@@ -76,7 +76,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * PMIx Publish / Lookup (IAWG/Dave ~ 30 min)
     - Working PR: [https://github.com/pmix/pmix-standard/pull/398](https://github.com/pmix/pmix-standard/pull/398)
 * **Revision Exception Votes**
-  * None
+  * (ABI) PR 34: Guidance on ABI stability (Josh ~5min)
+    - [https://github.com/pmix/governance/pull/34](https://github.com/pmix/governance/pull/34)
+  * (ABI) Add ABI language to the standard (Josh ~10 min)
+    - [https://github.com/pmix/pmix-standard/pull/375](https://github.com/pmix/pmix-standard/pull/375)
 
 #### Administrative and Working Group Agenda Items
 
