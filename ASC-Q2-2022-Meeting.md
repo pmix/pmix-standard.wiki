@@ -196,10 +196,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Day 2: May 12, 2022
 
 - Plenary discussion items
-  - PMIx ABI (IAWG/Ken ~ 20 min)
+  - PMIx ABI (IAWG/Ken ~ 20 min) [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-ABI.pdf)
     - Primary issue: https://github.com/pmix/pmix-standard/issues/365
     - Repo to work on a set of headers: https://github.com/pmix/pmix-abi
-    - TODO: ADD KEN SLIDES
   - PMIx Publish / Lookup (IAWG/Dave ~ 30 min)
     - Working PR: https://github.com/pmix/pmix-standard/pull/398
     - TODO: ADD DAVE SLIDES
@@ -228,8 +227,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - https://github.com/pmix/governance/issues/37
 - Release Planning
   - PMIx 4.2 Release (Josh/Ralph ~ 5 min)
-  - PMIx 5.0 Release (Ken/Dave ~ 5 min)
-    - TODO: Add Ken Slides
+  - PMIx 5.0 Release (Ken/Dave ~ 5 min) [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-v5-release.pdf)
+2022-05-10-PMIx-ASC-ABI.pdf
 - Working Group Updates (~ 10-15 minutes each)
   - Client Separation / Implementation Agnostic Document (Dave)
     - Publish subscribe chapter update
@@ -240,8 +239,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Dynamic Workflows (no representative)
   - Open Call for New Working Groups
 - Technical and Use Case presentations
-  - PMIx in the Modular Supercomputer Architecture (MSA)
-  - [Slides](files/2022-05-ASC/compres-pmix-msa-deepsea.pdf)
-  - [Presentation](https://youtu.be/91gPzpfJ0Sw)
+  - PMIx in the Modular Supercomputer Architecture (MSA) (Isaias Compres)
+    [Slides](files/2022-05-ASC/compres-pmix-msa-deepsea.pdf)
+    [Presentation](https://youtu.be/91gPzpfJ0Sw)
 - Additional discussion items
   - Ralph: we cannot PUT PMIX attributes, hence we have an issue with RMs that do not expose all the required attributes (we would like to put them ourselves if the RM doesn’t do it) -> idea is to enable putting PMIX attributes, prototyping WIP
