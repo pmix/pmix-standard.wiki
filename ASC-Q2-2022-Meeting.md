@@ -196,12 +196,13 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Day 2: May 12, 2022
 
 - Plenary discussion items
-  - PMIx ABI (IAWG/Ken ~ 20 min) [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-ABI.pdf)
+  - PMIx ABI (IAWG/Ken ~ 20 min) 
+    - [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-ABI.pdf)
     - Primary issue: https://github.com/pmix/pmix-standard/issues/365
     - Repo to work on a set of headers: https://github.com/pmix/pmix-abi
   - PMIx Publish / Lookup (IAWG/Dave ~ 30 min)
-    - Working PR: https://github.com/pmix/pmix-standard/pull/398
     - TODO: ADD DAVE SLIDES
+    - Working PR: https://github.com/pmix/pmix-standard/pull/398
     - Discuss issues related to Publish/Lookup
       - Publish takes directives and info in same list, but issue if it is an unrecognized directive this could cause confusion/mistakenly assume as info key
         - Option1: Introduce new API that separates params
@@ -227,8 +228,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - https://github.com/pmix/governance/issues/37
 - Release Planning
   - PMIx 4.2 Release (Josh/Ralph ~ 5 min)
-  - PMIx 5.0 Release (Ken/Dave ~ 5 min) [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-v5-release.pdf)
-2022-05-10-PMIx-ASC-ABI.pdf
+  - PMIx 5.0 Release (Ken/Dave ~ 5 min) 
+    - [Slides](files/2022-05-ASC/2022-05-10-PMIx-ASC-v5-release.pdf)
 - Working Group Updates (~ 10-15 minutes each)
   - Client Separation / Implementation Agnostic Document (Dave)
     - Publish subscribe chapter update
@@ -240,7 +241,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Open Call for New Working Groups
 - Technical and Use Case presentations
   - PMIx in the Modular Supercomputer Architecture (MSA) (Isaias Compres)
-    [Slides](files/2022-05-ASC/compres-pmix-msa-deepsea.pdf)
-    [Presentation](https://youtu.be/91gPzpfJ0Sw)
+    - [Slides](files/2022-05-ASC/compres-pmix-msa-deepsea.pdf)
+    - [Presentation](https://youtu.be/91gPzpfJ0Sw)
 - Additional discussion items
   - Ralph: we cannot PUT PMIX attributes, hence we have an issue with RMs that do not expose all the required attributes (we would like to put them ourselves if the RM doesn’t do it) -> idea is to enable putting PMIX attributes, prototyping WIP
