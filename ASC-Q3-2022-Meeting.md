@@ -55,7 +55,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * (ABI) Add PMIX_QUERY_ABI_VERSION (Josh ~10 min)
     - [https://github.com/pmix/pmix-standard/pull/397](https://github.com/pmix/pmix-standard/pull/397)
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * None
+  * Publish/Lookup Chapter (Dave ~30 min)
+    - [https://github.com/pmix/pmix-standard/pull/398](https://github.com/pmix/pmix-standard/pull/398)
 * **Plenary discussion items**
   * None
 * **Revision Exception Votes**
