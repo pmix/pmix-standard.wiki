@@ -61,6 +61,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 * **Revision Exception Votes**
   * None
+* Presentation of the v5.0 Standard Release Candidate for discussion
 
 #### Administrative and Working Group Agenda Items
 
