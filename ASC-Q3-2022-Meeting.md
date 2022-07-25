@@ -84,8 +84,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) (Ken/Dave ~ 5 min)
  * Working Group Updates (~ 10-15 minutes each)
    * Client Separation / Implementation Agnostic Document
-   * Tools
-   * Dynamic Workflows
+   * Tools & Dynamic Workflows
    * Open Call for New Working Groups
  * Technical and Use Case presentations
    * TBD
