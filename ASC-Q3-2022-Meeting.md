@@ -81,6 +81,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Call for new ASC Members
  * Release Planning
    * [PMIx 4.2 Release](https://github.com/pmix/pmix-standard/milestone/9) (Josh/Ralph ~ 5 min)
+     * [v4.2rc1](https://github.com/pmix/pmix-standard/releases/tag/v4.2rc1) is available for review. Expected release Nov. 1, 2022
    * [PMIx 5.0 Release](https://github.com/pmix/pmix-standard/milestone/6) (Ken/Dave ~ 5 min)
  * Working Group Updates (~ 10-15 minutes each)
    * Client Separation / Implementation Agnostic Document
