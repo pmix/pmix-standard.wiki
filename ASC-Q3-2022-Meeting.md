@@ -77,6 +77,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Oct. 25 & 27 (10 am - 1 pm US Central)
 ```
     * Discuss and vote on Q1 2023 Dates
+ * Discuss 2023 Officer Nomination Process
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
