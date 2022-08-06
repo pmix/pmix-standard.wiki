@@ -76,6 +76,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 4Q 2022 - Virtual (tentative)
   - Oct. 25 & 27 (10 am - 1 pm US Central)
 ```
+    * Discuss and vote on Q1 2023 Dates
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
