@@ -98,15 +98,18 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Attendance
 |Person             | Institution           | Day 1 | Day 2 |
 |-------------------|-----------------------|-------|-------|
-| Josh Hursey       | IBM                   | X     |      |
-| Ken Raffenetti    | ANL                   | X     |      |
-| Michael Karo      | Altair                | X     |      |
-| Kathryn Mohror    | LLNL                  | X     |      |
-| Norbert Eicker    | JSC                   | X     |      |
-| Howard Pritchard  | LANL                  | X     |      |
-| Trupeshkumar Patel | UA                   | X     |      |
-| Ralph Castain     | Nanook                | X     |      |
-
+| Josh Hursey       | IBM                   | X     |  X   |
+| Ken Raffenetti    | ANL                   | X     |  X   |
+| Michael Karo      | Altair                | X     |  X   |
+| Kathryn Mohror    | LLNL                  | X     |  X   |
+| Norbert Eicker    | JSC                   | X     |  X   |
+| Howard Pritchard  | LANL                  | X     |  X   |
+| Trupeshkumar Patel | UA                   | X     |  X   |
+| Ralph Castain     | Nanook                | X     |  X   |
+| Thomas Naughton   | ORNL                  |       |  X   |
+| Isaias Compres    | TUM                   |       |  X   |
+| David Solt        | IBM                   |       |  X   |
+| Grace Nansamba    | UTC                   |       |  X   |
 
 
 ## Day 1: Aug 9, 2022
@@ -182,4 +185,47 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 2: Aug 11, 2022
 
-- 
+- PMIx Standard PRs up for a Reading and First Vote:
+  - Publish/Lookup Chapter (Dave ~30 min)
+    - https://github.com/pmix/pmix-standard/pull/398
+  - Note - some functional changes included in this ticket so need sound review of proposed changes (i.e., not just format/clarity improvements).
+  - TODO: Add Dave’s slides
+  - TODO: Check “should [it] be assumed” DATA_TO_PUBLISH slide#5
+  - Suggestion to avoid the “best effort” remarks in text w.r.t. ambiguous case related to PMIX_DATA_TO_PUBLISH.  It would break things, main issue being Open MPI connect/accept, but otherwise no other known issues.
+  - MPICH may be using publish/lookup, so possibly impact there too.  In MPICH, they use PMI publish, not PMIx, for their dynamic process management.
+  - The point being if can remove ambiguous text from standard, simplifies things greatly.  The issue being there could be some backward compatibility issues for some implementations/users.  Would be nice from standard perspective to have cleaner text at cost of backward compatibility breakage.
+  - Suggestion - review further impact for implementations and possibly mark as deprecated.
+    - If we go down that path, should you have a new (less good) name.  What would you call that new interface?
+    - Point made, want to avoid lots of pain for backward compat for something that is not widely used – improve spec clarity/precision for longer term good.  Being more careful for what is published is good.
+    - Thought - if going to deprecate, maybe better to create a new interface that just separates things into two arrays (instead of having to tag items in the array as “publish this”).   Food for thought/review in working group.
+    - https://github.com/pmix/pmix-standard/pull/398/files#r943626241
+  - Note, not addressed the ordering issue in this proposed change, e.g., if specify two ranges, do you honor the first or last range qualifier?
+  - Custom range - need to clarify the lookup, in case of publisher they are owner and therefore they always have access.
+    - https://github.com/pmix/pmix-standard/pull/398/files#r943647470
+  - May need to revisit discussion on callback functions, currently described in Ch2, but may be better to move to the chapter where defined/used for clarity when reading.
+  - (See slide#15) Regarding definition of “range”, Suggestion to avoid using “scope” and instead use “bounds” to avoid confusion with put/get
+  - (See slide#16) rephrase to “...in advance, (e.g., two namespaces…).” to avoid run-on sentence
+  - Regarding publish_lookup PMIX_RANGE_LOCAL, the new text mentions events b/c it is used in the event area, but concern this could be confusing in given context.  Maybe a way to have LaTeX macro or like that casts the definition in light of given case scenario (i.e., both events and publish).
+  - PMIX_RANGE_RM text likely needs to be reverted back to older text
+  - Text looking good and will fine-tune for next quarterly meeting
+- Working Group Updates (~ 10-15 minutes each)
+  - Client Separation / Implementation Agnostic Document
+    - Lots of effort in publish/lookup ticket
+    - Starting on next chapter
+    - Continued work on ABI
+    - Misc: ordering of procs in ranges, etc.  tracking down details
+  - Tools & Dynamic Workflows
+    - Lots of overlap w/ Dynamic Workflows WG, so plan to join the WGs
+    - Looking into malleability and so far PMIx interface looking good for supporting needs, e.g., PMIx allocation requests and return.  These are things needed for their project and can leverage this from PMIx interface.
+    - Looking into other directions for dynamic resource coming from system perspective and will see how PMIx interface accommodate this phase of research project
+    - In SLURM, planning to increase coverage of PMIx support and additional capabilities for server side functionality.
+    - Ralph: Starting work to add a dynamic scheduler on top of PRRTE; idea being to allow for extension in future with different schedulers for dynamic scenarios.
+  - Open Call for New Working Groups
+- Additional discussion
+  - Options for voting dates in 2023Q1
+    - Note: Ideally this would be when pmix v5 would be released
+    - Selected week of Jan 24, 2023
+  - Review membership details with new meeting attendees
+    - Attend at least 2 meeting & then ask to join / voted upon
+    - Any questions feel free to contact Katheryn Mohror or Josh Hursey
+ 
