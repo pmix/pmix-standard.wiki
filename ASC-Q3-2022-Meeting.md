@@ -189,8 +189,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Publish/Lookup Chapter (Dave ~30 min)
     - https://github.com/pmix/pmix-standard/pull/398
   - Note - some functional changes included in this ticket so need sound review of proposed changes (i.e., not just format/clarity improvements).
-  - TODO: Add Dave’s slides
-  - TODO: Check “should [it] be assumed” DATA_TO_PUBLISH slide#5
+  - [Slides](files/2022-08-ASC/IAWG-publish-lookup-reading.pdf)
+  - ~~TODO: Check “should [it] be assumed” DATA_TO_PUBLISH slide#5~~
   - Suggestion to avoid the “best effort” remarks in text w.r.t. ambiguous case related to PMIX_DATA_TO_PUBLISH.  It would break things, main issue being Open MPI connect/accept, but otherwise no other known issues.
   - MPICH may be using publish/lookup, so possibly impact there too.  In MPICH, they use PMI publish, not PMIx, for their dynamic process management.
   - The point being if can remove ambiguous text from standard, simplifies things greatly.  The issue being there could be some backward compatibility issues for some implementations/users.  Would be nice from standard perspective to have cleaner text at cost of backward compatibility breakage.
