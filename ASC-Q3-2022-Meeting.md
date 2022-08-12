@@ -186,10 +186,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
 ## Day 2: Aug 11, 2022
 
 - PMIx Standard PRs up for a Reading and First Vote:
-  - Publish/Lookup Chapter (Dave ~30 min)
+  - Publish/Lookup Chapter (Dave ~30 min) [Slides](files/2022-08-ASC/IAWG-publish-lookup-reading.pdf)
     - https://github.com/pmix/pmix-standard/pull/398
   - Note - some functional changes included in this ticket so need sound review of proposed changes (i.e., not just format/clarity improvements).
-  - [Slides](files/2022-08-ASC/IAWG-publish-lookup-reading.pdf)
   - ~~TODO: Check “should [it] be assumed” DATA_TO_PUBLISH slide#5~~
   - Suggestion to avoid the “best effort” remarks in text w.r.t. ambiguous case related to PMIX_DATA_TO_PUBLISH.  It would break things, main issue being Open MPI connect/accept, but otherwise no other known issues.
   - MPICH may be using publish/lookup, so possibly impact there too.  In MPICH, they use PMI publish, not PMIx, for their dynamic process management.
