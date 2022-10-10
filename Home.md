@@ -25,6 +25,7 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Working Group Champion**: David Solt (IBM)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-impl-agnostic
  * **Meeting**: Mondays at 1 pm (US Central)
+   * How to join: [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
 
 ### Tools Working Group
 
@@ -32,17 +33,15 @@ The teleconference information is shared via a private link. Contact someone in 
 
  * **Working Group Champion**: Isaías A. Comprés (TUM)
  * **Mailing list**: https://groups.google.com/g/pmix-forum-wg-tools
- * **Meeting**: Alternating Wednesdays at 10 am (US Central)
+ * **Meeting**: First Wednesday of the month at 10 am (US Central)
+   * How to join: [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
  * **Repository**: https://github.com/pmix/pmix-wg-tools
 
 ### Dynamic Workflows Working Group
 
  > Dynamic Workflow will focus on defining APIs/attributes by which dynamic applications can interact with the system management stack to request allocation changes, spawn and terminate processes, and other actions associated with workflow control. Initial efforts are expected to target Data Analytic (e.g., Spark) paradigms and then extend to look at typical AI (e.g., TensorFlow) operations. Some capability (e.g., PMIx_Allocate_resources and PMIx_Job_control) already exists, and so one of the WGs tasks will be to promote adoption and identify impedance mismatches between the dynamic workflow community and the existing PMIx definitions.
 
- * **Working Group Champion**: Justin Wozniak (Argonne)
- * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-workflows
- * **Meeting**: TBA
- * **[Presentations](https://pmix.org/dynamicswg)**
+ * This working group has been combined and meets with the Tools working group (above)
 
 ## Working Groups on Hold
 
