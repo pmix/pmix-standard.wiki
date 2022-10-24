@@ -59,19 +59,21 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Administrative and Working Group Agenda Items
 
- * Review 2022 quarterly meetings dates and plans
+ * Review quarterly meetings dates and plans
 ```
-1Q 2022 - Virtual
-  - Feb 15 & 17 (10 am - 1 pm US Central)
-2Q 2022 - Virtual
-  - May 10 & 12 (10 am - 1 pm US Central)
-3Q 2022 - Virtual
-  - Aug 9 & 11 (10 am - 1 pm US Central)
 4Q 2022 - Virtual
   - Oct. 25 & 27 (10 am - 1 pm US Central)
+---
+1Q 2023 - Virtual
+  - Jan. 24 & 26 (10 am - 1 pm US Central)
+2Q 2023 - Virtual
+  - TBD
+3Q 2023 - Virtual
+  - TBD
+4Q 2023 - Virtual
+  - TBD
 ```
  * Elect new officers
- * Set 2023 dates
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
