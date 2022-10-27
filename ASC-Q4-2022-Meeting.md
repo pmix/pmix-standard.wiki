@@ -92,9 +92,22 @@ This meeting has a floating agenda with specific synchronization points to keep 
 # Meeting Notes:
 
 ## Attendance
-|Person             | Institution           | Day 1 | Day 2 |
-|-------------------|-----------------------|-------|-------|
-|        |                    |      |     |
+|Person             | Institution       | Day 1  | Day 2 |
+|-------------------|-------------------|--------|-------|
+|  Josh Hursey      |  IBM              |   x    |   x   |
+|  Aurelien Bouteiller |  UTK           |   x    |   x   |
+|  Howard Pritchard |  LANL             |   x    |   x   |
+|  Michael Karo     |  Altair           |   x    |   x   |
+|  Norbert Eicker   |  JSC              |   x    |   x   |
+|  Thomas Naughton  |  ORNL             |   x    |   x   |
+|  Ralph Castain    |  Nanook           |   x    |   x   |
+|  Isaias Compres   |  TUM              |   x    |   x   |
+|  Dominik Huber    |  TUM              |   x    |       |
+|  Ken Raffenetti   |  ANL              |   x    |   x   |
+|  Kathryn Mohror   |  LLNL             |        |   x   |
+|  David Solt       |  IBM              |   x    |   x   |
+|  Brice Goglin     |  Inria            |   x    |   x   |
+
 
 
 ## Day 1: Oct. 25, 2022
