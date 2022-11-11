@@ -33,7 +33,7 @@ The teleconference information is shared via a private link. Contact someone in 
 
  * **Working Group Champion**: Isaías A. Comprés (TUM)
  * **Mailing list**: https://groups.google.com/g/pmix-forum-wg-tools
- * **Meeting**: First Wednesday of the month at 10 am (US Central)
+ * **Meeting**: First Wednesday of the month at 5 pm (Berlin time)
    * How to join: [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
  * **Repository**: https://github.com/pmix/pmix-wg-tools
 
