@@ -8,6 +8,7 @@
 
 **ASC [Quarterly Meetings](https://github.com/pmix/pmix-standard/wiki#pmix-administrative-steering-committee-asc-quarterly-meetings)**
 
+ * [2023](https://github.com/pmix/pmix-standard/wiki#std_mtg_2023)
  * [2022](https://github.com/pmix/pmix-standard/wiki#std_mtg_2022)
  * [2021](https://github.com/pmix/pmix-standard/wiki#std_mtg_2021)
  * [2020](https://github.com/pmix/pmix-standard/wiki#std_mtg_2020)
@@ -15,6 +16,7 @@
 
 **ASC [Monthly Meetings](https://github.com/pmix/pmix-standard/wiki#meeting-information)**
 
+ * [2023](https://github.com/pmix/pmix-standard/wiki#mtg_2023)
  * [2022](https://github.com/pmix/pmix-standard/wiki#mtg_2022)
  * [2021](https://github.com/pmix/pmix-standard/wiki#mtg_2021)
  * [2020](https://github.com/pmix/pmix-standard/wiki#mtg_2020)
