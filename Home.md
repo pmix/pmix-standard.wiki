@@ -105,6 +105,10 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
+* 2023 Meetings <a name="mtg_2023"></a>
+  * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2022-02-09|Meeting 2022-02-09]] Meeting
+  * 2022-01-12 - Canceled for ASC 1Q 2023 Meeting
 * 2022 Meetings <a name="mtg_2022"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2022-12-08|Meeting 2022-12-08]] Meeting
@@ -189,6 +193,12 @@ Monthly PMIx Standard Meeting:
 ### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
  * [Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)
      \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
+
+ * **2023** <a name="std_mtg_2023"></a>
+   * [[2023 - Q1|ASC-Q1-2023-Meeting]] Meeting - Tues., Jan. 24 & Thurs., Jan. 26 (Virtual) 10am-1pm CT each day
+   * [[2023 - Q2|ASC-Q2-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
+   * [[2023 - Q3|ASC-Q3-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
+   * [[2023 - Q4|ASC-Q4-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
 
  * **2022** <a name="std_mtg_2022"></a>
    * [[2022 - Q1|ASC-Q1-2022-Meeting]] Meeting - Tues., Feb. 15 & Thurs., Feb. 17 (Virtual) 10am-1pm CT each day
