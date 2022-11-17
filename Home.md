@@ -88,15 +88,18 @@ You do not need to know the specific PMIx interfaces that might apply to your us
     - Wednesday, March 31, 2021 from 11-12:30 US Eastern
     - [Slides](files/2021-03-ECP/2021-03-PMIx-ECP-BoF.pdf "Overview Slides")
     - [[2021-03-31|Event-2021-03-31]] ECP Community BoF
-
+* 2020 Events <a name="events_2020"></a>
   * PMIx Year-End 2020 Video
     - [YouTube Link](https://youtu.be/JrGuvnySJlI)
-* 2020 Events <a name="events_2020"></a>
-  * _to be filled in from the archive_
 * 2019 Events <a name="events_2019"></a>
-  * _to be filled in from the archive_
+  * SC19 BoF: [Charting the PMIx Roadmap](https://sc19.supercomputing.org/session/index-sess=sess292.html)
+    - [Slides](files/2019-11-SC/2019-11-PMIx-SC-BoF.pdf "Overview Slides")
+  * System Runtime Interface Kick-off Meeting (Co-located with the [MPI Forum](https://www.mpi-forum.org/meetings/2019/03/agenda) )
+    - [PMIx Overview Slides](files/2019-03-SRI/PMIx-Brief-Overview.pdf "PMIx Overview")
+    - [PMI Overview Slides](files/2019-03-SRI/PMI-Overview.pdf "PMIx Overview")
 * 2018 Events <a name="events_2019"></a>
-  * _to be filled in from the archive_
+  * SC18 BoF: [PMIx: Enabling Workflow Orchestration](https://sc18.supercomputing.org/?post_type=page&p=3479&id=bof102&sess=sess363)
+    - [Slides](files/2018-11-SC/2018-11-PMIx-SC-BoF.pdf "Overview Slides")
 
 ## Meeting Information
 
