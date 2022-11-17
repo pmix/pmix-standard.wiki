@@ -82,6 +82,7 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 
 * 2022 Events <a name="events_2020"></a>
   * SC22 BoF: [Charting the PMIx Roadmap](https://sc22.supercomputing.org/presentation/?id=bof120&sess=sess379)
+    - [Slides](files/2022-11-SC/2022-11-PMIx-SC-BoF.pdf "Overview Slides")
 * 2021 Events <a name="events_2021"></a>
   * **[ECP Community BOF Days](https://www.exascaleproject.org/event/ecp-community-bof-days-2021/): Updates and Roadmap for the PMIx Community**
     - Wednesday, March 31, 2021 from 11-12:30 US Eastern
