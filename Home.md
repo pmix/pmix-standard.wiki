@@ -115,12 +115,12 @@ Monthly PMIx Standard Meeting:
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2023-12-14|Meeting 2023-12-14]] Meeting
   * [[2023-11-09|Meeting 2023-11-09]] Meeting
-  * [[2023-10-12|Meeting 2023-10-12]] Meeting
+  * 2023-10-12 - Canceled for ASC 4Q 2023 Meeting
   * [[2023-09-14|Meeting 2023-09-14]] Meeting
   * [[2023-08-10|Meeting 2023-08-10]] Meeting
-  * [[2023-07-13|Meeting 2023-07-13]] Meeting
+  * 2023-07-13 - Canceled for ASC 3Q 2023 Meeting
   * [[2023-06-08|Meeting 2023-06-08]] Meeting
-  * [[2023-05-11|Meeting 2023-05-11]] Meeting
+  * 2023-05-11 - Canceled for ASC 2Q 2023 Meeting
   * [[2023-04-13|Meeting 2023-04-13]] Meeting
   * [[2023-03-09|Meeting 2023-03-09]] Meeting
   * [[2023-02-09|Meeting 2023-02-09]] Meeting
@@ -212,9 +212,9 @@ Monthly PMIx Standard Meeting:
 
  * **2023** <a name="std_mtg_2023"></a>
    * [[2023 - Q1|ASC-Q1-2023-Meeting]] Meeting - Tues., Jan. 24 & Thurs., Jan. 26 (Virtual) 10am-1pm CT each day
-   * [[2023 - Q2|ASC-Q2-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
-   * [[2023 - Q3|ASC-Q3-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
-   * [[2023 - Q4|ASC-Q4-2023-Meeting]] Meeting - TBD 10am-1pm CT each day
+   * [[2023 - Q2|ASC-Q2-2023-Meeting]] Meeting - Tues., May 9 & Thurs., May 11 (Virtual) 10am-1pm CT each day
+   * [[2023 - Q3|ASC-Q3-2023-Meeting]] Meeting - Tues., July 18 & Thurs., July 20 (Virtual)  10am-1pm CT each day
+   * [[2023 - Q4|ASC-Q4-2023-Meeting]] Meeting - Tues., Oct. 17 & Thurs., Oct. 19 (Virtual)  10am-1pm CT each day
 
  * **2022** <a name="std_mtg_2022"></a>
    * [[2022 - Q1|ASC-Q1-2022-Meeting]] Meeting - Tues., Feb. 15 & Thurs., Feb. 17 (Virtual) 10am-1pm CT each day
