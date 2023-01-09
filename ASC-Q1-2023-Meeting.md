@@ -65,11 +65,11 @@ This meeting has a floating agenda with specific synchronization points to keep 
 1Q 2023 - Virtual
   - Jan. 24 & 26 (10 am - 1 pm US Central)
 2Q 2023 - Virtual
-  - May 9 & 11
+  - May 9 & 11 (10 am - 1 pm US Central)
 3Q 2023 - Virtual
-  - July 18 & 20
+  - July 18 & 20 (10 am - 1 pm US Central)
 4Q 2023 - Virtual
-  - Oct. 17 & 19
+  - Oct. 17 & 19 (10 am - 1 pm US Central)
 ```
  * Elect new officers
  * ASC Membership
@@ -85,7 +85,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Tools & Dynamic Workflows
    * Open Call for New Working Groups
  * Technical and Use Case presentations
-   * TBD
+   * Josh Hursey (IBM) "A separated model for running rootless, unprivileged PMIx-enabled HPC applications in Kubernetes" (Presented at [CANOPIE-HPC](https://canopie-hpc.org/program/))
  * Additional discussion items
 
 # Meeting Notes:
