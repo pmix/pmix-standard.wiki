@@ -31,7 +31,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (--)
 | 10:05 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:50 am | **_Voting and Break_** <!-- [Doodle Vote Link](https://doodle.com/poll/42ip3psst399sspk) -->
+| 11:30 am  | 11:50 am | **_Voting and Break_** [Voting Link](https://www.surveymonkey.com/r/6HP2RDC)
 | 11:50 am  | 12:30 am | _Administrative and Working Group agenda items_
 | 12:30 am  | 12:45 pm | Technical and Use Case Presentation(s)
 | 12:45 am  |  1:00 pm | Closing discussion and wrap up
@@ -51,6 +51,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
+* **[Voting Link](https://www.surveymonkey.com/r/6HP2RDC)**
 * **Plenary discussion items**
   * Publish/Lookup Chapter (Dave ~30 min)
     - [https://github.com/pmix/pmix-standard/pull/398](https://github.com/pmix/pmix-standard/pull/398)
