@@ -72,7 +72,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
 4Q 2023 - Virtual
   - Oct. 17 & 19 (10 am - 1 pm US Central)
 ```
- * Elect new officers
  * ASC Membership
    * Vote on new ASC Members
    * Call for new ASC Members
