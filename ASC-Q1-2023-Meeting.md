@@ -86,6 +86,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Open Call for New Working Groups
  * Technical and Use Case presentations
    * Josh Hursey (IBM) "A separated model for running rootless, unprivileged PMIx-enabled HPC applications in Kubernetes" (Presented at [CANOPIE-HPC](https://canopie-hpc.org/program/))
+     * [Slides](files/2023-01-ASC/Hursey-PMIx-ASC-1Q-2023.pdf "PMIx ASC Technical Talk Slides PDF")
      * [Video Link](https://youtu.be/hoNdgFPH2I4)
  * Additional discussion items
 
