@@ -184,10 +184,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - https://www.surveymonkey.com/r/6HP2RDC
   - Note: Ignoring results from “v5.0” item on today’s survey (defer to Thu/Day#2)
 - Technical Presentation
-  - Josh Hursey (IBM) "A separated model for running rootless, unprivileged PMIx-enabled HPC applications in Kubernetes" (Presented at CANOPIE-HPC)
-  - TODO: post link to recording here
-  - TODO: post Josh’s slides
-  - Demo environment: https://github.com/jjhursey/pub-2022-CANOPIE-HPC
+  - Josh Hursey (IBM) "A separated model for running rootless, unprivileged PMIx-enabled HPC applications in Kubernetes" (Presented at [CANOPIE-HPC](https://canopie-hpc.org/program/))
+     - [Slides](files/2023-01-ASC/Hursey-PMIx-ASC-1Q-2023.pdf "PMIx ASC Technical Talk Slides PDF")
+     - [Video Link](https://youtu.be/hoNdgFPH2I4)
+     - Demo environment: https://github.com/jjhursey/pub-2022-CANOPIE-HPC
 
 
 ## Day 2: Jan. 26, 2023
