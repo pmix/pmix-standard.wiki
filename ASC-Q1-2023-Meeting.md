@@ -52,6 +52,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
 * **[Voting Link](https://www.surveymonkey.com/r/6HP2RDC)**
+* **[DAY2 Voting Link](https://www.surveymonkey.com/r/9WJDT87)**
 * **Plenary discussion items**
   * Publish/Lookup Chapter (Dave ~30 min)
     - [https://github.com/pmix/pmix-standard/pull/398](https://github.com/pmix/pmix-standard/pull/398)
