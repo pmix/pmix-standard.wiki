@@ -97,18 +97,19 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Person             | Institution       | Day 1  | Day 2 |
 |-------------------|-------------------|--------|-------|
-|  Josh Hursey      |   IBM             |   X    |       |
+|  Josh Hursey      |   IBM             |   X    |   X   |
 |  Michael Karo     |   Altair          |   X    |       |
-|  Ken Raffenetti   |   ANL             |   X    |       |
-|  Isaias Compres   |   TUM             |   X    |       |
-|  Ralph Castain    |   Nanook         `|   X    |       |
-|  Norbert Eicker   |   JSC             |   X    |       |
-|  Brice Goglin     |   INRIA           |   X    |       |
+|  Ken Raffenetti   |   ANL             |   X    |   X   |
+|  Isaias Compres   |   TUM             |   X    |   X   |
+|  Ralph Castain    |   Nanook         `|   X    |   X   |
+|  Brice Goglin     |   INRIA           |   X    |   X   |
 |  Dave Solt        |   IBM             |   X    |       |
-|  Kathryn Mohror   |   LLNL            |   X    |       |
+|  Kathryn Mohror   |   LLNL            |   X    |   X   |
 |  Dominik Huber    |                   |   X    |       |
-|  Norbert Eicker   |   JSC             |   X    |       |
-|  Thomas Naughton  |   ORNL            |   X    |       |
+|  Norbert Eicker   |   JSC             |   X    |   X   |
+|  Thomas Naughton  |   ORNL            |   X    |   X   |
+|  Aurelien Bouteiller | UTK            |        |   X   |
+
 
 
 
@@ -193,4 +194,64 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 ## Day 2: Jan. 26, 2023
 
-- ...
+- Agenda
+  - V5.0 release candidate revision exception discussion
+  - V5.0 errata discussion
+  - V5.0 release candidate promotion vote https://www.surveymonkey.com/r/9WJDT87
+  - WG on Open PMIx-Standard parity discussion
+  - Open Discussion
+
+- Review v5.0 rc revision and vote
+  - Updated changelog for revision history (since Day1 mtg)
+  - Macro to function changes – not mentioned in 5.0 history b/c mostly backported to v4.2 (shows in that history/changelog), which is part of the v5.0 standard
+  - There are more macro-to-func changes since creating v4.2 & v5.0 branches
+    - Example of some implementation items leading standard
+    - See: https://github.com/openpmix/pull/2853
+    - See: https://docs.openpmix.org/en/latest/exceptions.html
+  - Note: Seems too large a diff to try and bring these changes in as revision exception change.  Suggestion is to release as-is and then have subsequent release, not rushed, to bring in the other changes.  Will bring this up for vote.
+  - Q: Regarding what would be voted up today, are the macro to function items reflected in changelog?
+    - The macros that were converted are listed in the v4.2 changelog, but not called out explicitly in the v5.0 changelog.  Not sure if worth restating for v5.0.
+    - The v4.2 is not released yet.
+    - The v5.0 would include the v4.2 changelog w/ release date as TBD.  Little odd b/c of overlapping changlog, but the changelog (text) would be present.
+    - We could later add an errata to v5.0 to update the v4.2 release date when it clears/releases.
+  - Q: Raises question, if release v5.0 should we create a new maintenance branch in anticipation for subsequent changes (e.g., errata w/ changelog update for v4.2)?
+    - Not sure we have enough changes for full major release so could continue maintaining on main branch, and only branch when think we are nearing enough to warrant a v6.0 (next major).
+  - Note - little odd having v4.2 not released yet.
+  - Note - could delay v5.0 a quarter to resolve that and avoid confusion.
+  - One way to resolve could be to back out v4.2 change w/ macro2func, and release v4.2 w/o the macro2func patch and put that patch into v5.0.  Also, could then bring all macro2func into a single patch and bring it in with v5.0 cleanly.
+  - Procedurally that just slips things 1 quarter.
+  - Note - could possibly vote on v5.0 with provisional change / changelog change to remove v4.2 changelog into v5.0.
+  - Options
+    - Back changes out of v4.2 (no longer in v4.2)
+    - Exclude from v5.0 changelog
+    - Back out changes and bring all function to macros as v5.1
+  - Proposed: Remove v4.2, Keep v5.0 and update changelog accordingly (vote for v5.0 w/ functions and changelog fixup)
+  - Note: Not putting stake in ground yet w/ v5.0 on ABI, just have elements to move toward that and include reference to PMIx ABI repo (versioned w/ PMIx standard)
+  - Note - the removal of macros was guided by need for ABI and wanting to be able to dlopen() and have functions (instead of macros).  So having macros present, deprecated, still does not really help with the ABI.
+  - Discussion about accessing items with headers in the PMIx ABI repo.
+  - Note - there is text in standard about the linker/build ABI distinctions for things related to macros. A linking ABI, the macros not usable, but for building macros would be usable. But moving away from macros toward functions to move more toward a “linking ABI”. But text in standard helps to clarify what sort of expectations you can make about the ABI, i.e., a “build ABI”.
+  - Suggestion - include in the changelog the From/To, e.g., “Changes from v4.1 to v4.2” and “Changes from v4.1 to v5.0”.  Clarifies the lineage in addition to the date stamp
+  - Suggestion to move text (C.10.2) to (C.11.x) and add the “From/To” versions.
+  - We will make new PR for this movement/edit and then vote.  If any vote NO we will fail vote and move to next quarter
+  - Brief summary for the revision exception vote
+    - Remove v4.2 section (C.10)
+    - Move items from C.10 to C.11
+    - Update release date of v5.0 in revision history
+    - Add v5.0 section text to start, “...v5.0 release includes changes from v4.1..”
+- WG on Open PMIx-Standard parity discussion
+  - Discussion about maintaining sync between OpenPMIx and PMIx Standard
+  - WG might help to resolve current backlog
+  - Point about succession plans also raise, maybe WG could help with that planning too.  Point raised that that is more of a code/implementation issue so maybe separate
+  - Discussion about namespace for extensions in implementation that are not yet in official standard, e.g., OMPI extensions only supported by Open MPI implementation, but no guarantees from official MPI standard.  “Brand lockin” 🙂
+  - Note - need the tools to enumerate and triage the differences
+  - There are some checker scripts that can be helpful to triage things and file issue to bring things over. Mostly there for the technical parts/machinery. But need someone to be in charge for the actual triage.
+  - Maybe we can roll this into the monthly meeting & not need a separate WG meeting.
+  - Folks volunteering to help out, mainly will need time to get the procedures in place.  Note, Ralph mentioned that je can help provide input/questions on some write-up as needed, but does not have time for pushing things through the full process/reading/voting/etc.
+  - For now plan to do the checks on these during the monthly PMIx meetings
+- Voting
+  - Yes with edits for v5.0 release
+- Open Discussion
+  - Question about IAWG / time commitment, maybe check back next month
+- Next monthly meeting: Feb 9
+- Next quarterly meeting: May 9
+
