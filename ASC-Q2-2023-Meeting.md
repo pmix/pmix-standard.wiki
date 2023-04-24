@@ -80,6 +80,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Client Separation / Implementation Agnostic Document
    * Tools & Dynamic Workflows
    * Open Call for New Working Groups
+ * Working time on drift between OpenPMIx and PMIx Standard
+   * https://github.com/openpmix/pmix-tests/actions
  * Technical and Use Case presentations
    * TBD
  * Additional discussion items
