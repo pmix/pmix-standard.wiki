@@ -51,7 +51,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
 * **Plenary discussion items**
-  * TBD
+  * First pass at IAWG pass at pack/unpack chapter
+    * https://github.com/pmix/pmix-standard/pull/449
+  * Minor edits to Events chapter
+    * https://github.com/pmix/pmix-standard/pull/443
 * **Revision Exception Votes**
   * None
 * **Presentation of the v5.0 Standard Release Candidate for discussion** (Ken/Dave)
