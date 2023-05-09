@@ -85,6 +85,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Open Call for New Working Groups
  * Working time on drift between OpenPMIx and PMIx Standard
    * https://github.com/openpmix/pmix-tests/actions
+   * PR: https://github.com/openpmix/pmix-tests/pull/158
  * Working time to triage remaining v4.2 work items
    * [PMIx 4.2 Release](https://github.com/pmix/pmix-standard/milestone/9)
  * Technical and Use Case presentations
