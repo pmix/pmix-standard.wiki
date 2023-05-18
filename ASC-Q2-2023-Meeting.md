@@ -98,9 +98,15 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Person             | Institution       | Day 1  | Day 2 |
 |-------------------|-------------------|--------|-------|
-|  ...              | ...               | ...    | ...   |
-
-
+| Josh Hursey | IBM | ☑️ | ☑️ | 
+| Ken Raffenetti | ANL | ☑️ | ☑️ |
+Dave Solt | IBM | ☑️ | ☑️ |
+Brice Goglin | Inria | ☑️ |  |
+Isaias Compres | TUM | ☑️ | ☑️ |
+Norbert Eicker | FZJ | ☑️ | ☑️ |
+Michael Karo | Altair) | ☑️ | ☑️ |
+Aurelien Bouteiller | UTK | ☑️ | ☑️ |
+Kathryn Mohror | LLNL |  | ☑️ |
 
 
 ## Day 1: May 9, 2023
