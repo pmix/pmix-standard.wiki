@@ -165,17 +165,40 @@ v4.2rc1 is ready for review
 * Each new WG could be short lived and issue focused.
 * Each new WG will require a ‘champion’ to lead the group.
 
+### Working time on v4.2 issues and Open PMIx/PMIx Drift
+
+We did not finish, all items discussed compiled in day2 notes for clarity.
+
+## Day 2: May 11, 2023
+
 ### Open PMIx Drift
 * Triaged in PR: https://github.com/openpmix/pmix-tests/pull/158
 * Issues filed prefixed with “Drift:” https://github.com/pmix/pmix-standard/issues?q=is%3Aissue+is%3Aopen+%22Drift%22
 
-Plan to address drift of OpenPMIx in a fast(ish) 5.1 release, maybe 4.3 release (see discussion on day 2).
+Plan to address drift of OpenPMIx in a fast(ish) 5.1 release, maybe 4.3 release (see discussion below).
 
 ### V4.2 milestone issues review and distribution
+  https://github.com/pmix/pmix-standard/milestone/9
 
-We started distributing remaining v4.2 items, for clarity the full list is in day 2 notes.
+Action Items:
+* Work on v4.2 items assigned to you.
+* Timeline for completion will be Q3 2023 meeting.
+* Start picking away at the “help wanted” github issues
+* We will review progress during the next monthly meeting
 
-## Day 2: May 11, 2023
+### v4.3 and v5.1 planning
 
-
-- ...
+* v4.1 and v5.0
+  - current
+* v4.2
+  - Errata changes only per the Milestone (see GitHub)
+  - Notably: no drift items
+  - Timeline
+    - Target all items for Reading/Vote in Q3 2023
+* v5.1
+  - Drift items and Errata from v4.2
+  - Timeline
+    - Target all items for Reading/Vote in Q4 2023
+- v4.3
+  - Drift items (possibly)?
+  - Last v4 release
