@@ -45,38 +45,42 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Reading (Provisional)**:
   * None
 * **PMIx Standard PRs up for a Reading (Errata)**:
-  * https://github.com/pmix/pmix-standard/pull/489
-  * https://github.com/pmix/pmix-standard/pull/488
-  * https://github.com/pmix/pmix-standard/pull/487
-  * https://github.com/pmix/pmix-standard/pull/484
-  * 
+  * https://github.com/pmix/pmix-standard/pull/484 (Dave)
+  * https://github.com/pmix/pmix-standard/pull/485 (Ken)
+  * https://github.com/pmix/pmix-standard/pull/486 (Dave)
+  * https://github.com/pmix/pmix-standard/pull/487 (Aurelien)
+  * https://github.com/pmix/pmix-standard/pull/488 (Aurelien)
+  * https://github.com/pmix/pmix-standard/pull/489 (Aurelien)
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
 * **Plenary discussion items**
-  * Discussion regarding spawn info 
+  * Broken links in `v2` and `v3` standard
+    * Issue: https://github.com/pmix/pmix-standard/issues/378
+    * PR (`v2`): https://github.com/pmix/pmix-standard/pull/432
+    * PR (`v3`): https://github.com/pmix/pmix-standard/pull/431
+  * Discussion regarding spawn info (Thomas)
     * https://github.com/pmix/pmix-standard/issues/400
-  * First pass at IAWG pass at pack/unpack chapter
+  * First pass at IAWG pass at pack/unpack chapter (Dave)
     * https://github.com/pmix/pmix-standard/pull/449
-  * Minor edits to Events chapter
+  * Minor edits to Events chapter (Dave)
     * https://github.com/pmix/pmix-standard/pull/443
 * **Revision Exception Votes**
   * None
-* **Presentation of the v5.0 Standard Release Candidate for discussion** (Ken/Dave)
 
 #### Administrative and Working Group Agenda Items
 
  * Review quarterly meetings dates and plans
 ```
-3Q 2023 - Virtual
-  - July 18 & 20 (10 am - 1 pm US Central)
 4Q 2023 - Virtual
   - Oct. 17 & 19 (10 am - 1 pm US Central)
 1Q 2024 - Virtual
   - Jan. TBD (10 am - 1 pm US Central)
 2Q 2024 - Virtual
   - May TBD (10 am - 1 pm US Central)
+3Q 2024 - Virtual
+  - July TBD (10 am - 1 pm US Central)
 ```
  * ASC Membership
    * Vote on new ASC Members
@@ -91,6 +95,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
    * Open Call for New Working Groups
  * Working time on drift between OpenPMIx and PMIx Standard
    * https://github.com/openpmix/pmix-tests/actions
+   * Triage File (`v4`): https://github.com/openpmix/pmix-tests/blob/master/check-standard/etc/openpmix_v4-pmix-standard_v4.txt
+   * Triage File (`v5`): https://github.com/openpmix/pmix-tests/blob/master/check-standard/etc/openpmix_master-pmix-standard_master.txt
    * PR: https://github.com/openpmix/pmix-tests/pull/158
  * Working time to triage remaining v4.2 work items
    * [PMIx 4.2 Release](https://github.com/pmix/pmix-standard/milestone/9)
