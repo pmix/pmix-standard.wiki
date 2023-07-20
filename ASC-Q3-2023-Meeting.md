@@ -206,6 +206,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
      - No update, plan to use openpmix implementation as guide for initial
        proposal
  - Open discussion
-   - SC BoF? -- no plan for this year.  Possibly post end of year summary
+   - Not planning to do SC BoF this year.  Possibly post end of year summary
      online to recap highlights.
 
