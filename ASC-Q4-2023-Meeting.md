@@ -9,7 +9,7 @@
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
 
-## Agenda (To be finalized on Oct. 3, 2023)
+## Agenda (Finalized on Oct. 4, 2023)
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated, an exact start/end timing is not guaranteed, and some items may float to the second day. If you cannot attend the full meeting and are presenting, please let the co-chairs know, and we can plan accordingly.
 
@@ -43,9 +43,11 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Governance PRs up for a Reading and First Vote**:
   * None
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-  * None
+  * [PR #492](https://github.com/pmix/pmix-standard/pull/492) Add value and info APIs (Ken)
 * **PMIx Standard PRs up for a Reading (Errata)**:
-  * None
+  * [PR #490](https://github.com/pmix/pmix-standard/pull/490) Issue 414: ordering & method of specifying procs in collectives clarified (Dave)
+  * [PR #443](https://github.com/pmix/pmix-standard/pull/443) Minor edits to Events chapter (Dave)
+  * [PR #484](https://github.com/pmix/pmix-standard/pull/484) How to implement pmix_server_dmodex_req_fn_t when PMIX_REQUIRED_KEY set (Dave)
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
@@ -57,7 +59,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Administrative and Working Group Agenda Items
 
- * Review quarterly meetings dates and plans
+ * Review quarterly meeting dates and plans
 ```
 1Q 2024 - Virtual
   - Jan. TBD (10 am - 1 pm US Central)
