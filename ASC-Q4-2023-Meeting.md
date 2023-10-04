@@ -43,11 +43,13 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Governance PRs up for a Reading and First Vote**:
   * None
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-  * [PR #492](https://github.com/pmix/pmix-standard/pull/492) Add value and info APIs (Ken)
-* **PMIx Standard PRs up for a Reading (Errata)**:
-  * [PR #490](https://github.com/pmix/pmix-standard/pull/490) Issue 414: ordering & method of specifying procs in collectives clarified (Dave)
   * [PR #443](https://github.com/pmix/pmix-standard/pull/443) Minor edits to Events chapter (Dave)
   * [PR #484](https://github.com/pmix/pmix-standard/pull/484) How to implement pmix_server_dmodex_req_fn_t when PMIX_REQUIRED_KEY set (Dave)
+  * [PR #490](https://github.com/pmix/pmix-standard/pull/490) Issue 414: ordering & method of specifying procs in   
+  * [PR #492](https://github.com/pmix/pmix-standard/pull/492) Add value and info APIs (Ken)
+collectives clarified (Dave)
+* **PMIx Standard PRs up for a Reading (Errata)**:
+  * None
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
