@@ -94,7 +94,25 @@ This meeting has a floating agenda with specific synchronization points to keep 
  * Additional discussion items
 
 # Meeting Notes:
-# Day 1 notes
+## Attendance
+
+|Person             | Institution       | Day 1  | Day 2 |
+|-------------------|-------------------|--------|-------|
+| Aurelien Bouteiller | UTK             |  X     |  X    |
+| Norbert Eicker    | FZJ               |  X     |       |
+| Josh Hursey       | IBM               |  X     |  X    |
+| Ralph Castain     | Nanook            |  X     |  X    |
+| Dave Solt         | IBM               |  X     |  X    |
+| Ken Raffenetti    | ANL               |  X     |  X    |
+| Isaias Compres    | TUM               |  X     |  X    |
+| Michael Raymond   | HPE               |        |  X    |
+| Brice Goglin      | Inria             |        |  X    |
+| Thomas Naughton   | ORNL              |        |  X    |
+| Kathryn Mohror    | LLNL              |        |  X    |
+
+
+
+## Day 1 notes (Oct. 17, 2023)
 
 - Governance PRs up for a Second Vote:
   - None
@@ -162,7 +180,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 - Additional discussion items
 
 
-# Day 2 notes
+## Day 2 notes (Oct. 19, 2023)
 - PR 492 - Add value and info APIs (ken)
   - https://github.com/pmix/pmix-standard/pull/492
   - Review few changes since Tuesday reading
