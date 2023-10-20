@@ -213,6 +213,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Note: Not all items identified in scans are needed (e.g., prototyping in openpmix) but once confirmed as gap a new ticket is created.
 - Technical presentation
   - Dynamics - (see also recording)
+  - Isaías A. Comprés (TUM) - Dynamics discussion and demo
+    - ["Dynamic Process Management in the DEEP-SEA Project" (recording)](https://www.youtube.com/playlist?list=PLoMvwXBonjgO8bvxc2rJ73gCENObFdote)
 - Voting results
   - All items passed initial vote, and will be up for final vote next meeting
 - General discussion items
