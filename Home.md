@@ -114,7 +114,7 @@ Monthly PMIx Standard Meeting:
 * 2023 Meetings <a name="mtg_2023"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2023-12-14|Meeting 2023-12-14]] Meeting
-  * [[2023-11-09|Meeting 2023-11-09]] Meeting
+  * 2023-11-09 - Canceled for SC'23
   * 2023-10-12 - Canceled for ASC 4Q 2023 Meeting
   * [[2023-09-14|Meeting 2023-09-14]] Meeting
   * [[2023-08-10|Meeting 2023-08-10]] Meeting
