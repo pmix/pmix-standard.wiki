@@ -40,6 +40,13 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Officer nominations**:
   * Thomas Naughton
   * Ralph Castain
+* Working Groups Updates:
+  * IAWG (Dave Solt)
+  * Dynamic (Isaias Compres)
+  * Call for new WGs?
+* Release planning
+  * V4.2
+  * v5.0
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
