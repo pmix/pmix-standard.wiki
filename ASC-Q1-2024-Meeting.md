@@ -37,12 +37,15 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
+* **Officer nominations**:
+  * Thomas Naughton
+  * Ralph Castain
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
   * None
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-- PR ongoing work (to discuss in 24Q1)
+  * None
 * **PMIx Standard PRs up for a Reading (Errata)**:
   * None
 * **PMIx Standard PRs up for a Second Vote**:
