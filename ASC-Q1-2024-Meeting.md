@@ -2,7 +2,7 @@
 
  * **Date**: Jan. 23 & 25, 2024
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
- * **Location**: Virtual Meeting. WebEx information (bottom of the page): [https://recaptcha.open-mpi.org/pmix-asc-recaptcha/](https://recaptcha.open-mpi.org/pmix-asc-recaptcha/)
+ * **Location**: Virtual Meeting. Zoom (link in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
 
 
