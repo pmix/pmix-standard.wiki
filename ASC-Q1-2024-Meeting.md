@@ -38,21 +38,49 @@ This meeting has a floating agenda with specific synchronization points to keep 
 #### Agenda Items
 
 * **Governance PRs up for a Second Vote**:
-  * TODO
+  * None
 * **Governance PRs up for a Reading and First Vote**:
-  * TODO
+  * None
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-  * TODO
+- PR ongoing work (to discuss in 24Q1)
 * **PMIx Standard PRs up for a Reading (Errata)**:
-  * TODO
+  * None
 * **PMIx Standard PRs up for a Second Vote**:
-  * TODO
+  * PR 492 [Add value and info APIs](https://github.com/pmix/pmix-standard/pull/492)
+  * PR 490 [Issue 414: ordering & method of specifying procs in collectives clarified](https://github.com/pmix/pmix-standard/pull/490)
+    - minor change pending on text
+  * PR 484 [pmix_server_dmodex_req_fn_t PMIX_REQUIRED_KEY](https://github.com/pmix/pmix-standard/pull/484)
+  * PR 443 [Minor edits to the event chapter](https://github.com/pmix/pmix-standard/pull/443)
+    - minor change pending on text
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * TODO
+  * None
 * **[Voting Link](https://www.surveymonkey.com/TODO-HERE)**
 * **[DAY2 Voting Link](https://www.surveymonkey.com/TODO-HERE)**
 * **Plenary discussion items**
-  * TODO
+  * Editorial PRs
+    - https://github.com/pmix/pmix-standard/pull/503
+  * PR 500 [IAWG Process management chapter](https://github.com/pmix/pmix-standard/pull/500)
+  * Stalled PRs?
+    - PR 449 [IAWG pack/unpack chapter](https://github.com/pmix/pmix-standard/pull/449)
+    - PR 398 [IAWG publish-lookup chapter](https://github.com/pmix/pmix-standard/pull/398)
+  * Brief review of drift items
+    - [https://github.com/openpmix/pmix-tests/actions](https://github.com/openpmix/pmix-tests/actions)
+    - Triaged items are entered into Issues list with the “Drift:” prefix
+    - Note: Not all items identified in scans are needed (e.g., prototyping in openpmix) but once confirmed as gap a new ticket is created.
+  * Org Chart rework/Open PMIx rapprochement
+    - New institutional organization between PMIx Standard and Open PMIx discussion continued
+      * Better cooperation between standardization and Open PMIx
+      * Reduce 'double work'
+      * Keep momentum going
+      * Goal of the standard
+      * Open PMIx/implementation org chart
+    - Website rework
+      * Emphasis on use-cases (reduce perceived complexity of standard/implementation effort)
+      * Documentation, ABI
+    - SPI to HPSF Discussion continued
+    - Open Discussion
+      * Ralph: Preemption policy infrastructure support, starting to work on ability to query for system defined preemption policy for a given system.
+
 * **Revision Exception Votes**
   * TODO
 
