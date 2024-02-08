@@ -113,6 +113,7 @@ Monthly PMIx Standard Meeting:
 
 * 2024 Meetings <a name="mtg_2023"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2024-02-08|Meeting 2024-02-08]] Meeting
   * [[2024-01-11|Meeting 2024-01-11]] Meeting
 
 * 2023 Meetings <a name="mtg_2023"></a>
