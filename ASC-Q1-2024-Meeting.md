@@ -91,9 +91,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - Open Discussion
       * Ralph: Preemption policy infrastructure support, starting to work on ability to query for system defined preemption policy for a given system.
 
-* **Revision Exception Votes**
-  * TODO
-
+* **Governance Votes**
+  * Governance exception: vote on ASC co-chairs nominations announced after 2 week deadline: 9 yes, 0 no, 0 abstain
+  * Thomas Naughton as '24 Co-Chair: 9 yes, 0 no, 0 abstain
+  
 # Meeting Notes:
 
 ## Attendance
