@@ -22,7 +22,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 10:00 am  | 10:05 am | Gathering (--)
 | 10:05 am  | 10:10 am | Roll Call (**We will start roll call promptly at this time**)
 | 10:10 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:45 am | **_Break_**
+| 11:30 am  | 11:45 am | **_Voting and Break_** [Voting Link](https://www.surveymonkey.com/TODO-HERE)
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
 #### Day 2: (10 am - 1 pm US Central Daylight Time)
@@ -69,7 +69,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard v4.2 ratification vote**:
   * Governance: procedure exception to accept fast tracking [PR #510](https://github.com/pmix/pmix-standard/pull/510)
   * Vote to ratify [v4.2rc3](https://github.com/pmix/pmix-standard/files/15172311/pmix-standard-4.2rc3.pdf)
-* **[Voting Link](https://www.surveymonkey.com/TODO-HERE)**
+* **[DAY1 Voting Link](https://www.surveymonkey.com/TODO-HERE)**
 * **[DAY2 Voting Link](https://www.surveymonkey.com/TODO-HERE)**
 
 * **Plenary discussion items**
