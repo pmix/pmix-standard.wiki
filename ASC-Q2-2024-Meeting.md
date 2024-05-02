@@ -57,15 +57,15 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 * **Governance PRs up for a Reading and First Vote**:
   * None
+* **PMIx Standard PRs up for a Second Vote (stable)**:
+  * None
+* **PMIx Standard PRs up for a Reading and First Vote (stable)**:
+  * None
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-  * None
-* **PMIx Standard PRs up for a Reading (Errata)**:
-  * PR 510 [v4.2: pmix_key_t parameter to PMIx_get/get_nb](https://github.com/pmix/pmix-standard/pull/510)
-* **PMIx Standard PRs up for a Second Vote**:
-  * None
-* **PMIx Standard PRs up for a Reading and First Vote**:
   * PR 449 [v5.1: IAWG pack/unpack chapter](https://github.com/pmix/pmix-standard/pull/449)
   * PR 500 [v5.1: IAWG Process management chapter](https://github.com/pmix/pmix-standard/pull/500)
+* **PMIx Standard PRs up for a Reading (Errata)**:
+  * PR 510 [v4.2: pmix_key_t parameter to PMIx_get/get_nb](https://github.com/pmix/pmix-standard/pull/510)
 * **PMIx Standard v4.2 ratification vote**:
   * Governance: procedure exception to accept fast tracking [PR #510](https://github.com/pmix/pmix-standard/pull/510)
   * Vote to ratify [v4.2rc3](https://github.com/pmix/pmix-standard/files/15172311/pmix-standard-4.2rc3.pdf)
