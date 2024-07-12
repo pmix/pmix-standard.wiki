@@ -47,10 +47,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |-------------------|-------------------|--------|-------|
 
 
-## Day 1: Jan. 23, 2024: PMIx ASC 24Q1
+## Day 1: Jul. 16, 2024: PMIx ASC 24Q3
 
  - Notes
 
-## Day 2: Jan. 25, 2024: PMIx ASC 24Q1
+## Day 2: Jul. 18, 2024: PMIx ASC 24Q3
 
  - Notes
