@@ -37,6 +37,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
+* Administrative announcement
+  * Submitted SC24 BoF
+  * Open PMIx ASC position: co-secretary
+
 * Working Groups Updates:
   * IAWG (Dave Solt)
   * Dynamic (Isaias Compres)
@@ -85,6 +89,11 @@ This meeting has a floating agenda with specific synchronization points to keep 
     * Documentation, ABI
 
   * SPI to HPSF Discussion (on hold)
+
+  * NGSST/CORSA - foundation consideration, sustainability metrics, consider
+    schedule meeting to discuss?
+
+  * Other/Open discussion
 
 # Meeting Notes:
 
