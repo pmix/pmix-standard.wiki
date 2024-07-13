@@ -39,6 +39,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * Administrative announcement
   * Submitted SC24 BoF
+  * Submitted SPI annual report
   * Open PMIx ASC position: co-secretary
 
 * Working Groups Updates:
