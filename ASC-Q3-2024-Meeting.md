@@ -37,7 +37,54 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 #### Agenda Items
 
-* TBA
+* Working Groups Updates:
+  * IAWG (Dave Solt)
+  * Dynamic (Isaias Compres)
+  * Call for new WGs?
+
+* Release planning
+  * v5.1
+
+* **Governance PRs up for a Second Vote**:
+  * None
+
+* **Governance PRs up for a Reading and First Vote**:
+  * None
+
+* **PMIx Standard PRs up for a Second Vote (stable)**:
+  * PR 500 [v5.1: IAWG Process management chapter](https://github.com/pmix/pmix-standard/pull/500)
+
+* **PMIx Standard PRs up for a Reading and First Vote (stable)**:
+  * PR 449 [v5.1: IAWG pack/unpack chapter](https://github.com/pmix/pmix-standard/pull/449)
+
+* **PMIx Standard PRs up for a Reading (Provisional)**:
+  * None
+
+* **PMIx Standard PRs up for a Reading (Errata)**:
+  * PR 514 [v4.2/v5.1: import v4.2 changelog; populate v5.1 changelog with already voted-in items](https://github.com/pmix/pmix-standard/pull/514) (just confirm no opposition to planned resolution)
+
+* **PMIx Standard v4.2 ratification vote**:
+
+* **[DAY1 Voting Link](TODO-HERE)**
+
+* **Plenary discussion items**
+  * Review of on-hold PRs
+    - PR 398 [IAWG publish-lookup chapter](https://github.com/pmix/pmix-standard/pull/398)
+    - PR 335 [resource usage for processes and nodes](https://github.com/pmix/pmix-standard/pull/335)
+  * Drift items (on hold for now)
+    - [https://github.com/openpmix/pmix-tests/actions](https://github.com/openpmix/pmix-tests/actions)
+    - Triaged items are entered into Issues list with the “Drift:” prefix
+    - Note: Not all items identified in scans are needed (e.g., prototyping in openpmix) but once confirmed as gap a new ticket is created.
+
+  * Org Chart rework/Open PMIx rapprochement
+    * Institutional organization between PMIx Standard and Open PMIx discussion continued
+
+  * Website rework
+    * Current progress
+    * Emphasis on use-cases (reduce perceived complexity of standard/implementation effort)
+    * Documentation, ABI
+
+  * SPI to HPSF Discussion (on hold)
 
 # Meeting Notes:
 
