@@ -22,7 +22,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 10:00 am  | 10:05 am | Gathering (--)
 | 10:05 am  | 10:10 am | Roll Call (**We will start roll call promptly at this time**)
 | 10:10 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:45 am | **_Voting and Break_** [Voting Link](https://www.surveymonkey.com/TODO-HERE)
+| 11:30 am  | 11:45 am | **_Voting and Break_** [Voting Link](https://forms.gle/GnxQMezLPzdufJb29)
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
 #### Day 2: (10 am - 1 pm US Central Daylight Time)
@@ -31,7 +31,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (--)
 | 10:05 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:50 am | **_Voting and Break_** [Voting Link](https://www.surveymonkey.com/TODO-HERE)
+| 11:30 am  | 11:50 am | **_Voting and Break_** 
 | 11:50 am  | 12:45 am | _Administrative and Working Group agenda items_
 | 12:45 am  |  1:00 pm | Closing discussion and wrap up
 
@@ -70,7 +70,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * **PMIx Standard v4.2 ratification vote**:
 
-* **[DAY1 Voting Link](TODO-HERE)**
+* **[DAY1 Voting Link](https://forms.gle/GnxQMezLPzdufJb29)**
 
 * **Plenary discussion items**
   * Review of on-hold PRs
