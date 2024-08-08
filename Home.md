@@ -118,7 +118,7 @@ Monthly PMIx Standard Meeting:
   * [[2024-10-10|Meeting 2024-10-10]] Meeting
   * [[2024-09-12|Meeting 2024-09-12]] Meeting
   * [[2024-08-08|Meeting 2024-08-08]] Meeting
-  * [[2024-07-11|Meeting 2024-07-11]] Meeting
+  * ~~[[2024-07-11|Meeting 2024-07-11]] Meeting~~
   * [[2024-06-13|Meeting 2024-06-13]] Meeting
   * [[2024-04-11|Meeting 2024-04-11]] Meeting
   * [[2024-03-14|Meeting 2024-03-14]] Meeting
