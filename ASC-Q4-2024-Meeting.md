@@ -9,7 +9,7 @@
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
 
-## Agenda (Finalized Oct. xx, 2024)
+## Agenda (Finalized Oct. 14, 2024)
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated, an exact start/end timing is not guaranteed, and some items may float to the second day. If you cannot attend the full meeting and are presenting, please let the co-chairs know, and we can plan accordingly.
 
@@ -39,7 +39,14 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * Administrative announcement
   * Plans for meeting at SC24
-  * Open PMIx ASC position: co-secretary
+  * Calendar FY25
+    * ASC 25Q1: Jan 21, 23
+    * ASC 25Q2: May 6, 8
+    * ASC 25Q3: July 15, 17
+    * ASC 25Q4: Oct 14, 16
+  * Open PMIx ASC position: 
+    * co-secretary: Open
+    * co-chair: A. Bouteiller reaching end-of-term; elections to be held in 25Q1
 
 * Working Groups Updates:
   * IAWG (Dave Solt)
@@ -50,28 +57,27 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * v5.1
 
 * **Governance PRs up for a Second Vote**:
-  * TODO/None
+  * None
 
 * **Governance PRs up for a Reading and First Vote**:
-  * TODO/None
+  * None
 
 * **PMIx Standard PRs up for a Second Vote (stable)**:
   * PR 449 [v5.1: IAWG pack/unpack chapter](https://github.com/pmix/pmix-standard/pull/449)
 
 * **PMIx Standard PRs up for a Reading and First Vote (stable)**:
+  * None
 
 * **PMIx Standard PRs up for a Reading (Provisional)**:
-  * TODO
+  * None
 
 * **PMIx Standard PRs up for a Reading (Errata)**:
-  * TODO
-
-* **PMIx Standard v4.2 ratification vote**:
+  * None
 
 * **[DAY1 Voting Link](TODO)**
 
 * **Plenary discussion items**
-  * TODO
+  * Use-cases examples (David Sold, Ken Raffenetti)
   * Other/Open discussion
 
 # Meeting Notes:
