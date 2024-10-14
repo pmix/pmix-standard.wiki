@@ -78,6 +78,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * **Plenary discussion items**
   * Use-cases examples (David Sold, Ken Raffenetti)
+  * When is PMIx Fence required https://github.com/pmix/pmix-standard/issues/511
+  * Removal of reference implementation for some standard features https://github.com/openpmix/openpmix/issues/3409
   * Other/Open discussion
 
 # Meeting Notes:
