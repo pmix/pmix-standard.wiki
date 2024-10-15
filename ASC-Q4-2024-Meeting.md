@@ -104,7 +104,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 - Administrative
   - Meeting at SC 24
     - Meet at exhibition floor (can host at UTK or DOE booth)
-    - Maybe coordinate with CASS software suite effort at DOE
+    - Maybe coordinate with [CASS](https://cass.community) software suite effort at DOE
     - Need to narrow down time slots (will avoid MPI-Forum, MPICH, OMPI and Dynamic Workflows BoFs), Need to have before Thur. If there are other conflicts, please let us know.
 - Calendar FY25
   - ASC 25Q1: Jan 21, 23
