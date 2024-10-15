@@ -74,7 +74,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Reading (Errata)**:
   * None
 
-* **[DAY1 Voting Link](TODO)**
+* **[DAY1 Voting Link](https://forms.gle/a2E22rWcGXetD4Uz9)**
 
 * **Plenary discussion items**
   * Use-cases examples (David Sold, Ken Raffenetti)
