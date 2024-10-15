@@ -118,7 +118,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Note: Please nominate/volunteer
 - PMIx 5.1 Release planning
   - https://github.com/pmix/pmix-standard/milestone/10
-  - Some value in pursuing a v5.1 to eliminate ambiguity between v4.2/v5.0 (see PR#514 changelog items for errors corrected in v5.1)
+  - Some value in pursuing a v5.1 to eliminate ambiguity between v4.2/v5.0 (see [PR#514](https://github.com/pmix/pmix-standard/pull/514) changelog items for errors corrected in v5.1)
   - Need to review other items and drift items (note openpmix may deprecate some things, which could eliminate some items from this “drift” list).  Would be good to dedicate time to triage the drift list and identify the what should remain and what would fit into v5.1 or future.
     - Note: Item for next monthly agenda
 - Working Group updates
@@ -143,7 +143,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 - Governance PRs up for a Reading and First Vote
   - None
 - PMIx Standard PRs up for a Second Vote (stable)
-  - PR 449 v5.1: IAWG pack/unpack chapter
+  - [PR 449 v5.1: IAWG pack/unpack chapter](https://github.com/pmix/pmix-standard/pull/449)
 - Discussion
   - Use-cases examples (David Sold, Ken Raffenetti)
   - When is PMIx Fence required https://github.com/pmix/pmix-standard/issues/511
