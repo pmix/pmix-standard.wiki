@@ -22,7 +22,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 10:00 am  | 10:05 am | Gathering (--)
 | 10:05 am  | 10:10 am | Roll Call (**We will start roll call promptly at this time**)
 | 10:10 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:45 am | **_Voting and Break_** [Voting Link](TODO)
+| 11:30 am  | 11:45 am | **_Voting and Break_** [Voting Link](https://forms.gle/a2E22rWcGXetD4Uz9)
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
 #### Day 2: (10 am - 1 pm US Central Daylight Time)
