@@ -224,6 +224,9 @@ Monthly PMIx Standard Meeting:
  * [Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)
      \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
 
+ * **2025** <a name="std_mtg_2025"></a>
+   * [[2025 - Q1|ASC-Q1-2025-Meeting]] Meeting - Tues., Jan. xx & Thurs., Jan. xx (Virtual) 10am-1pm CT each day
+
  * **2024** <a name="std_mtg_2024"></a>
    * [[2024 - Q1|ASC-Q1-2024-Meeting]] Meeting - Tues., Jan. 23 & Thurs., Jan. 25 (Virtual) 10am-1pm CT each day
    * [[2024 - Q2|ASC-Q2-2024-Meeting]] Meeting - Tues., May 7 & Thurs., May 9 (Virtual) 10am-1pm CT each day
