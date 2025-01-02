@@ -111,6 +111,21 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
+* 2025 Meetings <a name="mtg_2025"></a>
+  * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2025-12-11|Meeting 2025-12-11]] Meeting
+  * [[2025-11-13|Meeting 2025-11-13]] Meeting
+  * [[2025-10-09|Meeting 2025-10-09]] Meeting
+  * [[2025-09-11|Meeting 2025-09-11]] Meeting
+  * [[2025-08-14|Meeting 2025-08-14]] Meeting
+  * [[2025-07-10|Meeting 2025-07-10]] Meeting
+  * [[2025-06-12|Meeting 2025-06-12]] Meeting
+  * [[2025-05-08|Meeting 2025-05-08]] Meeting
+  * [[2025-04-10|Meeting 2025-04-10]] Meeting
+  * [[2025-03-13|Meeting 2025-03-13]] Meeting
+  * [[2025-02-13|Meeting 2025-02-13]] Meeting
+  * [[2025-01-09|Meeting 2025-01-09]] Meeting
+
 * 2024 Meetings <a name="mtg_2024"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2024-12-12|Meeting 2024-12-12]] Meeting
@@ -225,7 +240,10 @@ Monthly PMIx Standard Meeting:
      \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
 
  * **2025** <a name="std_mtg_2025"></a>
-   * [[2025 - Q1|ASC-Q1-2025-Meeting]] Meeting - Tues., Jan. xx & Thurs., Jan. xx (Virtual) 10am-1pm CT each day
+   * [[2025 - Q1|ASC-Q1-2025-Meeting]] Meeting - Tues., Jan. 28 & Thurs., Jan. 30 (Virtual) 10am-1pm CT each day
+   * [[2025 - Q2|ASC-Q2-2025-Meeting]] Meeting - Tues., May 6 & Thurs., May 8 (Virtual) 10am-1pm CT each day
+   * [[2025 - Q3|ASC-Q3-2025-Meeting]] Meeting - Tues., July 15 & Thurs., July 17 (Virtual)  10am-1pm CT each day
+   * [[2025 - Q4|ASC-Q4-2025-Meeting]] Meeting - Tues., Oct. 14 & Thurs., Oct. 16 (Virtual)  10am-1pm CT each day
 
  * **2024** <a name="std_mtg_2024"></a>
    * [[2024 - Q1|ASC-Q1-2024-Meeting]] Meeting - Tues., Jan. 23 & Thurs., Jan. 25 (Virtual) 10am-1pm CT each day
