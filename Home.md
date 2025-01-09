@@ -124,7 +124,7 @@ Monthly PMIx Standard Meeting:
   * [[2025-04-10|Meeting 2025-04-10]] Meeting
   * [[2025-03-13|Meeting 2025-03-13]] Meeting
   * [[2025-02-13|Meeting 2025-02-13]] Meeting
-  * [[2025-01-09|Meeting 2025-01-09]] Meeting
+  * ~~[[2025-01-09|Meeting 2025-01-09]] Meeting~~ - Cancelled for ASC 1Q 2025 Meeting
 
 * 2024 Meetings <a name="mtg_2024"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
