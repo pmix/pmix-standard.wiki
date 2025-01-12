@@ -2,8 +2,10 @@
 
 * Mailing list(s):
    * PMIx Standard (pmix-forum) Mailing list: https://groups.google.com/forum/#!forum/pmix-forum
+   * OpenPMIx Implementation (pmix) Mailing list: https://groups.google.com/g/pmix
 * SPI Project Link:
   * [https://www.spi-inc.org/projects/pmix/](https://www.spi-inc.org/projects/pmix/)
+
 
 ## Standardization Process
 
@@ -25,7 +27,7 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Working Group Champion**: David Solt (IBM)
  * **Mailing list**: https://groups.google.com/forum/#!forum/pmix-forum-wg-impl-agnostic
  * **Meeting**: Mondays at 1 pm (US Central)
-   * How to join: [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
+   * How to join: [https://pmix.org/captcha/](https://pmix.org/captcha/)
 
 ### Tools Working Group
 
@@ -34,7 +36,7 @@ The teleconference information is shared via a private link. Contact someone in 
  * **Working Group Champion**: Isaías A. Comprés (TUM)
  * **Mailing list**: https://groups.google.com/g/pmix-forum-wg-tools
  * **Meeting**: First Wednesday of the month at 5 pm (Berlin time)
-   * How to join: [https://recaptcha.open-mpi.org/pmix-std-recaptcha/](https://recaptcha.open-mpi.org/pmix-std-recaptcha/)
+   * How to join: [https://pmix.org/captcha/](https://pmix.org/captcha/)
  * **Repository**: https://github.com/pmix/pmix-wg-tools
 
 ### Dynamic Workflows Working Group
@@ -104,7 +106,7 @@ You do not need to know the specific PMIx interfaces that might apply to your us
 ## Meeting Information
 
 Monthly PMIx Standard Meeting:
-  * https://recaptcha.open-mpi.org/pmix-std-recaptcha/
+  * https://pmix.org/captcha/
   * Second Thursday of the month at Noon US Eastern / 9am US Pacific 
    \[[Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)\]
    \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
