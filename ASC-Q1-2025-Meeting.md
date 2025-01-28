@@ -7,6 +7,7 @@
 
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
+ * **[Voting Link](https://forms.gle/Sqf3tavAL1QKLHjeA)**
 
 ## Agenda (Finalized Jan. 27, 2025)
 
@@ -72,8 +73,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
-* **[Voting Link](https://www.surveymonkey.com/TODO-HERE)**
-* **[DAY2 Voting Link](https://www.surveymonkey.com/TODO-HERE)**
+* **[Voting Link](https://forms.gle/Sqf3tavAL1QKLHjeA)**
+
 * **Plenary discussion items**
   * Editorial PRs
     - https://github.com/pmix/pmix-standard/pull/449 (merged)
