@@ -89,8 +89,13 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Person             | Institution       | Day 1  | Day 2 |
 |-------------------|-------------------|--------|-------|
-|                   |                   |        |       |
-
+| Aurelien Bouteiller | UTK | yes | |
+| Norbert Eicker | JSC | yes | | 
+| Ralph Castain | | yes | |
+| Isaias Compres | TUM | yes | |
+| Howard Pritchard | LANL | yes | |
+| Kathryn Mohror | LLNL | yes | |
+| Thomas Naughton | ORNL | yes | |
 
 ## Day 1: Jan. 28, 2025: PMIx ASC 25Q1
 
