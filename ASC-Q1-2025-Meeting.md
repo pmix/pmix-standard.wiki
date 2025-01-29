@@ -25,7 +25,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 11:30 am  | 11:45 am | **_Break_**
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
-#### Day 2: (10 am - 1 pm US Central Daylight Time)
+#### Day 2 (CANCELLED): (10 am - 1 pm US Central Daylight Time)
 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
@@ -50,14 +50,25 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Aurelien Bouteiller (co-chair 2025-2026)
 * Working Groups Updates:
   * IAWG (Dave Solt)
+    * WG continues to work on the example use-case codes, they are getting close to ready for release
+      * tool/server example code: https://gist.github.com/dsolt/3654060204b8e9251c2e4700bece97f5
+      * wireup example code: 
+      * pmix-examples mockup website: https://pmix-examples.readthedocs.io/en/latest/
+      * 
   * Dynamic/Tools (Isaias Compres)
+      * Looking at the simplified scheduling environment, using Python-based scheduler (external to the core impl.)
+      * Goal remains to have a small and simple research scheduler not to compete with production (e.g. slurm) schedulers 
+      * Think about if/how this effort can be shown in a use-case/documentation code
+      * Next WG meeting is first wed. of march
   * Call for new WGs?
+      * None
 * Release planning
   * 5.1
     - https://github.com/pmix/pmix-standard/milestone/10
-    - Some value in pursuing a v5.1 to eliminate ambiguity between v4.2/v5.0 (see [PR#514](https://github.com/pmix/pmix-standard/pull/514) changelog items for errors corrected in v5.1)
+    - Some value in pursuing a new version to  eliminate ambiguity between v4.2/v5.0 (see [PR#514](https://github.com/pmix/pmix-standard/pull/514) changelog items for errors corrected in v5.1)
     - Need to review other items and drift items (note openpmix may deprecate some things, which could eliminate some items from this “drift” list).  Would be good to dedicate time to triage the drift list and identify the what should remain and what would fit into v5.1 or future.
-    - Note: Item for next monthly agenda
+    - In relation to the provisional promotion, we may consider 6.0 instead of 5.1 (required for ABI/procedural purposes when promoting provisional attributes/APIs). This is what the ASC prefers according to our discussions. 
+    - Note: Item for next monthly agenda, make an issue with the list of provisionals to promote and how difficult/controversial these would be. After our review it is expected that the vast majority are noncontroversial, a couple may require review, and we will defer provisional promotion of the storage chapter to a later version (when implemented). 
 
 * **Governance Votes**
   * co-chair 2025-2026
@@ -84,13 +95,16 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - https://github.com/pmix/pmix-standard/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen+label%3A%22Pushed+Back%22
   * New PRs
     - https://github.com/pmix/pmix-standard/pull/516
+  * Governance: What to do about provisional API/ABI?
+    - We reviewed provisional APIs/attributes (most introduced in 5.0) and are considering the idea of promoting them to stable. See discussion above for 5.1 planning about findings.
+  * Other/Open discussion
+    * We had a discussion about error code granularity, and how many error codes and specificity we want to have in error reporting. We used the example of the issue with resolve peers and error codes: if we can’t find the peer, should we have new errors, should we return success with an empty list? Discussion on Open PMIx [Problems with PMIx_Resolve_peers and spawned processes](https://github.com/openpmix/openpmix/issues/3359)
+    * In this case we found that returning success and an empty list would be adequate, but having more granularity to understand why the outcome is not as expected can be useful in some cases. We may consider adding necessary query mechanisms on an as-needed basis (May not always be errors, as illustrated with the resolve peer example).
   * Brief review of drift items (?)
     - [https://github.com/openpmix/pmix-tests/actions](https://github.com/openpmix/pmix-tests/actions)
     - Triaged items are entered into Issues list with the “Drift:” prefix
     - Note: Not all items identified in scans are needed (e.g., prototyping in openpmix) but once confirmed as gap a new ticket is created.
-  * Use-cases examples (David Sold, Ken Raffenetti)
-  * Governance: What to do about provisional API/ABI?
-  * Other/Open discussion
+
 
 # Meeting Notes:
 
