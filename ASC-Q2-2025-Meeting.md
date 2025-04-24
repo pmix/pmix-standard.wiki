@@ -9,7 +9,7 @@
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
  * **[Voting Link](TODO-HERE)**
 
-## Agenda (Finalized Apr. 25, 2025)
+## Agenda
 
 This meeting has a floating agenda with specific synchronization points to keep us on track. Rough time estimates are provided per agenda item, and the co-chairs plan to cover the topics in the order seen below. However, since some agenda items will take longer/shorter than anticipated, an exact start/end timing is not guaranteed, and some items may float to the second day. If you cannot attend the full meeting and are presenting, please let the co-chairs know, and we can plan accordingly.
 
