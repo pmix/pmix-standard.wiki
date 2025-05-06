@@ -56,7 +56,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Governance Votes**
   * None
 * **Governance PRs up for a Reading (Errata)**:
-  * [#41 - Update README.md](https://github.com/pmix/governance/pull/41)
+  * None
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
@@ -71,7 +71,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 
 * **Plenary discussion items**
-
+  * [#41 - Update README.md](https://github.com/pmix/governance/pull/41)
   * PMIx-Examples
   * Roadmap/planning discussion
   * Propose: Cancel 25Q2 Day-2 (Thu)
