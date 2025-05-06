@@ -67,7 +67,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * [#516 - Add a description of what is an errata](https://github.com/pmix/pmix-standard/pull/516)
+  * ??? [#516 - Add a description of what is an errata](https://github.com/pmix/pmix-standard/pull/516)
+      - Not sure if there was official announcement posted?
 
 
 * **Plenary discussion items**
