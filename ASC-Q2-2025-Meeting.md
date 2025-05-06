@@ -48,7 +48,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Dynamic/Tools (Isaias Compres)
   * Call for new WGs?
 * Release planning
-  * 5.1
+  * ~~5.1~~6.0
     - https://github.com/pmix/pmix-standard/milestone/10
 * **Governance Votes**
   * co-chair 2025-2026
