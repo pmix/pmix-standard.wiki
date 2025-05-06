@@ -50,7 +50,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * Release planning
   * ~~5.1~~ v6.0
     - Elevations from v5 to non-provisional -- completed review, ready for PRs
-    - [#518 - Elevate Provisional from v5 to non-provisional](https://github.com/pmix/pmix-standard/issues/518)
+      - [#518 - Elevate Provisional from v5 to non-provisional](https://github.com/pmix/pmix-standard/issues/518)
+    - [#516 - Add a description of what is an errata](https://github.com/pmix/pmix-standard/pull/516)
     - https://github.com/pmix/pmix-standard/milestone/10
 * **Governance Votes**
   * None
@@ -67,9 +68,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * ??? [#516 - Add a description of what is an errata](https://github.com/pmix/pmix-standard/pull/516)
-      - Not sure if there was official announcement posted?
-
+  * None
 
 * **Plenary discussion items**
 
