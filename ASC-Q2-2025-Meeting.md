@@ -20,7 +20,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (--)
-| 10:05 am  | 10:10 am | Roll Call (**We will start roll call promptly at this time**)
+| 10:05 am  | 10:10 am | Roll Call 
 | 10:10 am  | 11:30 am | _Discussion of agenda items_
 | 11:30 am  | 11:45 am | **_Break_**
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
