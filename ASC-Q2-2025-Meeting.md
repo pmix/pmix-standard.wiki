@@ -55,7 +55,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
-  * None
+  * [#41](https://github.com/pmix/governance/pull/41)
 * **PMIx Standard PRs up for a Reading (Provisional)**:
   * None
 * **PMIx Standard PRs up for a Reading (Errata)**:
