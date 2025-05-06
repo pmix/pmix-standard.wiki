@@ -30,10 +30,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
 | 10:00 am  | 10:05 am | Gathering (--)
-| 10:05 am  | 11:30 am | _Discussion of agenda items_
-| 11:30 am  | 11:50 am | **_Voting and Break_** [Voting Link](https://www.surveymonkey.com/TODO-HERE)
-| 11:50 am  | 12:45 am | _Administrative and Working Group agenda items_
-| 12:45 am  |  1:00 pm | Closing discussion and wrap up
+
 
 #### Agenda Items
 
