@@ -36,7 +36,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * Administrative announcement
   * Calendar FY25
-    * ASC 25Q2: May 6, 8
     * ASC 25Q3: July 15, 17
     * ASC 25Q4: Oct 14, 16
   * Open PMIx ASC position:
