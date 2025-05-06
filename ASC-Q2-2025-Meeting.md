@@ -25,7 +25,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 11:30 am  | 11:45 am | **_Break_**
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
-#### Day 2 (CANCELLED): (10 am - 1 pm US Central Daylight Time)
+#### Day 2: (10 am - 1 pm US Central Daylight Time)
 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
@@ -79,6 +79,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * PMIx-Examples
   * Roadmap/planning discussion
   * SPI 2024 report (due 5/14)
+  * Propose: Cancel 25Q2 Day-2 (Thu)
   * Other/Open discussion
 
 
