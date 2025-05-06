@@ -41,6 +41,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
     * ASC 25Q4: Oct 14, 16
   * Open PMIx ASC position:
     * co-secretary: Open
+  * SPI 2024 report (due 5/14)
 
 * **Officer nominations**:
 * Working Groups Updates:
@@ -74,7 +75,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
   * PMIx-Examples
   * Roadmap/planning discussion
-  * SPI 2024 report (due 5/14)
   * Propose: Cancel 25Q2 Day-2 (Thu)
   * Other/Open discussion
 
