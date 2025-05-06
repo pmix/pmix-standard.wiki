@@ -67,19 +67,18 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
   * None
-* **[Voting Link](TODO-HERE)**
+
 
 * **Plenary discussion items**
   * Editorial PRs?
     - https://github.com/pmix/pmix-standard/pulls?q=is%3Apr+is%3Aopen+label%3AEditorial
-  * Stalled PRs?
-    - https://github.com/pmix/pmix-standard/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen+label%3A%22Pushed+Back%22
   * New PRs
     - [Add a description of what is an errata #516](https://github.com/pmix/pmix-standard/pull/516)
   * Governance:
-    - Status on provisional API/ABI
     - [Elevate Provisional from v5 to non-provisional #518](https://github.com/pmix/pmix-standard/issues/518)
+  * PMIx-Examples
   * Roadmap/planning discussion
+  * SPI 2024 report (due 5/14)
   * Other/Open discussion
 
 
