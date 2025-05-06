@@ -51,9 +51,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * ~~5.1~~ 6.0
     - https://github.com/pmix/pmix-standard/milestone/10
 * **Governance Votes**
-  * co-chair 2025-2026
+  * None
 * **Governance PRs up for a Reading (Errata)**:
-  * [#41](https://github.com/pmix/governance/pull/41)
+  * [#41 - Update README.md](https://github.com/pmix/governance/pull/41)
 * **Governance PRs up for a Second Vote**:
   * None
 * **Governance PRs up for a Reading and First Vote**:
@@ -65,7 +65,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * [#516](https://github.com/pmix/pmix-standard/pull/516)
+  * [#516 - Add a description of what is an errata](https://github.com/pmix/pmix-standard/pull/516)
 
 
 * **Plenary discussion items**
