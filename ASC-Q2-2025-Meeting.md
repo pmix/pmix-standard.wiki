@@ -65,7 +65,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **PMIx Standard PRs up for a Second Vote**:
   * None
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  * None
+  * [#516](https://github.com/pmix/pmix-standard/pull/516)
 
 
 * **Plenary discussion items**
