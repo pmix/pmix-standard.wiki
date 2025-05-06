@@ -48,10 +48,10 @@ This meeting has a floating agenda with specific synchronization points to keep 
   * Dynamic/Tools (Isaias Compres)
   * Call for new WGs?
 * Release planning
-  * ~~5.1~~ 6.0
-    - https://github.com/pmix/pmix-standard/milestone/10
+  * ~~5.1~~ v6.0
     - Elevations from v5 to non-provisional -- completed review, ready for PRs
     - [#518 - Elevate Provisional from v5 to non-provisional](https://github.com/pmix/pmix-standard/issues/518)
+    - https://github.com/pmix/pmix-standard/milestone/10
 * **Governance Votes**
   * None
 * **Governance PRs up for a Reading (Errata)**:
