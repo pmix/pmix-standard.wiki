@@ -120,7 +120,7 @@ Monthly PMIx Standard Meeting:
   * [[2025-10-09|Meeting 2025-10-09]] Meeting
   * [[2025-09-11|Meeting 2025-09-11]] Meeting
   * [[2025-08-14|Meeting 2025-08-14]] Meeting
-  * [[2025-07-10|Meeting 2025-07-10]] Meeting
+  * 2025-07-10 - Canceled for ASC 3Q 2025 Meeting
   * [[2025-06-12|Meeting 2025-06-12]] Meeting
   * 2025-05-08 - Canceled for ASC 2Q 2025 Meeting
   * [[2025-04-10|Meeting 2025-04-10]] Meeting
