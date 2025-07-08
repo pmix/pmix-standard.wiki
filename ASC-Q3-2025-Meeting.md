@@ -28,7 +28,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 #### Day 2: (10 am - 1 pm US Central Daylight Time)
 
 
-#### Agenda Items
+#### Agenda Items (preliminary)
 
 * Administrative announcement
   - Calendar FY25
