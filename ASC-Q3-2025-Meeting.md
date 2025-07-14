@@ -38,41 +38,46 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - SPI 2024 report (submitted 5/14)
 
 * **Officer nominations**:
+
 * Working Groups Updates:
   - IAWG (Dave Solt)
   - Dynamic/Tools (Isaias Compres)
   - Call for new WGs?
+
+* **PMIx Standard PRs for discussion/review**:
+  - [Add a description of what is an errata #516](https://github.com/pmix/pmix-standard/pull/516) (Aurelien)
+  - [Update Group Construct entry #520](https://github.com/pmix/pmix-standard/pull/520) (Ralph)
+  - [Provide access to resource usage for processes and nodes #521](https://github.com/pmix/pmix-standard/pull/521) (Ralph)
+  - [Replace the "log" server module fn with a "log2" #522](https://github.com/pmix/pmix-standard/pull/522) (Ralph)
+  - [Replace the "tool_connection" fn with a "tool_connection2" #524](https://github.com/pmix/pmix-standard/pull/524) (Ralph)
+  - [Elevate provisional and convert macros to APIs #526](https://github.com/pmix/pmix-standard/pull/526) (Ralph)
+  - [data_mgmt: Clarify pack/unpack error detection in hetero envs #525](https://github.com/pmix/pmix-standard/pull/525) (Ken)
+  - [Errata: fix a couple of spots in server upcall functions #523](https://github.com/pmix/pmix-standard/pull/523) (Ralph)
+
 * Release planning
-  - v6.0
-    - https://github.com/pmix/pmix-standard/milestone/10
-* **Governance Votes**
-  -
-
-* **Governance PRs up for a Reading (Errata)**:
-  -
-
-* **Governance PRs up for a Second Vote**:
-  -
-
-* **Governance PRs up for a Reading and First Vote**:
-  -
-
-* **PMIx Standard PRs up for a Reading (Provisional)**:
-  -
-
-* **PMIx Standard PRs up for a Reading (Errata)**:
-  -
-
-* **PMIx Standard PRs up for a Second Vote**:
-  -
-
-* **PMIx Standard PRs up for a Reading and First Vote**:
-  -
+  - [PMIx v6.0 Standard](https://github.com/pmix/pmix-standard/milestone/10)
+  - [PMIx v7 Standard](https://github.com/pmix/pmix-standard/milestone/11)
 
 * **Plenary discussion items**
-  -
   - Other/Open discussion
 
+
+* **Governance Votes**
+  -
+* **Governance PRs up for a Reading (Errata)**:
+  -
+* **Governance PRs up for a Second Vote**:
+  -
+* **Governance PRs up for a Reading and First Vote**:
+  -
+* **PMIx Standard PRs up for a Reading (Provisional)**:
+  -
+* **PMIx Standard PRs up for a Reading (Errata)**:
+  -
+* **PMIx Standard PRs up for a Second Vote**:
+  -
+* **PMIx Standard PRs up for a Reading and First Vote**:
+  -
 
 # Attendance
 
