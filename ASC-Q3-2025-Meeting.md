@@ -62,6 +62,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Other/Open discussion
 
 
+* **Open issues**
+ - [non-drift issues](https://github.com/pmix/pmix-standard/issues?q=is%3Aissue%20state%3Aopen%20in%3Atitle%20NOT%20%22drift%22%20in%3Atitle&page=1)
+
 * **Governance Votes**
   -
 * **Governance PRs up for a Reading (Errata)**:
