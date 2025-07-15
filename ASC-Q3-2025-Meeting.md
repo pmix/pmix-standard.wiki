@@ -1,7 +1,7 @@
 # PMIx Standard Administrative Steering Committee (ASC) 3Q 2025 Meeting
 
  * **Date**: July 15 & ~~17~~, 2025
-   - UPDATE: Agenda covered on Day-1, cancelled Day-2
+   - **UPDATE:** Agenda covered on Day-1, **cancelled Day-2, 7/17/2025**
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
  * **Location**: Virtual Meeting. [Zoom Info](https://pmix.github.io/captcha/) (link also in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
