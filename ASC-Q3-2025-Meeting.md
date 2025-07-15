@@ -35,6 +35,8 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Open PMIx ASC position:
     - co-secretary: Open
   - SPI 2024 report (submitted 5/14)
+  - SC25 BoF request submitted (Ralph)
+  - Nomination of AMD
 
 * **Officer nominations**:
 
