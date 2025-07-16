@@ -7,7 +7,8 @@
 
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
- * **[Voting Link](TODO-HERE)**
+ * **[Voting Link - 25Q3 meeting](https://forms.gle/LtxkLFWyuCXCoqbk6)
+ * **[Voting Link - AMD Membership](https://forms.gle/hpAW8Q5t4UfP9YJt6)
 
 ## Agenda
 
