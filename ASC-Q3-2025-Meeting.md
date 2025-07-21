@@ -148,4 +148,33 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 
 
+UPDATE (21jul2025): Voting Results
+----------------------------------
+ - AMD nomination to ASC vote passed.
+
+ - All 5 votes passed.
+   - Errata: PR 523 (Single Vote)
+     - Errata: fix a couple of spots in server upcall functions
+     - https://github.com/pmix/pmix-standard/pull/523
+     - 9 Yes, 0 No, 0 Abstain
+
+   - Provisional: PR 516 (Vote 1)
+     - Add a description of what is an errata
+     - https://github.com/pmix/pmix-standard/pull/516
+     - 9 Yes, 0 No, 0 Abstain
+
+   - Provisional: PR 524 (Vote 1)
+     - Replace the "tool_connection" fn with a "tool_connection2"
+     - https://github.com/pmix/pmix-standard/pull/524
+     - 9 Yes, 0 No, 0 Abstain
+
+   - Provisional: PR 526 (Vote 1)
+     - Elevate provisional and convert macros to APIs
+     - https://github.com/pmix/pmix-standard/pull/526
+     - 7 Yes, 0 No, 2 Abstain
+
+   - Provisional: PR 525 (Vote 1)
+     - data_mgmt: Clarify pack/unpack error detection in hetero envs
+     - https://github.com/pmix/pmix-standard/pull/525
+     - 9 Yes, 0 No, 0 Abstain
 
