@@ -117,7 +117,7 @@ Monthly PMIx Standard Meeting:
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2025-12-11|Meeting 2025-12-11]] Meeting
   * [[2025-11-13|Meeting 2025-11-13]] Meeting
-  * [[2025-10-09|Meeting 2025-10-09]] Meeting
+  * 2025-10-09 - Cancelled for ASC 4Q 2025 Meeting
   * [[2025-09-11|Meeting 2025-09-11]] Meeting
   * [[2025-08-14|Meeting 2025-08-14]] Meeting
   * 2025-07-10 - Canceled for ASC 3Q 2025 Meeting
