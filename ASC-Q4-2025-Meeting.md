@@ -78,7 +78,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 # Attendance
 
-|Person             | Institution       | Day 1  | ~~Day 2~~ |
+|Person             | Institution       | Day 1  | Day 2 |
 |-------------------|-------------------|--------|-------|
 |                   |                   |        |       |
 
