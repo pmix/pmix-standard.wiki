@@ -1,7 +1,6 @@
 # PMIx Standard Administrative Steering Committee (ASC) 4Q 2025 Meeting
 
  * **Date**: October 14 & 16, 2025
-   - *Proposed: Cancel Oct. 14, 2025 (Day 1) due to conflicts*
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
  * **Location**: Virtual Meeting. [Zoom Info](https://pmix.github.io/captcha/) (link also in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
