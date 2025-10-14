@@ -4,6 +4,7 @@
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
  * **Location**: Virtual Meeting. [Zoom Info](https://pmix.github.io/captcha/) (link also in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
+ * **Voting Link**: [ASC 25-Q4 Voting](https://docs.google.com/forms/d/e/1FAIpQLSd4VOROF_UQRSbmXkuWvsEoa12mrY5JktkQMmkPiVPv2ekJ7w/viewform?usp=dialog )
 
 ## Quick Links
  * Governance Document [[latest](https://github.com/pmix/governance/releases)]
@@ -91,14 +92,48 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Person             | Institution       | Day 1  | Day 2 |
 |-------------------|-------------------|--------|-------|
-|                   |                   |        |       |
+| Aurelien Bouteiller | AMD             |   Y    |       |
+| Thomas Naughton   | ORNL              |   Y    |       |
+| Ken Raffenetti    | ANL               |   Y    |       |
+| Isaias Compres    | TUM               |   Y    |       |
+| Ralph Castain     | self              |   Y    |       |
+| Norbert Eicker    | JSC               |   Y    |       |
+
+
 
 
 
 # Meeting Notes:
 
 ## Day 1: Oct. 14, 2025: PMIx ASC 25Q4
--
+- SC25 BoF planning
+  - Plan to give brief update (last BoF 3yrs ago)
+  - Next generation of work driven by scheduling aspects (e.g., NERSC, TUM,
+    etc.), leverage pmix/prte to solve (main focus being this dynamic
+    environment issue). Generate discussion on experiences and any
+    gaps/areas for future work.
+
+- Met a quorum for votes
+- Need to get 526 moving forward, also will unblock others (520,521,522)
+- Current discussion on 520,521,522 have all taken place on ticket and all questions have been resolved
+  - Much of the discussion was related to log2 (522) being unusual looking
+    due to the patch formatting, but is correct
+- Session init times, https://eurompi.org/program
+- Review/discuss 520, 521, 522
+    - Good discussion on 520 group construct
+- Ken will send doodle poll on IAWG possibly adjust meeting time
+- Will send voting
+  - [ASC 25-Q4 Voting](https://docs.google.com/forms/d/e/1FAIpQLSd4VOROF_UQRSbmXkuWvsEoa12mrY5JktkQMmkPiVPv2ekJ7w/viewform?usp=dialog )
+
+- PMIx Standard PRs for discussion/review:
+  - Note: We discussed all of these PRs during 25Q3 meeting.  A few were larger and we decided to hold them out of vote to give more time for review.
+- PMIx Standard PRs up for a Second Vote (Stable):
+  - Elevate provisional and convert macros to APIs #526 (Ralph)
+- PMIx Standard PRs up for a Reading and First Vote:
+  - Provisional: Update Group Construct entry #520 (Ralph)
+  - Provisional: Provide access to resource usage for processes and nodes #521 (Ralph)
+  - Provisional: Replace the "log" server module fn with a "log2" #522
+
 
 ## Day 2: Oct. 16, 2025: PMIx ASC 25Q4
 -
