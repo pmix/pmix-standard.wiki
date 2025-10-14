@@ -28,15 +28,23 @@ This meeting has a floating agenda with specific synchronization points to keep 
 #### Agenda Items (preliminary)
 
 * Administrative announcement
-  - Calendar FY25
-    - Nov/Dec monthly meetings
-  - Open PMIx ASC position:
-    - co-secretary: Open
-  - SC25 BoF accepted
-  - Tentative dates for 2026 quarterly meetings
+
   - Clarification from 25Q3 - voting on PR526 was listed in notes as
     First vote for Provisional, but was actually First vote for Stable
     Corrected on today's voting card.
+  - SC25 BoF accepted
+  - Calendar
+    - Next monthly: Nov. 13, 2025
+  - (Candidate) Calendar FY26 quarterly
+    - Follows dates used in 2025
+    - We will finalize at Nov/Dec monthly meetings
+    - ASC 26Q1: Jan 20, 22
+    - ASC 26Q2: May 5, 7
+    - ASC 26Q3: July 14, 16
+    - ASC 26Q4: Oct 13, 15
+  - Open PMIx ASC position:
+    - co-secretary: Open
+    - co-chair: Check? T. Naughton reaching end-of-term (elections 26Q1)
 
 * **Officer nominations**:
 
