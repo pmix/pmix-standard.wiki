@@ -44,7 +44,6 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - ASC 26Q4: Oct 13, 15
   - Open PMIx ASC position:
     - co-secretary: Open
-    - co-chair: Check? T. Naughton reaching end-of-term (elections 26Q1)
 
 * **Officer nominations**:
 
