@@ -34,6 +34,9 @@ This meeting has a floating agenda with specific synchronization points to keep 
     - co-secretary: Open
   - SC25 BoF accepted
   - Tentative dates for 2026 quarterly meetings
+  - Clarification from 25Q3 - voting on PR526 was listed in notes as
+    First vote for Provisional, but was actually First vote for Stable
+    Corrected on today's voting card.
 
 * **Officer nominations**:
 
@@ -51,13 +54,13 @@ This meeting has a floating agenda with specific synchronization points to keep 
 * **Plenary discussion items**
   - Other/Open discussion
 
-* **PMIx Standard PRs up for a Second Vote**:
+* **PMIx Standard PRs up for a Second Vote (Stable)**:
   - [Elevate provisional and convert macros to APIs #526](https://github.com/pmix/pmix-standard/pull/526) (Ralph)
 
 * **PMIx Standard PRs up for a Reading and First Vote**:
-  - [Update Group Construct entry #520](https://github.com/pmix/pmix-standard/pull/520) (Ralph)
-  - [Provide access to resource usage for processes and nodes #521](https://github.com/pmix/pmix-standard/pull/521) (Ralph)
-  - [Replace the "log" server module fn with a "log2" #522](https://github.com/pmix/pmix-standard/pull/522) (Ralph)
+  - Provisional: [Update Group Construct entry #520](https://github.com/pmix/pmix-standard/pull/520) (Ralph)
+  - Provisional: [Provide access to resource usage for processes and nodes #521](https://github.com/pmix/pmix-standard/pull/521) (Ralph)
+  - Provisional: [Replace the "log" server module fn with a "log2" #522](https://github.com/pmix/pmix-standard/pull/522) (Ralph)
 
 * **Open issues**
  - [non-drift issues](https://github.com/pmix/pmix-standard/issues?q=is%3Aissue%20state%3Aopen%20in%3Atitle%20NOT%20%22drift%22%20in%3Atitle&page=1)
@@ -74,6 +77,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   -
 * **PMIx Standard PRs up for a Reading (Errata)**:
   -
+
 
 
 # Attendance
