@@ -25,7 +25,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 | 11:45 am  |  1:00 pm | _Discussion of agenda items_
 
 
-#### Agenda Items (preliminary)
+#### Agenda Items
 
 * Administrative announcement
 
