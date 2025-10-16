@@ -1,6 +1,7 @@
 # PMIx Standard Administrative Steering Committee (ASC) 4Q 2025 Meeting
 
  * **Date**: October 14 & 16, 2025
+    - Note: Full agenda covered on Day 1 - Cancelled Day 2, Oct. 16, 2025.
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
  * **Location**: Virtual Meeting. [Zoom Info](https://pmix.github.io/captcha/) (link also in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
@@ -135,11 +136,31 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Provisional: Replace the "log" server module fn with a "log2" #522
 
 
-## Day 2: Oct. 16, 2025: PMIx ASC 25Q4
--
+## ~~Day 2: Oct. 16, 2025: PMIx ASC 25Q4~~
+- Cancelled Day 2, full agenda covered on Day 1.
 
 
 
 Voting Results
 --------------
--
+- All 4 votes passed.
+  - Stable: PR 526 (Vote 2)
+    - Elevate provisional and convert macros to APIs
+    - https://github.com/pmix/pmix-standard/pull/526
+    - 7 yes, 0 No, 0 Abstain
+
+  - Provisional: PR 520 (Vote 1)
+    - Update Group Construct entry
+    - https://github.com/pmix/pmix-standard/pull/520
+    - 7 yes, 0 No, 0 Abstain
+
+  - Provisional: PR 521 (Vote 1)
+    - Provide access to resource usage for processes and nodes
+    - https://github.com/pmix/pmix-standard/pull/521
+    - 6 yes, 0 No, 1 Abstain
+
+  - Provisional: PR 522 (Vote 1)
+    - Replace the "log" server module fn with a "log2"
+    - https://github.com/pmix/pmix-standard/pull/522
+    - 7 yes, 0 No, 0 Abstain
+
