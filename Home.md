@@ -113,6 +113,10 @@ Monthly PMIx Standard Meeting:
 
 ### Regular Teleconference Meeting Notes
 
+* 2026 Meetings <a name="mtg_2026"></a>
+  * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
+  * [[2026-01-08|Meeting 2026-01-08]] Meeting
+
 * 2025 Meetings <a name="mtg_2025"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
   * [[2025-12-11|Meeting 2025-12-11]] Meeting
@@ -240,6 +244,12 @@ Monthly PMIx Standard Meeting:
 ### PMIx Administrative Steering Committee (ASC) Quarterly Meetings
  * [Calendar](https://calendar.google.com/calendar/u/0?cid=cG1peC5zdGFuZGFyZEBnbWFpbC5jb20)
      \[[iCal Subscription](https://calendar.google.com/calendar/ical/pmix.standard%40gmail.com/public/basic.ics)\]
+
+ * **2026** <a name="std_mtg_2026"></a>
+   * [[2026 - Q1|ASC-Q1-2026-Meeting]] Meeting - Tues., Jan. 20 & Thurs., Jan. 22 (Virtual) 10am-1pm CT each day
+   * [[2026 - Q2|ASC-Q2-2026-Meeting]] Meeting - Tues., May  12 & Thurs., May  14 (Virtual) 10am-1pm CT each day
+   * [[2026 - Q3|ASC-Q3-2026-Meeting]] Meeting - Tues., Jul. 14 & Thurs., Jul. 16 (Virtual) 10am-1pm CT each day
+   * [[2026 - Q4|ASC-Q4-2026-Meeting]] Meeting - Tues., Oct. 13 & Thurs., Oct. 15 (Virtual) 10am-1pm CT each day
 
  * **2025** <a name="std_mtg_2025"></a>
    * [[2025 - Q1|ASC-Q1-2025-Meeting]] Meeting - Tues., Jan. 28 & Thurs., Jan. 30 (Virtual) 10am-1pm CT each day
