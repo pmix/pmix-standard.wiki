@@ -115,7 +115,20 @@ Monthly PMIx Standard Meeting:
 
 * 2026 Meetings <a name="mtg_2026"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
-  * [[2026-01-08|Meeting 2026-01-08]] Meeting
+<!--
+  * [[2026-12-10|Meeting 2026-12-10]] Meeting
+  * [[2026-11-12|Meeting 2026-11-12]] Meeting
+  * [[2026-10-08|Meeting 2026-10-08]] Meeting
+  * [[2026-09-13|Meeting 2026-09-13]] Meeting
+  * [[2026-08-08|Meeting 2026-08-08]] Meeting
+  * [[2026-07-09|Meeting 2026-07-09]] Meeting
+  * [[2026-06-11|Meeting 2026-06-11]] Meeting
+  * [[2026-05-14|Meeting 2026-05-14]] Meeting
+  * [[2026-04-09|Meeting 2026-04-09]] Meeting
+  * [[2026-03-12|Meeting 2026-03-12]] Meeting
+ -->
+  * [[2026-02-12|Meeting 2026-02-12]] Meeting
+  * 2026-01-08 - Meeting cancelled
 
 * 2025 Meetings <a name="mtg_2025"></a>
   * Google Docs [link](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing)
