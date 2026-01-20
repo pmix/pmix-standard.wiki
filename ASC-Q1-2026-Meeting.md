@@ -1,6 +1,7 @@
 # PMIx Standard Administrative Steering Committee (ASC) 1Q 2026 Meeting
 
- * **Date**: Jan. 20 & 22, 2026
+ * **Date**: Jan. ~~20~~ & 22, 2026
+   - *Note: Day 1 (20-jan-2026) cancelled.*
  * **Time**: 10 am - 1 pm US Central Daylight Time each day
  * **Location**: Virtual Meeting. [Zoom Info](https://pmix.org/captcha) (link also in the Active notes Google doc below)
  * **Active Notes Link**: [Google Doc](https://docs.google.com/document/d/1uSa3D3TtATdghK5yqeXtIO6wV1kG7N2GhzztlSqEacQ/edit?usp=sharing) - Please add your name and affiliation.
@@ -16,7 +17,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 <!-- * Meeting [Slides](files/2021-10-ASC/2021-10-ASC-Meeting.pdf "PMIx ASC Meeting Slides PDF") -->
 
-#### Day 1: (10 am - 1 pm US Central Daylight Time)
+#### ~~Day 1: (10 am - 1 pm US Central Daylight Time)~~ (cancelled day 1)
 
 |Start      | End    | Topic  |
 |-----------|--------|--------|
@@ -77,16 +78,58 @@ This meeting has a floating agenda with specific synchronization points to keep 
     -
   * Other/Open discussion
 
+* Discussion on collectives return details
+  - Following from [Ralph Castain pmix-forum (20-jan-2026)](https://groups.google.com/g/pmix-forum/c/ye1vzWSRc1s/m/UPy7McKSCgAJ?pli=1)
+> Date: Tue, 20 Jan 2026 12:32:37
+> Subject: [EXTERNAL] [pmix-forum] Input requested
+>
+>  ...<snip>...
+>
+> The current Standard stipulates that collectives such as PMIx_Fence are to:
+>
+> 1. Return PMIX_OPERATION_SUCCEEDED if the caller is a singleton
+>
+> 2. Return PMIX_OPERATION_SUCCEEDED if only local procs are involved in the colle
+> ctive (i.e., the local PMIx server handles the operation without upcalling the h
+> ost)
+>
+> 3. Return PMIX_SUCCESS if the above two conditions are not met and there is no i
+> mmediate error found in the info passed to the API
+>
+> 4. Return an appropriate error otherwise
+> The purpose behind returning OPERATING_SUCCEEDED was to indicate that the operat
+> ion succeeded, but the user’s callback function was not going to be called becau
+> se it was “atomically” completed.
+>
+> The question lies in the #2 requirement. Looking at the library, this requiremen
+> t is not currently supported. IIRC, the change was made because some host enviro
+> nments wanted/needed to see that a fence had been called, even if it was locally
+>  completed. In other words, the PMIx server needed to upcall the host, even thou
+> gh the operation did not require any host involvement. In that scenario, the hos
+> t will be calling the PMIx server’s callback function, and it will return whatev
+> er status code the host provides (hopefully SUCCESS).
+>
+> I’m okay with that behavior, but it does not really comply with the current Stan
+> dard. The original document was aimed at avoiding a global host operation when o
+> ne wasn’t truly needed - but perhaps that was an incorrect assumption. So should
+>  we change the Standard to remove #2? Or do I need to modify the library (e.g.,
+> check for local-only participants and convert SUCCESS to OPERATION_SUCCEEDED whe
+> n the host calls the server back)?
+>
+> Need to know in time for the next release, currently planned for end-of-Jan. In
+> the absence of input, I’ll assume we update the Standard and leave the library a
+> lone.
+>
+> Ralph
+
+
 # Meeting Notes:
 
 ## Attendance
 
-|Person             | Institution       | Day 1  | Day 2 |
-|-------------------|-------------------|--------|-------|
-|                   |                   |        |       |
-
-
-## Day 1: Jan. 20, 2026: PMIx ASC 26Q1
+|Person             | Institution       | Day 2  |
+|-------------------|-------------------|--------|
+|                   |                   |        |
 
 ## Day 2: Jan. 22, 2026: PMIx ASC 26Q1
 
