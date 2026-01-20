@@ -80,10 +80,11 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 * Discussion on collectives return details
   - Following from [Ralph Castain pmix-forum (20-jan-2026)](https://groups.google.com/g/pmix-forum/c/ye1vzWSRc1s/m/UPy7McKSCgAJ?pli=1)
+
 > Date: Tue, 20 Jan 2026 12:32:37
 > Subject: [EXTERNAL] [pmix-forum] Input requested
 >
->  ...<snip>...
+>  ...[snip]...
 >
 > The current Standard stipulates that collectives such as PMIx_Fence are to:
 >
@@ -97,30 +98,15 @@ This meeting has a floating agenda with specific synchronization points to keep 
 > mmediate error found in the info passed to the API
 >
 > 4. Return an appropriate error otherwise
-> The purpose behind returning OPERATING_SUCCEEDED was to indicate that the operat
-> ion succeeded, but the user’s callback function was not going to be called becau
-> se it was “atomically” completed.
 >
-> The question lies in the #2 requirement. Looking at the library, this requiremen
-> t is not currently supported. IIRC, the change was made because some host enviro
-> nments wanted/needed to see that a fence had been called, even if it was locally
->  completed. In other words, the PMIx server needed to upcall the host, even thou
-> gh the operation did not require any host involvement. In that scenario, the hos
-> t will be calling the PMIx server’s callback function, and it will return whatev
-> er status code the host provides (hopefully SUCCESS).
+> The purpose behind returning OPERATING_SUCCEEDED was to indicate that the operation succeeded, but the user’s callback function was not going to be called because it was “atomically” completed.
 >
-> I’m okay with that behavior, but it does not really comply with the current Stan
-> dard. The original document was aimed at avoiding a global host operation when o
-> ne wasn’t truly needed - but perhaps that was an incorrect assumption. So should
->  we change the Standard to remove #2? Or do I need to modify the library (e.g.,
-> check for local-only participants and convert SUCCESS to OPERATION_SUCCEEDED whe
-> n the host calls the server back)?
+> The question lies in the #2 requirement. Looking at the library, this requirement is not currently supported. IIRC, the change was made because some host environments wanted/needed to see that a fence had been called, even if it was locally completed. In other words, the PMIx server needed to upcall the host, even though the operation did not require any host involvement. In that scenario, the host will be calling the PMIx server’s callback function, and it will return whatever status code the host provides (hopefully SUCCESS).
 >
-> Need to know in time for the next release, currently planned for end-of-Jan. In
-> the absence of input, I’ll assume we update the Standard and leave the library a
-> lone.
+> I’m okay with that behavior, but it does not really comply with the current Standard. The original document was aimed at avoiding a global host operation when one wasn’t truly needed - but perhaps that was an incorrect assumption. So should we change the Standard to remove #2? Or do I need to modify the library (e.g., check for local-only participants and convert SUCCESS to OPERATION_SUCCEEDED when the host calls the server back)?
 >
-> Ralph
+> Need to know in time for the next release, currently planned for end-of-Jan. In the absence of input, I’ll assume we update the Standard and leave the library alone.
+
 
 
 # Meeting Notes:
