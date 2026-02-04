@@ -115,8 +115,42 @@ This meeting has a floating agenda with specific synchronization points to keep 
 
 |Person             | Institution       | Day 2  |
 |-------------------|-------------------|--------|
-|                   |                   |        |
+| Ralph Castain     | self              |   Y    |
+| Isaias Compres    | TUM               |   Y    |
+| Thomas Naughton   | ORNL              |   Y    |
 
-## Day 2: Jan. 22, 2026: PMIx ASC 26Q1
+
+# Day 2: Jan. 22, 2026: PMIx ASC 26Q1
+
+## Highlights
+- hwloc build issue: CUDA-enabled builds on systems without GPUs can crash (observed across multiple organizations). Brice is investigating; likely triggered when topology is accessed.
+- Quarterly meetings were added back to the calendar; a single meeting link is now used via the CAPTCHA page.
+
+## Technical Discussion
+- Fence/collective semantics:
+  - Current spec allows local-only participants to complete without host involvement; this can hide activity from host tools.
+  - Direction: even if all participants are local, the host callback should run so the host sees the operation.
+  - Return codes: discussion on when to return `PMIX_OPERATION_SUCCEEDED` vs `PMIX_SUCCESS`, especially for blocking vs non-blocking variants.
+  - Ralph will review server/library behavior and adjust spec text to clarify callback/return-code semantics.
+
+## Working Group Updates
+- Dynamic processes WG (Isaias):
+  - Meets first Wednesday monthly at 5pm Germany time (schedule unchanged).
+  - Focus remains coordination and research; no new standard text yet.
+  - Ongoing coordination with API Forum on dynamic process support; European projects exploring party/scheduler interactions.
+
+## Action Items
+- Thomas: create an issue to formally discuss moving standard text into Sphinx documentation with the PMIx library releases (agenda item for next month).
+- Isaias: extend/verify the WG Zoom link and confirm the CAPTCHA page times/links are correct.
+- Ralph: review fence/server return-code behavior and update spec wording on callback requirements.
+- Investigate hwloc/CUDA crash on non-GPU systems (status update pending).
+
+## Next Meetings
+- Monthly meeting proceeds only if there are agenda items; otherwise it will be canceled.
+- Next quarterly meeting is on the calendar in May 2026.
+- OpenPMIx dev calls: first Thursday of each month at 11:00 (per calendar).
+- Dynamic processes WG: first Wednesday monthly at 5pm Germany time.
 
 
+# See also
+ * [Meeting Transcript](ASC-Q1-2026-Meeting-transcript.txt)

@@ -1,0 +1,1534 @@
+WEBVTT
+
+1
+00:00:43.990 --> 00:00:44.980
+Ralph: Digout.
+
+2
+00:02:45.000 --> 00:02:45.970
+Thomas Naughton (ORNL): Hello, hello!
+
+3
+00:02:47.820 --> 00:02:48.940
+Ralph: Hey, Thomas.
+
+4
+00:02:51.750 --> 00:02:53.490
+Thomas Naughton (ORNL): How you doing, Ralph?
+
+5
+00:02:55.020 --> 00:02:56.540
+Ralph: Indeed. Ugh.
+
+6
+00:02:56.850 --> 00:02:59.290
+Ralph: Feeling a little overwhelmed.
+
+7
+00:02:59.290 --> 00:03:01.010
+Thomas Naughton (ORNL): I know that feeling.
+
+8
+00:03:02.140 --> 00:03:02.930
+Ralph: Yeah.
+
+9
+00:03:03.160 --> 00:03:07.630
+Ralph: I mean, there seems to be a problem with H.W. Loke, and…
+
+10
+00:03:08.310 --> 00:03:11.899
+Howards iphone: and the HPC.
+
+11
+00:03:11.900 --> 00:03:17.020
+Ralph: It's all… it's… No, sorry.
+
+12
+00:03:17.020 --> 00:03:19.270
+Howards iphone: standpoint, the… the breadth…
+
+13
+00:03:21.590 --> 00:03:22.420
+Thomas Naughton (ORNL): Hey, Howard.
+
+14
+00:03:31.550 --> 00:03:33.240
+Ralph: I think his phone locked up.
+
+15
+00:03:33.500 --> 00:03:35.919
+Thomas Naughton (ORNL): Yeah, I think so, something seems to be up there.
+
+16
+00:03:37.440 --> 00:03:41.470
+Thomas Naughton (ORNL): Sorry, you were saying HW Lock is, doing something.
+
+17
+00:03:42.890 --> 00:03:46.719
+Ralph: There's… appears to be a bug in it, that if you…
+
+18
+00:03:47.020 --> 00:03:52.409
+Ralph: build it with CUDA libraries around, or in the environment.
+
+19
+00:03:53.070 --> 00:03:57.399
+Ralph: but you're running on a system that doesn't have GPUs.
+
+20
+00:03:57.450 --> 00:03:59.040
+Thomas Naughton (ORNL): It crashes.
+
+21
+00:04:00.700 --> 00:04:05.030
+Ralph: So… I'm… I'm getting it now from…
+
+22
+00:04:05.850 --> 00:04:15.959
+Ralph: organization after organization, because, of course, per day run is what crashes first, because it accesses the topology, and you go, oh, see, you're crashing. It's like, heh.
+
+23
+00:04:16.149 --> 00:04:20.290
+Ralph: I don't even look at CUDA, guys. I had nothing to do with it, so…
+
+24
+00:04:21.079 --> 00:04:24.310
+Ralph: Hopefully, Breece can figure out what's going on.
+
+25
+00:04:28.140 --> 00:04:31.830
+Thomas Naughton (ORNL): Yeah, I vaguely remember this coming up in the past.
+
+26
+00:04:32.650 --> 00:04:33.689
+Thomas Naughton (ORNL): in the…
+
+27
+00:04:34.120 --> 00:04:39.859
+Thomas Naughton (ORNL): You know, just in a newbie context, where you would build on a system, you know, you basically, you would enable
+
+28
+00:04:40.050 --> 00:04:44.309
+Thomas Naughton (ORNL): you know, GPU support, but then you'd run on a system that didn't have GPUs.
+
+29
+00:04:44.980 --> 00:04:47.610
+Thomas Naughton (ORNL): and… Yeah.
+
+30
+00:04:48.500 --> 00:04:49.230
+Ralph: Yeah.
+
+31
+00:04:49.740 --> 00:04:51.889
+Ralph: So, fortunate. Yeah.
+
+32
+00:04:51.890 --> 00:04:53.710
+Thomas Naughton (ORNL): And you sort of were stuck.
+
+33
+00:04:56.460 --> 00:05:05.090
+Ralph: Well, you know, Breece made a couple of suggestions, but people haven't gotten around to testing it, I guess, yet, so… hopefully we'll find a solution.
+
+34
+00:05:07.300 --> 00:05:08.460
+Thomas Naughton (ORNL): Fair, yeah.
+
+35
+00:05:11.530 --> 00:05:23.620
+Thomas Naughton (ORNL): Well, so, first off, I wanted to apologize for not being a little more clear about, the meeting on Tuesday. I, totally spaced out. It was,
+
+36
+00:05:23.720 --> 00:05:34.970
+Thomas Naughton (ORNL): for some reason, in my head, it was next week, and so I came back off of a trip and just totally, you know, was like, oh, it's next week, and then Ralph said, hey, where are you guys at? And I was like, oh…
+
+37
+00:05:35.260 --> 00:05:36.730
+Thomas Naughton (ORNL): I'm in the wrong week.
+
+38
+00:05:36.890 --> 00:05:45.480
+Thomas Naughton (ORNL): So, apologize for that, but I think given our agenda load, we'd probably be able to get it done in one day anyway, so I don't think that'll be a problem, but…
+
+39
+00:05:46.020 --> 00:05:47.150
+Thomas Naughton (ORNL): Apologies.
+
+40
+00:05:48.280 --> 00:05:52.279
+Ralph: Are you gonna put the, the meetings back on the calendar?
+
+41
+00:05:52.840 --> 00:06:01.039
+Thomas Naughton (ORNL): they should be now, so I added them yesterday, so that, that, whatever, Tuesday it was, I, I added… the only ones that were missing
+
+42
+00:06:01.040 --> 00:06:13.050
+Thomas Naughton (ORNL): So the others were recurring on their, you know, whatever, second week, or whatever it is we have, that cadence, but the quarterlies were absent because I have to explicitly add those. So they should be there now. I had to refresh my local calendar.
+
+43
+00:06:13.330 --> 00:06:18.320
+Thomas Naughton (ORNL): to get them to show. But, when I did that, it, it pulled the new changes for today.
+
+44
+00:06:18.620 --> 00:06:20.250
+Ralph: Okay, very good.
+
+45
+00:06:20.250 --> 00:06:22.130
+Thomas Naughton (ORNL): Let me know if you don't see that, please.
+
+46
+00:06:22.410 --> 00:06:27.940
+Ralph: Yeah, I see them, yeah, the next one's out in May, so I hadn't gone down that far, but…
+
+47
+00:06:28.570 --> 00:06:30.660
+Ralph: Oh, that's okay. Cool.
+
+48
+00:06:33.640 --> 00:06:37.220
+Ralph: Yeah, so… The…
+
+49
+00:06:37.480 --> 00:06:45.700
+Ralph: the thing I needed to get a read on, I think the answer's pretty clear, but before I change it.
+
+50
+00:06:45.900 --> 00:06:46.600
+Ralph: Well…
+
+51
+00:06:47.400 --> 00:06:55.949
+Ralph: So, so the standard currently reads that if you call a collective operation like fence, so we'll just use fence for the example.
+
+52
+00:06:56.480 --> 00:07:03.729
+Ralph: If it's a singleton, Then we immediately return, operation succeeded, you're not going to get a callback function, etc.
+
+53
+00:07:03.910 --> 00:07:06.170
+Ralph: And that, that's pretty simple.
+
+54
+00:07:07.190 --> 00:07:13.039
+Ralph: But it also says that You know, the client's gonna send it up to the server.
+
+55
+00:07:13.600 --> 00:07:21.110
+Ralph: But if the server sees that all of the participants are local to it, then…
+
+56
+00:07:21.270 --> 00:07:30.300
+Ralph: The original document said, then the server would just locally complete it and return Operation Succeeded to all its local participants.
+
+57
+00:07:30.540 --> 00:07:32.839
+Ralph: And the host would never even know what happened.
+
+58
+00:07:34.030 --> 00:07:37.919
+Ralph: The, the Slurm guys came back.
+
+59
+00:07:38.470 --> 00:07:43.449
+Ralph: well, actually, Artem, who wrote the Slurm Pimix plugin.
+
+60
+00:07:43.940 --> 00:07:46.550
+Ralph: Came back at one point, and… and was…
+
+61
+00:07:47.150 --> 00:07:52.819
+Ralph: Disturbed by that behavior, because he was trying to debug his, his,
+
+62
+00:07:53.090 --> 00:07:56.520
+Ralph: His plug-in, and he wasn't seeing fences come up.
+
+63
+00:07:57.190 --> 00:07:59.260
+Ralph: And so…
+
+64
+00:07:59.580 --> 00:08:06.880
+Ralph: He spent a bunch of time trying to figure out what was wrong before he realized this behavior was going on underneath him.
+
+65
+00:08:07.840 --> 00:08:16.700
+Ralph: So he's a little perturbed and said we should always come up… a collective should always call the host, because the host might want to know that it hap… that it happened.
+
+66
+00:08:17.800 --> 00:08:23.990
+Ralph: So I changed it in the library to make that work for him,
+
+67
+00:08:24.870 --> 00:08:37.410
+Ralph: But in doing so, what happens now is, even if all the procs are local, we go up to the host, the host then executes the callback function that comes back into the library.
+
+68
+00:08:37.470 --> 00:08:46.819
+Ralph: and then the library return… server returns to the client… the participating clients. It returns whatever status code that the host gives it.
+
+69
+00:08:47.180 --> 00:08:49.620
+Ralph: It doesn't return Operation Succeeded.
+
+70
+00:08:51.120 --> 00:08:55.269
+Ralph: So, so we're out of sync with the standard.
+
+71
+00:08:56.020 --> 00:08:59.080
+Ralph: So… It seemed to me that
+
+72
+00:08:59.400 --> 00:09:12.470
+Ralph: The best thing is to just change the standard and just say, look, we don't do Operation Succeeded just because everybody's local. We're gonna pass it up to the host, we're gonna take whatever it returns, and that's what they're gonna get back.
+
+73
+00:09:13.330 --> 00:09:18.809
+Ralph: Because that might be the path of least surprise.
+
+74
+00:09:19.020 --> 00:09:22.980
+Ralph: Because that's the way it's working. It has been now for…
+
+75
+00:09:23.410 --> 00:09:28.040
+Ralph: God, I don't know what, 6, 7 years since our Tim left the project?
+
+76
+00:09:28.550 --> 00:09:30.040
+Ralph: So at least that long.
+
+77
+00:09:30.750 --> 00:09:38.139
+Ralph: But, I figured I'd better ask people, just in case there's somebody who is depending upon that behavior.
+
+78
+00:09:38.430 --> 00:09:41.469
+Ralph: Because the standard does say that's what's supposed to happen.
+
+79
+00:09:46.750 --> 00:09:48.780
+Isaias (TUM): Ralph, can you hear me?
+
+80
+00:09:49.030 --> 00:09:49.710
+Ralph: Yeah.
+
+81
+00:09:51.080 --> 00:10:00.850
+Isaias (TUM): Do you remember, or did Artem said whether this behavior is due to something specific to SLARM, or is it a more…
+
+82
+00:10:01.760 --> 00:10:06.100
+Isaias (TUM): something that would be useful outside of SolarM specifically.
+
+83
+00:10:07.340 --> 00:10:11.350
+Ralph: Well, I'd say it's not…
+
+84
+00:10:11.980 --> 00:10:17.369
+Ralph: I mean, what RTEM was raising is not specific to the Slurb plugin.
+
+85
+00:10:17.500 --> 00:10:21.499
+Ralph: Okay, it's not really part of Slurm, it's a question of that plugin.
+
+86
+00:10:21.900 --> 00:10:25.950
+Ralph: His point was that
+
+87
+00:10:26.720 --> 00:10:31.470
+Ralph: Like, with a group construct operation, which is a collective.
+
+88
+00:10:31.940 --> 00:10:38.360
+Ralph: you know, that the host environment might want to know that a group got constructed.
+
+89
+00:10:38.670 --> 00:10:42.089
+Ralph: They might want to track it, they might need to do other things about it.
+
+90
+00:10:42.340 --> 00:10:48.649
+Ralph: So they need to get up called to find out, and if the server library is…
+
+91
+00:10:48.760 --> 00:10:53.210
+Ralph: Locally completing it and not notifying the host about it.
+
+92
+00:10:53.700 --> 00:10:56.679
+Ralph: Then there's no way they can find out that it happened.
+
+93
+00:10:57.790 --> 00:10:59.800
+Ralph: So…
+
+94
+00:11:00.150 --> 00:11:06.120
+Ralph: You know, in his particular case, he was complaining because he was trying to debug something, and he wasn't seeing it.
+
+95
+00:11:06.330 --> 00:11:10.819
+Ralph: And, you know, he spent a bunch of time before he finally realized why he was not seeing it.
+
+96
+00:11:11.470 --> 00:11:14.049
+Ralph: But, you know, I can see that
+
+97
+00:11:14.250 --> 00:11:20.469
+Ralph: you know, for example, Perte tracks, group oper… Group… Active groups.
+
+98
+00:11:20.850 --> 00:11:22.410
+Ralph: And so,
+
+99
+00:11:23.370 --> 00:11:27.530
+Ralph: You know, it would like… it would need to know that something had happened down below it.
+
+100
+00:11:28.950 --> 00:11:32.439
+Ralph: So I think it's probably not unreasonable
+
+101
+00:11:32.700 --> 00:11:35.390
+Ralph: To always call up to the host.
+
+102
+00:11:37.180 --> 00:11:43.540
+Isaias (TUM): The question is… Which most of… the host is in the same node, right? We're talking about the…
+
+103
+00:11:43.540 --> 00:11:49.209
+Ralph: managed processes within the node itself, right? Right, yeah, everything's happening on one node.
+
+104
+00:11:49.560 --> 00:11:58.550
+Isaias (TUM): I think then I would lean towards, accepting this, just… just because it's a non-local operation, so it should be fine, I think.
+
+105
+00:11:59.640 --> 00:12:00.040
+Ralph: Yeah.
+
+106
+00:12:00.040 --> 00:12:03.129
+Isaias (TUM): There's clearly benefits, right, as you described.
+
+107
+00:12:03.930 --> 00:12:08.499
+Ralph: So, so then the question becomes one of, alright, if we're always going to call up to the host.
+
+108
+00:12:08.960 --> 00:12:10.749
+Ralph: Which I have no problem with.
+
+109
+00:12:11.900 --> 00:12:14.610
+Ralph: If the host returns success.
+
+110
+00:12:15.350 --> 00:12:23.210
+Ralph: Should we convert that to Operation Succeeded when we see that it was all done locally, and return that from the collective API?
+
+111
+00:12:24.760 --> 00:12:27.379
+Ralph: Or do we just return whatever the host gives us?
+
+112
+00:12:31.460 --> 00:12:35.009
+Isaias (TUM): I will return what the host, sends back.
+
+113
+00:12:37.320 --> 00:12:45.280
+Isaias (TUM): Right, and if it's a single tone, or something sim… or some situation similar to that, then, of course, the…
+
+114
+00:12:45.440 --> 00:12:48.830
+Isaias (TUM): It will provide success, or whatever's necessary, right?
+
+115
+00:12:50.370 --> 00:12:56.260
+Ralph: Yeah, I mean… To me, that makes the most sense, as we just return back.
+
+116
+00:12:57.110 --> 00:13:02.000
+Ralph: Because… If we're going all the way up into the host.
+
+117
+00:13:02.210 --> 00:13:06.270
+Ralph: The host is going to generate a callback,
+
+118
+00:13:06.960 --> 00:13:19.409
+Ralph: you know, it just… it just made sense to me, just, we'll just go ahead and just let it flow back as if it had gone through a multi-node collective. We don't really care at that stage.
+
+119
+00:13:20.290 --> 00:13:28.689
+Ralph: But that means I gotta… we gotta modify the standard so it's in sync with that.
+
+120
+00:13:30.590 --> 00:13:34.150
+Ralph: It's not a big mod. I think it's, like, take out one sentence.
+
+121
+00:13:36.330 --> 00:13:39.030
+Isaias (TUM): So I've seen issues where,
+
+122
+00:13:39.420 --> 00:13:43.369
+Isaias (TUM): sometimes the Slurm plugin may be out of sync with
+
+123
+00:13:43.860 --> 00:13:51.100
+Isaias (TUM): the release that I'm using. I've seen situations where a lot of processes just return, like, a singleton automatically.
+
+124
+00:13:52.060 --> 00:13:55.089
+Isaias (TUM): And so I would imagine that it would be better.
+
+125
+00:13:55.310 --> 00:13:58.430
+Isaias (TUM): To add this change in there, and to ensure that
+
+126
+00:13:58.890 --> 00:14:07.790
+Isaias (TUM): Say, the local process manager will not allow the processes to simply return as a single time, because they would need to get the confirmation from the process manager at all times.
+
+127
+00:14:09.440 --> 00:14:10.179
+Ralph: Well, not.
+
+128
+00:14:10.180 --> 00:14:11.060
+Isaias (TUM): Handleton.
+
+129
+00:14:11.800 --> 00:14:13.050
+Ralph: Not with a singleton.
+
+130
+00:14:13.050 --> 00:14:18.999
+Isaias (TUM): Right, but what I was observing is that the processes were behaving as singletons when they were not.
+
+131
+00:14:19.820 --> 00:14:26.479
+Isaias (TUM): Right, so it would be a group of processes, and all of them will return as a singleton. So I've seen that.
+
+132
+00:14:27.080 --> 00:14:35.790
+Isaias (TUM): I don't know the source of the problem, but I'm telling you that it would be beneficial in such a case to debug it. That's probably what happened to Acton.
+
+133
+00:14:36.100 --> 00:14:38.959
+Isaias (TUM): Because then you wouldn't allow the processes to…
+
+134
+00:14:39.610 --> 00:14:42.919
+Isaias (TUM): Think they are singletons, unless the process manager does.
+
+135
+00:14:43.830 --> 00:14:45.340
+Isaias (TUM): On the request itself.
+
+136
+00:14:51.810 --> 00:14:56.949
+Ralph: Yeah, I mean… Pimix has a mechanism for detecting that it's a singleton.
+
+137
+00:14:57.370 --> 00:15:04.499
+Ralph: I mean, basically, it's a singleton if it cannot talk to a server.
+
+138
+00:15:06.980 --> 00:15:08.410
+Ralph: That's the definition.
+
+139
+00:15:08.410 --> 00:15:14.340
+Isaias (TUM): Okay, then, okay, so my issue is probably that, right? That there's not even a connection to begin with.
+
+140
+00:15:14.680 --> 00:15:17.160
+Ralph: Right, there's no way to talk to a server.
+
+141
+00:15:17.760 --> 00:15:23.590
+Isaias (TUM): Okay, then this is completely separate, but nevertheless, I think it's a good… it would be good to change this.
+
+142
+00:15:24.160 --> 00:15:30.180
+Thomas Naughton (ORNL): So, in briefly looking at the spec on that, it seems that the main
+
+143
+00:15:30.530 --> 00:15:42.079
+Thomas Naughton (ORNL): you know, or one of the characteristics of that return code is that you're not gonna call the callback, and in this case, you have passed up to the host, which is gonna call the callback, right? That's how you're getting back.
+
+144
+00:15:42.080 --> 00:15:42.620
+Ralph: Yeah.
+
+145
+00:15:42.680 --> 00:16:00.390
+Thomas Naughton (ORNL): So, it seems like we shouldn't redef… because if you change that, if you… if you convert success to operation succeeded, you're… you're not honoring that semantic of the callback wasn't called. So, I think it… that suggests we should keep it at… you did call the callback, and you got success.
+
+146
+00:16:00.720 --> 00:16:06.089
+Thomas Naughton (ORNL): And that keeps that clean, for that… at least if I understand the way that this is…
+
+147
+00:16:07.140 --> 00:16:10.359
+Thomas Naughton (ORNL): The indication for what this operation is supposed to be, or return.
+
+148
+00:16:10.360 --> 00:16:14.310
+Ralph: Yeah, but there's just one catch to what you were saying there, Thomas.
+
+149
+00:16:14.720 --> 00:16:18.399
+Ralph: The blocking functions don't have a callback.
+
+150
+00:16:19.950 --> 00:16:28.060
+Ralph: Right, so… So the… so the blocking form of PMIX fence, for example, The question is.
+
+151
+00:16:29.000 --> 00:16:34.870
+Ralph: do we… yeah. I mean, it's a minor semantic issue. It's not a big deal.
+
+152
+00:16:35.010 --> 00:16:40.239
+Ralph: best thing, I think, to do is, if it's a single 10-year return, succeeded because
+
+153
+00:16:40.680 --> 00:16:43.200
+Ralph: That's what we decided we were gonna do.
+
+154
+00:16:43.560 --> 00:16:45.740
+Ralph: A long time ago, and…
+
+155
+00:16:45.920 --> 00:16:53.890
+Ralph: There's no point in messing with that. If it's not a singleton, then it's gonna go up to the host, so we'll just return whatever the host returns.
+
+156
+00:16:57.310 --> 00:17:03.059
+Thomas Naughton (ORNL): Yeah, I… I… I… that part, I… I, I think that makes sense.
+
+157
+00:17:03.330 --> 00:17:12.790
+Thomas Naughton (ORNL): And I was more, sort of, trying to… to tighten down what the semantics are for Operation Succeeded. You know, just that return code itself.
+
+158
+00:17:13.530 --> 00:17:19.239
+Thomas Naughton (ORNL): And it seemed to be about whether or not you… you know, I see now your point about it, it's only part of the NB…
+
+159
+00:17:19.670 --> 00:17:31.059
+Thomas Naughton (ORNL): the non-blocking calls, but in the scenario you're describing, is it sort of… that's kind of like a non-blocking call, right? That's what that middle case was about, is it sort of acting like a non-blocking call.
+
+160
+00:17:31.600 --> 00:17:33.800
+Thomas Naughton (ORNL): Because you don't have to go up to the host and back down.
+
+161
+00:17:34.360 --> 00:17:38.680
+Ralph: Yeah, I mean… you know, I guess one could ask is.
+
+162
+00:17:39.030 --> 00:17:43.870
+Ralph: If you recall PMIX Fence, blocking, blocking version.
+
+163
+00:17:44.640 --> 00:17:48.190
+Ralph: Should you ever return, operations succeeded.
+
+164
+00:17:50.690 --> 00:17:54.830
+Ralph: I mean, maybe, maybe we should always return success.
+
+165
+00:17:56.160 --> 00:18:00.259
+Thomas Naughton (ORNL): Yeah, I think that's… that's a better statement of me trying to understand that, yeah.
+
+166
+00:18:01.630 --> 00:18:02.380
+Ralph: Bye.
+
+167
+00:18:02.780 --> 00:18:10.430
+Ralph: One can argue that. I mean, after all, there is no callback to be executed, so…
+
+168
+00:18:11.570 --> 00:18:17.010
+Ralph: You know, maybe that you don't… you don't need to indicate atomicity
+
+169
+00:18:18.400 --> 00:18:21.550
+Ralph: So we could do that while we're changing it anyway.
+
+170
+00:18:22.020 --> 00:18:27.979
+Thomas Naughton (ORNL): So, in the standard, under, just say, for example, Pimax Fence.
+
+171
+00:18:28.190 --> 00:18:29.490
+Ralph: I see…
+
+172
+00:18:29.550 --> 00:18:31.980
+Thomas Naughton (ORNL): Let me just share screen. Maybe it'll be easier to just…
+
+173
+00:18:33.740 --> 00:18:38.319
+Thomas Naughton (ORNL): See the same text on this page. Can you guys see this? It's probably tiny, let me,
+
+174
+00:18:38.530 --> 00:18:41.970
+Thomas Naughton (ORNL): Increase the… this size here.
+
+175
+00:18:43.130 --> 00:18:43.860
+Thomas Naughton (ORNL): Broadway.
+
+176
+00:18:49.860 --> 00:18:55.729
+Thomas Naughton (ORNL): so, Pimax Fence… Da-da-da-da, where are the returns?
+
+177
+00:19:01.040 --> 00:19:09.849
+Thomas Naughton (ORNL): Cause all I see here… Under the standard one, is… Returns success or negative.
+
+178
+00:19:10.830 --> 00:19:11.760
+Thomas Naughton (ORNL): And then…
+
+179
+00:19:15.110 --> 00:19:19.150
+Thomas Naughton (ORNL): the NB… Has this thing.
+
+180
+00:19:20.850 --> 00:19:30.199
+Thomas Naughton (ORNL): So… Is this… so… Are we… where was the… is the spec… Okay, then.
+
+181
+00:19:33.610 --> 00:19:34.649
+Thomas Naughton (ORNL): Or is it elsewhere?
+
+182
+00:19:34.650 --> 00:19:40.680
+Ralph: Well, it's in the spec that we… that, you know, the conditions are that if it's locally completed.
+
+183
+00:19:41.330 --> 00:19:44.479
+Ralph: So, we would need to change that, at least.
+
+184
+00:19:44.480 --> 00:19:45.060
+Thomas Naughton (ORNL): Okay.
+
+185
+00:19:45.520 --> 00:19:52.599
+Ralph: So that it's clear that Even if all the procs are local, we're still gonna execute the callback function.
+
+186
+00:19:53.800 --> 00:19:59.290
+Ralph: Oh, alright, let me go look.
+
+187
+00:19:59.590 --> 00:20:08.680
+Thomas Naughton (ORNL): And I guess what I'm saying is, is I think if fence, for example, is… to your earlier comment, is anybody depending on this
+
+188
+00:20:08.890 --> 00:20:10.540
+Thomas Naughton (ORNL): Probably not.
+
+189
+00:20:11.200 --> 00:20:19.220
+Thomas Naughton (ORNL): Because it's not in this piece, so I'm thinking, you know, unless you're doing the non-blocking fence.
+
+190
+00:20:19.370 --> 00:20:24.510
+Thomas Naughton (ORNL): It would be that middle case could possibly crop up there, right?
+
+191
+00:20:25.500 --> 00:20:32.589
+Thomas Naughton (ORNL): But, but in a blocking case, you'll never have encountered that prob- that possible second case here.
+
+192
+00:20:38.200 --> 00:20:44.369
+Thomas Naughton (ORNL): Because… Because these operations… Are associated with the non-blocking.
+
+193
+00:20:45.050 --> 00:20:49.810
+Thomas Naughton (ORNL): And…
+
+194
+00:20:50.050 --> 00:21:00.800
+Thomas Naughton (ORNL): in that case, you're trying to decide whether or not you got to cheat a little bit and didn't have to go up to the host and get a callback for the callback function, is what you're indicating, is the way I understand it.
+
+195
+00:21:00.800 --> 00:21:03.610
+Ralph: Yeah, it's not that simple. It's not that simple.
+
+196
+00:21:03.610 --> 00:21:06.319
+Thomas Naughton (ORNL): Simple. Rare as life. Yeah.
+
+197
+00:21:07.200 --> 00:21:15.549
+Ralph: So… Look, let's not waste everybody's time. I'll… I'll make it work, see?
+
+198
+00:21:17.390 --> 00:21:29.140
+Ralph: you have to look all the way back up into the server function, okay? What is the server supposed to do? And make sure that the server, in fact, returning, because when it returns a code.
+
+199
+00:21:30.040 --> 00:21:39.150
+Ralph: The non-blocking fence returns that code. It doesn't look at it, doesn't see, hey, is it an operation succeeded, so I should turn it into success.
+
+200
+00:21:39.530 --> 00:21:42.220
+Thomas Naughton (ORNL): It just says, whatever He gave me, he gave me.
+
+201
+00:21:42.710 --> 00:21:47.590
+Ralph: And it's possible that in there it says, because the,
+
+202
+00:21:47.770 --> 00:21:51.050
+Ralph: Again, it's an atomic operation for the server.
+
+203
+00:21:51.790 --> 00:21:59.290
+Ralph: It may very well just simply return operation succeeded, and just say, hey, I'm not calling a callback function, there's no reason for me to do it.
+
+204
+00:22:00.710 --> 00:22:04.229
+Ralph: So you have to look Ups the stream.
+
+205
+00:22:05.020 --> 00:22:07.019
+Ralph: Up the stack, if you will.
+
+206
+00:22:07.180 --> 00:22:10.300
+Ralph: To find out what each layer is doing, and make sure that
+
+207
+00:22:10.640 --> 00:22:12.860
+Ralph: You know, that the right thing happens.
+
+208
+00:22:13.940 --> 00:22:20.330
+Ralph: But… But okay, I get the gist of what we want to do.
+
+209
+00:22:22.080 --> 00:22:31.650
+Ralph: I'll have to check the library and see what it's doing. I believe it's always coming back with success instead of succeeded, but that might be a perteism.
+
+210
+00:22:32.350 --> 00:22:34.920
+Ralph: I don't know what other people have done.
+
+211
+00:22:35.050 --> 00:22:39.700
+Ralph: So… I may have to do some looking at this.
+
+212
+00:22:52.260 --> 00:22:55.100
+Ralph: But alright, that answers the question, I think.
+
+213
+00:22:57.490 --> 00:22:58.170
+Thomas Naughton (ORNL): Okay.
+
+214
+00:23:00.990 --> 00:23:07.220
+Thomas Naughton (ORNL): Okay, that sounds, it's good.
+
+215
+00:23:10.540 --> 00:23:14.810
+Ralph: Yeah, I think the other thing… Just… is sup…
+
+216
+00:23:15.680 --> 00:23:19.810
+Ralph: a proposal. We can all think about it and talk about it.
+
+217
+00:23:20.340 --> 00:23:22.699
+Ralph: The next month's meeting is.
+
+218
+00:23:23.170 --> 00:23:29.160
+Ralph: I think I'm gonna start migrating He, the standard…
+
+219
+00:23:29.800 --> 00:23:34.220
+Ralph: over into Sphinx, and put it in the library.
+
+220
+00:23:35.130 --> 00:23:39.280
+Ralph: And the reason for that is not to… you know…
+
+221
+00:23:39.890 --> 00:23:45.050
+Ralph: turn off the standard effort or whatever, but… I'm getting…
+
+222
+00:23:45.790 --> 00:23:52.250
+Ralph: People are starting to bug me about, well, you know, which version of the standard does this particular release support?
+
+223
+00:23:53.310 --> 00:23:57.129
+Ralph: It's getting too hard to track because the standard is so far behind.
+
+224
+00:23:57.760 --> 00:24:06.210
+Ralph: But if I put the documentation in with the library, then I can simply make a change
+
+225
+00:24:06.700 --> 00:24:12.199
+Ralph: And, and be able to say, you know what, the documentation that comes with that library.
+
+226
+00:24:12.580 --> 00:24:19.380
+Ralph: That version of the library is what You know, what is… working against.
+
+227
+00:24:20.390 --> 00:24:31.880
+Ralph: The reason for doing it that way is because I just can't possibly justify Writing it up twice.
+
+228
+00:24:32.750 --> 00:24:38.030
+Ralph: Wants to put as documentation with the library, and wants to put in tech.
+
+229
+00:24:39.130 --> 00:24:41.799
+Ralph: It's just too painful.
+
+230
+00:24:42.700 --> 00:24:45.209
+Ralph: So I have to come up with some scheme.
+
+231
+00:24:45.720 --> 00:24:48.709
+Ralph: That meets the demand for the documentation.
+
+232
+00:24:49.840 --> 00:24:52.650
+Ralph: Without adding to my workload.
+
+233
+00:24:54.120 --> 00:24:55.920
+Ralph: So, think about it.
+
+234
+00:24:56.140 --> 00:24:56.950
+Ralph: But…
+
+235
+00:24:57.080 --> 00:25:05.470
+Ralph: I'm kind of leaning towards doing that, and just start distributing it with the library, and just say, this is the version that goes with that release.
+
+236
+00:25:09.040 --> 00:25:13.410
+Ralph: may not be a… you know, I can generate the PDF version out of it.
+
+237
+00:25:13.870 --> 00:25:20.750
+Ralph: I don't know quite how we track that and say that's a standard version or something, but…
+
+238
+00:25:21.980 --> 00:25:26.209
+Ralph: I'm just wondering if maybe that's not the most efficient way to resolve this.
+
+239
+00:25:30.980 --> 00:25:38.690
+Thomas Naughton (ORNL): Well… Yeah, as far as it being the standard versus being the documentation for the implementation.
+
+240
+00:25:38.840 --> 00:25:41.000
+Thomas Naughton (ORNL): And the distinction between the two.
+
+241
+00:25:43.700 --> 00:25:50.979
+Ralph: Is there a distinction? That's what I think what I'm coming back to, is there really a distinction? Because…
+
+242
+00:25:51.520 --> 00:26:00.769
+Ralph: You know, it… It's worth the discussion. I don't know the answer, but I do know that I can…
+
+243
+00:26:00.980 --> 00:26:03.359
+Ralph: I can write up the documentation.
+
+244
+00:26:04.520 --> 00:26:09.450
+Ralph: But I can't possibly write a duplicate copy over into the standard.
+
+245
+00:26:09.730 --> 00:26:12.169
+Ralph: And go through, you know, months of…
+
+246
+00:26:13.650 --> 00:26:20.959
+Ralph: dealing with, you know, signature loops and everything else. I mean, the last time I put something into this… up to the standard, it sat there
+
+247
+00:26:21.260 --> 00:26:23.110
+Ralph: Because nobody wanted to review it.
+
+248
+00:26:24.060 --> 00:26:31.490
+Ralph: I finally committed it just because people were asking, like, what the heck? And it's like, you know, we need… we want to know what… that you've changed it, so I changed it.
+
+249
+00:26:31.700 --> 00:26:38.590
+Ralph: But, I mean, if we've gotten to that stage where we really can't get people to engage.
+
+250
+00:26:39.080 --> 00:26:40.839
+Ralph: You know, actively.
+
+251
+00:26:41.250 --> 00:26:44.350
+Ralph: And I'm the only one writing anything.
+
+252
+00:26:45.500 --> 00:26:48.829
+Ralph: We might as well ask, what are we doing?
+
+253
+00:26:50.700 --> 00:26:53.130
+Thomas Naughton (ORNL): I, I, I certainly think it is,
+
+254
+00:26:53.560 --> 00:26:57.379
+Thomas Naughton (ORNL): It's a valid question. We should certainly discuss it.
+
+255
+00:26:58.750 --> 00:27:06.710
+Thomas Naughton (ORNL): at least next month. Have it up as official sort of thing, but I… I hear your… I hear your point, Ralph, and
+
+256
+00:27:07.330 --> 00:27:13.869
+Thomas Naughton (ORNL): The distinction between standard versus the documentation for the implementation.
+
+257
+00:27:14.200 --> 00:27:19.119
+Thomas Naughton (ORNL): is, narrower and narrower.
+
+258
+00:27:21.120 --> 00:27:30.800
+Thomas Naughton (ORNL): And, it keeps coming back to people's ability to commit time and Yeah, yeah.
+
+259
+00:27:31.050 --> 00:27:32.739
+Thomas Naughton (ORNL): Nothing useful to say.
+
+260
+00:27:35.390 --> 00:27:37.520
+Thomas Naughton (ORNL): I don't know, I don't have a strong,
+
+261
+00:27:37.800 --> 00:27:41.439
+Thomas Naughton (ORNL): I'll have to think about it. I'll form my opinion in the next month.
+
+262
+00:27:41.440 --> 00:27:42.080
+Ralph: There you go.
+
+263
+00:27:42.080 --> 00:27:45.609
+Thomas Naughton (ORNL): Yeah, I'll do that, but I'll certainly get it on the…
+
+264
+00:27:46.760 --> 00:27:52.509
+Thomas Naughton (ORNL): the agenda for next month, and I think we should have a legitimate discussion about, you know, how we want to manage this,
+
+265
+00:27:52.990 --> 00:27:58.100
+Thomas Naughton (ORNL): I, I think, I also think that It's not…
+
+266
+00:28:00.810 --> 00:28:07.420
+Thomas Naughton (ORNL): you know, moving it over to the… to the Sphinx documentation is also not a… Trivial matter.
+
+267
+00:28:07.650 --> 00:28:11.170
+Thomas Naughton (ORNL): Work, too, so… Some value for… for this.
+
+268
+00:28:11.520 --> 00:28:16.209
+Thomas Naughton (ORNL): You know, what's really useful in that versus… The whole spec.
+
+269
+00:28:21.710 --> 00:28:24.709
+Ralph: Alright, well, think about it. We'll talk about it.
+
+270
+00:28:28.550 --> 00:28:32.329
+Thomas Naughton (ORNL): And if,
+
+271
+00:28:33.120 --> 00:28:51.200
+Thomas Naughton (ORNL): So, to put that… to the point on that one, let's… let's make an issue, so that we formally can have it for discussion next month. I'll take an action if you want, or you can do it, Ralph, whichever, just to make sure that it doesn't creep up on anybody for this being an actual point of discussion.
+
+272
+00:28:51.420 --> 00:28:52.419
+Thomas Naughton (ORNL): Cause I wanna…
+
+273
+00:28:52.620 --> 00:28:56.699
+Thomas Naughton (ORNL): I don't want it to fall through the cracks, and then next month, everybody show up and say, hey, I hadn't thought about it at all.
+
+274
+00:28:56.750 --> 00:28:57.290
+Ralph: Oh.
+
+275
+00:28:57.290 --> 00:29:00.120
+Thomas Naughton (ORNL): So, serious, yeah.
+
+276
+00:29:00.120 --> 00:29:03.480
+Ralph: No, no, I know. Go ahead, you go ahead and make it up. Okay, I will.
+
+277
+00:29:04.440 --> 00:29:11.360
+Thomas Naughton (ORNL): Alright, so, for the notes, action, create ticket on discussion of, Sphinx, so I'll get that in the notes later.
+
+278
+00:29:11.500 --> 00:29:15.430
+Thomas Naughton (ORNL): Okay.
+
+279
+00:29:15.750 --> 00:29:21.499
+Thomas Naughton (ORNL): All right, as far as agenda items… we're sorry, Ralph, is there anything else on that?
+
+280
+00:29:21.500 --> 00:29:22.150
+Ralph: No.
+
+281
+00:29:22.150 --> 00:29:22.850
+Thomas Naughton (ORNL): No. Okay.
+
+282
+00:29:22.850 --> 00:29:24.009
+Ralph: That's all I got.
+
+283
+00:29:24.190 --> 00:29:26.340
+Thomas Naughton (ORNL): Okay, thank you, sir.
+
+284
+00:29:26.570 --> 00:29:45.470
+Thomas Naughton (ORNL): Is our solution back up, administrative pieces, just briefly. I've posted the quarterlies at the top of the agenda here, but also populated the page. All of the links and everything should be good. This year, we'll have one link for everything, so it should simplify even further under that CAPTCHA page.
+
+285
+00:29:47.980 --> 00:29:56.300
+Thomas Naughton (ORNL): Do, do we want to do a round of, updates on working groups if they've been active, or if they haven't, that's, you know, that's, that's also…
+
+286
+00:29:56.670 --> 00:30:00.689
+Thomas Naughton (ORNL): useful to… to hear, so… I don't think…
+
+287
+00:30:01.620 --> 00:30:12.090
+Thomas Naughton (ORNL): Yeah, I don't see… Ken, anybody who's been attending the… I think Ken had sort of put that one on ice a little bit, and was gonna try to settle up on a new time for the…
+
+288
+00:30:13.980 --> 00:30:17.410
+Thomas Naughton (ORNL): The IAWG one, the agnostic one.
+
+289
+00:30:17.610 --> 00:30:24.790
+Thomas Naughton (ORNL): So… Isaiah, have you guys had a chance to meet lately, on the dynamic one?
+
+290
+00:30:25.680 --> 00:30:32.079
+Isaias (TUM): Yeah, so we had our first meeting of the year, and Howard Norwood and me were there.
+
+291
+00:30:32.900 --> 00:30:39.339
+Isaias (TUM): And, essentially, we're gonna keep the schedule the same, so if you want to join, it's,
+
+292
+00:30:39.910 --> 00:30:45.480
+Isaias (TUM): the first Wednesday of the month, just like before, at 5pm German time.
+
+293
+00:30:46.420 --> 00:30:48.290
+Isaias (TUM): For this year, it's…
+
+294
+00:30:48.480 --> 00:30:57.400
+Isaias (TUM): Continues to be the same situation, where we're not really doing much in terms of the standardization, and instead we are coordinating ways of working
+
+295
+00:30:57.760 --> 00:31:01.910
+Isaias (TUM): Trying to simplify our work in terms of research, and then…
+
+296
+00:31:02.520 --> 00:31:04.959
+Isaias (TUM): Drive the standard from there, so…
+
+297
+00:31:05.710 --> 00:31:08.560
+Isaias (TUM): One of the reasons behind that is that
+
+298
+00:31:09.860 --> 00:31:17.009
+Isaias (TUM): with the API forum, I think we discussed this last time, so I may be repeating, but essentially, we're…
+
+299
+00:31:17.140 --> 00:31:22.300
+Isaias (TUM): Still looking at how dynamic processes support will be updated.
+
+300
+00:31:23.250 --> 00:31:25.840
+Isaias (TUM): And so, in the meantime.
+
+301
+00:31:27.470 --> 00:31:35.760
+Isaias (TUM): What we're gonna… what we're doing is, within the working group, is using the timer to coordinate possibilities of collaboration, so…
+
+302
+00:31:37.290 --> 00:31:45.869
+Isaias (TUM): so far from TUM and some of our other members in the European research groups.
+
+303
+00:31:46.780 --> 00:31:53.690
+Isaias (TUM): Most people are working on topics related to dynamic processor support.
+
+304
+00:31:54.390 --> 00:32:03.120
+Isaias (TUM): And so I heard from… Sergio and Dominic, that they are also talking to Ralph about
+
+305
+00:32:03.700 --> 00:32:11.699
+Isaias (TUM): Changing parties so that, let's say to cater to dynamic processing supports.
+
+306
+00:32:12.160 --> 00:32:18.140
+Isaias (TUM): So, as far as I understood, they are synchronizing with Ralph, and they will have a workshop in…
+
+307
+00:32:18.680 --> 00:32:33.829
+Isaias (TUM): I believe it's in either, I believe… if I remember correctly, it's in Grenobo, but I'm not gonna make it this time, so I need to synchronize with Xavier and Dominique, and keep up to date with what they're doing, so…
+
+308
+00:32:34.110 --> 00:32:37.460
+Isaias (TUM): Where I am personally trying to contribute.
+
+309
+00:32:37.890 --> 00:32:41.140
+Isaias (TUM): To the effort is to write our…
+
+310
+00:32:41.280 --> 00:32:45.279
+Isaias (TUM): as simple as possible, a scheduler that can connect to a party.
+
+311
+00:32:46.000 --> 00:33:00.290
+Isaias (TUM): And so for that, then, I need to stay in touch with anything related to dynamic processes changes in parties. So maybe, Ralph, maybe you can confirm whether you have been talking to Sergio and Dominic.
+
+312
+00:33:00.480 --> 00:33:01.529
+Isaias (TUM): How about it?
+
+313
+00:33:03.550 --> 00:33:10.890
+Ralph: Not Dominic, no. Talking to one of the people who works for Sergio, but…
+
+314
+00:33:11.330 --> 00:33:19.109
+Ralph: Neither one of… I mean, I did some prep work for them, and I made some infrastructure changes so that he could put his stuff in.
+
+315
+00:33:19.630 --> 00:33:25.070
+Ralph: But he hasn't had a chance to do it, so… It's cool.
+
+316
+00:33:25.070 --> 00:33:25.650
+Isaias (TUM): Yeah.
+
+317
+00:33:25.780 --> 00:33:27.390
+Ralph: Costrother moment.
+
+318
+00:33:27.390 --> 00:33:29.230
+Isaias (TUM): Rather early stages, right?
+
+319
+00:33:30.660 --> 00:33:32.890
+Ralph: Well, yeah, and it's kind of stuck.
+
+320
+00:33:33.140 --> 00:33:40.100
+Ralph: So, I've been kind of buried with trying to get these releases out.
+
+321
+00:33:40.770 --> 00:33:42.579
+Ralph: And so,
+
+322
+00:33:43.070 --> 00:33:48.050
+Ralph: I haven't had any time to work on it, and I don't think Petter has had any time to work on it.
+
+323
+00:33:48.300 --> 00:33:49.140
+Ralph: So…
+
+324
+00:33:50.160 --> 00:34:00.690
+Isaias (TUM): Right, so just to… so thanks for the extra information there, but just to summarize, basically, we are in the same situation as before, where…
+
+325
+00:34:01.430 --> 00:34:08.940
+Isaias (TUM): We are using the time, basically, to synchronize, ways of collaborating and then driving the standard instead of any…
+
+326
+00:34:09.150 --> 00:34:11.760
+Isaias (TUM): Actual standardization effort yet.
+
+327
+00:34:11.909 --> 00:34:14.400
+Isaias (TUM): So, not much has changed in that sense.
+
+328
+00:34:16.070 --> 00:34:16.710
+Thomas Naughton (ORNL): Okay.
+
+329
+00:34:16.900 --> 00:34:20.230
+Isaias (TUM): But we have kept the group active, although…
+
+330
+00:34:20.400 --> 00:34:29.649
+Isaias (TUM): It's not for… we're using the time, basically, just to synchronize among ourselves, and it's mostly the European research projects topics that are being touched.
+
+331
+00:34:31.960 --> 00:34:34.460
+Thomas Naughton (ORNL): Okay, just as a point of,
+
+332
+00:34:34.719 --> 00:34:44.729
+Thomas Naughton (ORNL): If the information on the CAPTCHA page is incorrect, will you let me know, for that, to include time and link for your meetings?
+
+333
+00:34:45.560 --> 00:34:49.989
+Isaias (TUM): Just to… Yeah, so I will generate the… a new… well…
+
+334
+00:34:50.179 --> 00:34:57.399
+Isaias (TUM): instead of generating a new Zoom meeting, I'll basically just modify the existing one that expired at the end of the year.
+
+335
+00:34:57.660 --> 00:35:00.480
+Isaias (TUM): And so I think the CAPTCHA will be correct.
+
+336
+00:35:00.590 --> 00:35:05.800
+Isaias (TUM): Okay. Will remain correct, because it's gonna be the same link to Zoom, it's just I would extend the…
+
+337
+00:35:05.920 --> 00:35:10.329
+Isaias (TUM): The running time that was cut off on the end of the year.
+
+338
+00:35:10.780 --> 00:35:20.649
+Thomas Naughton (ORNL): Okay, sounds, sounds good. Just, just, if, if, if it's helpful, we can, we can modify that. It's to include if… just verify the times, or what you guys are using as well.
+
+339
+00:35:21.280 --> 00:35:31.900
+Isaias (TUM): I will double-check, just in case, because we may want… there may be some new people that may try to join, and then if there's an error, then they are blocked out, right? So, I will double-check, yeah.
+
+340
+00:35:32.050 --> 00:35:33.290
+Thomas Naughton (ORNL): Okay, thank you, sir.
+
+341
+00:35:34.570 --> 00:35:35.240
+Isaias (TUM): Alright.
+
+342
+00:35:35.800 --> 00:35:46.129
+Isaias (TUM): From the tool side, essentially, I think… I don't expect many changes. There is a certain way of interaction that we have in mind for the scheduler and party.
+
+343
+00:35:46.890 --> 00:35:54.230
+Isaias (TUM): But as far as we have been discussing over the even years now, I don't think there's any change necessary there.
+
+344
+00:35:54.690 --> 00:36:00.709
+Isaias (TUM): But we will see, so there's also that… the tool side is also to be considered.
+
+345
+00:36:02.160 --> 00:36:08.619
+Isaias (TUM): But that's it, so there's really not much to say, I'm just, trying to summarize the situation.
+
+346
+00:36:09.420 --> 00:36:09.980
+Thomas Naughton (ORNL): Okay.
+
+347
+00:36:11.460 --> 00:36:30.399
+Thomas Naughton (ORNL): And I think we, you know, in past meetings, we had said that much of the standards work seems to have, you know, sort of come to a stasis, and that a lot of it is implementation and use of, and so, you know, this, this jives with that, that sort of, sentiment at the end of last year, so it's not,
+
+348
+00:36:30.800 --> 00:36:34.309
+Thomas Naughton (ORNL): Not a bad thing thank you for the update.
+
+349
+00:36:34.900 --> 00:36:41.230
+Thomas Naughton (ORNL): So, other than that, I didn't see any, unless I missed it, are there any other…
+
+350
+00:36:41.370 --> 00:36:45.790
+Thomas Naughton (ORNL): items, PRs, things like that, that people had posted that I just missed.
+
+351
+00:36:46.050 --> 00:36:47.460
+Thomas Naughton (ORNL): It's based on.
+
+352
+00:36:48.770 --> 00:36:50.610
+Thomas Naughton (ORNL): That need to be discussed today?
+
+353
+00:36:58.490 --> 00:36:59.250
+Thomas Naughton (ORNL): Alright.
+
+354
+00:36:59.790 --> 00:37:03.970
+Thomas Naughton (ORNL): Giving people a little bit more time in case they can't find that mute button.
+
+355
+00:37:05.840 --> 00:37:09.100
+Thomas Naughton (ORNL): Other than that, so I, I, I, you know, I…
+
+356
+00:37:09.500 --> 00:37:14.109
+Thomas Naughton (ORNL): I, I think, you know, the main business was the discussion that Ralph had put out.
+
+357
+00:37:14.300 --> 00:37:30.799
+Thomas Naughton (ORNL): getting a round of updates, making sure that people know what the schedules are for this year, if there are any changes to schedule, like the meetings for the working groups, or the main things on the list here. If there are points that, you know, like Ralph brought up here, what I'm going to do is I'll make sure that the page is available
+
+358
+00:37:30.800 --> 00:37:37.770
+Thomas Naughton (ORNL): for next month, in the wiki. Please put agenda items in there. I'll put the one we talked about here, Ralph, in there for discussion.
+
+359
+00:37:37.790 --> 00:37:39.170
+Thomas Naughton (ORNL): And,
+
+360
+00:37:39.250 --> 00:37:49.080
+Thomas Naughton (ORNL): you know, our mode is going to be if we don't have enough agenda items, or if we don't have agenda items for the monthly, then we'll cancel it. But I don't want to,
+
+361
+00:37:49.270 --> 00:37:51.349
+Thomas Naughton (ORNL): Pull people's time, giving it its own.
+
+362
+00:37:52.110 --> 00:37:54.280
+Thomas Naughton (ORNL): Everybody's busy lately, and
+
+363
+00:37:54.710 --> 00:38:00.330
+Thomas Naughton (ORNL): Let's not… not belabor. So, if there are anything… anything else we want to discuss today?
+
+364
+00:38:01.360 --> 00:38:03.080
+Thomas Naughton (ORNL): Now's your time to speak up.
+
+365
+00:38:08.150 --> 00:38:08.880
+Thomas Naughton (ORNL): Okay.
+
+366
+00:38:12.540 --> 00:38:24.929
+Thomas Naughton (ORNL): All right. Well, not hearing that, then I am gonna propose we adjourn early, with a relatively short meeting here, and I will host the notes and everything on the line, online.
+
+367
+00:38:25.070 --> 00:38:26.160
+Thomas Naughton (ORNL): Afterwards.
+
+368
+00:38:29.370 --> 00:38:30.230
+Thomas Naughton (ORNL): I'll also…
+
+369
+00:38:30.230 --> 00:38:31.250
+Isaias (TUM): Sounds good.
+
+370
+00:38:31.390 --> 00:38:38.049
+Thomas Naughton (ORNL): One other note is the Open PinX, DeVal calls are, also in the, in the…
+
+371
+00:38:38.520 --> 00:38:46.320
+Thomas Naughton (ORNL): Calendar, and Ralph, refresh my memory, what's the sequence on those? What do we… we changed the time to 11 o'clock, I think everybody knows, but I'm just making sure.
+
+372
+00:38:46.630 --> 00:38:50.260
+Thomas Naughton (ORNL): Do your… is it which, which part of the month?
+
+373
+00:38:51.310 --> 00:38:52.820
+Ralph: For the VEL calls?
+
+374
+00:38:52.820 --> 00:38:53.430
+Thomas Naughton (ORNL): Yeah.
+
+375
+00:38:53.720 --> 00:38:56.870
+Ralph: Yeah, it's the first Thursday of each month.
+
+376
+00:38:56.870 --> 00:38:59.160
+Thomas Naughton (ORNL): First Thursday of the month. Okay, so…
+
+377
+00:39:00.040 --> 00:39:03.669
+Thomas Naughton (ORNL): That'll pro- that'll be our next meeting among the group here.
+
+378
+00:39:03.860 --> 00:39:05.100
+Thomas Naughton (ORNL): So, alright.
+
+379
+00:39:05.230 --> 00:39:14.560
+Thomas Naughton (ORNL): Hearing nothing, I say we adjourn, and, give us back a couple, minutes for the… Day.
+
+380
+00:39:16.910 --> 00:39:17.870
+Thomas Naughton (ORNL): Alright.
+
+381
+00:39:19.270 --> 00:39:22.950
+Thomas Naughton (ORNL): Well, thank you all for joining, and we will see you online.
+
+382
+00:39:23.530 --> 00:39:24.829
+Ralph: Alright, thank you. Sounds good.
+
+383
+00:39:25.180 --> 00:39:26.409
+Ralph: Cool, take care. Bye-bye.
+
