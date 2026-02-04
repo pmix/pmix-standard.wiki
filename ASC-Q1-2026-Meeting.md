@@ -140,7 +140,7 @@ This meeting has a floating agenda with specific synchronization points to keep 
   - Ongoing coordination with API Forum on dynamic process support; European projects exploring party/scheduler interactions.
 
 ## Action Items
-- Thomas: create an issue to formally discuss moving standard text into Sphinx documentation with the PMIx library releases (agenda item for next month).
+- Thomas: create an issue to discuss idea (pros/cons) of moving standard text into Sphinx documentation with the PMIx library releases (agenda item for next month). (UPDATE: [Issue #529](https://github.com/pmix/pmix-standard/issues/529))
 - Isaias: extend/verify the WG Zoom link and confirm the CAPTCHA page times/links are correct.
 - Ralph: review fence/server return-code behavior and update spec wording on callback requirements.
 - Investigate hwloc/CUDA crash on non-GPU systems (status update pending).
