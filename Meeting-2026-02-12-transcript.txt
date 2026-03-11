@@ -1,0 +1,2474 @@
+WEBVTT
+
+1
+00:00:49.960 --> 00:00:51.730
+Aurelien Bouteiller: Hey, good morning, Arif Hoyden.
+
+2
+00:00:51.990 --> 00:00:54.020
+Ralph: Hey, doing okay.
+
+3
+00:01:04.269 --> 00:01:05.309
+Aurelien Bouteiller: Hmm…
+
+4
+00:02:03.939 --> 00:02:08.979
+Aurelien Bouteiller: I hope that's okay with you. I brought up some of the topics we have on the implementation side.
+
+5
+00:02:09.380 --> 00:02:10.600
+Ralph: Sure, that's fine.
+
+6
+00:02:10.600 --> 00:02:18.269
+Aurelien Bouteiller: part of, I wanted to drive, Discord to, to focus more on implementation, eventually.
+
+7
+00:02:19.300 --> 00:02:20.040
+Ralph: Okay.
+
+8
+00:06:15.500 --> 00:06:27.999
+Aurelien Bouteiller: Hello, everyone. Let's wait another minute or two, see if we have more people joining. Thomas is not available today, so, we'll see how many people more we get, but that might be that might be it.
+
+9
+00:06:53.530 --> 00:06:55.510
+Ralph: Excuse me.
+
+10
+00:07:30.950 --> 00:07:41.510
+Aurelien Bouteiller: All right, so let's get going, I guess. So the first agenda item is, do we need to add more agenda items? Is there anybody who wants to talk about something else that is not on that list here?
+
+11
+00:08:00.300 --> 00:08:06.099
+Aurelien Bouteiller: Okay, so if not, then the first agenda item we have is,
+
+12
+00:08:06.430 --> 00:08:09.799
+Aurelien Bouteiller: How far away from releasing PMIX version 6.
+
+13
+00:08:11.200 --> 00:08:17.910
+Aurelien Bouteiller: The latest version of the standard, and let me join to that… Link?
+
+14
+00:08:19.270 --> 00:08:23.469
+Aurelien Bouteiller: We had a tracking issue with all of the things we…
+
+15
+00:08:24.300 --> 00:08:27.430
+Aurelien Bouteiller: With him tagged as, version 6.
+
+16
+00:08:29.720 --> 00:08:32.559
+Aurelien Bouteiller: We have quite a number of the drift items.
+
+17
+00:08:34.530 --> 00:08:37.370
+Aurelien Bouteiller: But nobody's ever taking care of this.
+
+18
+00:08:37.539 --> 00:08:43.000
+Aurelien Bouteiller: The rest of what's in there, this we deferred, and I don't think we're gonna do for version 6.
+
+19
+00:08:44.220 --> 00:08:52.789
+Aurelien Bouteiller: And essentially, we have very few, other things that are, that are still tagged as version 6. So my question is,
+
+20
+00:08:55.330 --> 00:09:06.640
+Aurelien Bouteiller: Is there anything here that we would be very unhappy if it doesn't make it to version 6, or could we close it on the… try to push for a release with what we already have?
+
+21
+00:09:09.510 --> 00:09:11.980
+Ralph: Do you… do we anywhere have a…
+
+22
+00:09:12.160 --> 00:09:19.800
+Ralph: a list of what's in version 6? I mean, what would… Who would push for it?
+
+23
+00:09:19.800 --> 00:09:26.679
+Aurelien Bouteiller: Yes, I think this is actually what… this might be somewhat, coherent here.
+
+24
+00:09:26.680 --> 00:09:27.480
+Ralph: Okay.
+
+25
+00:09:27.740 --> 00:09:35.870
+Aurelien Bouteiller: But essentially, what we had done, is merging version 5. I don't remember what was the latest version 5.
+
+26
+00:09:36.130 --> 00:09:46.080
+Aurelien Bouteiller: And for the two, There was some differences between the two, and this version essentially
+
+27
+00:09:47.290 --> 00:09:52.520
+Aurelien Bouteiller: smoothies out all of the differences, so we have everything that was in both versions in this one.
+
+28
+00:09:53.190 --> 00:09:58.619
+Aurelien Bouteiller: And in addition, we have some extra, like, a little bit of extra things that got put in there as well.
+
+29
+00:09:58.980 --> 00:10:03.649
+Aurelien Bouteiller: These were small things for the API on the, you know, some missing functionalities.
+
+30
+00:10:29.400 --> 00:10:34.779
+Ralph: I don't know, is there… I guess what I'm torn with a little is…
+
+31
+00:10:35.050 --> 00:10:39.219
+Ralph: It doesn't appear to be all that much that's in there currently.
+
+32
+00:10:40.000 --> 00:10:43.640
+Ralph: So, is it kind of one of those… You know, is it…
+
+33
+00:10:44.030 --> 00:10:49.850
+Ralph: Is it worth just leaving it alone and seeing if any of these things eventually get done, and…
+
+34
+00:10:49.970 --> 00:10:53.269
+Ralph: See what might motivate a version 6.
+
+35
+00:10:54.640 --> 00:11:02.520
+Aurelien Bouteiller: So, the reason why I would like to push for version 6 to be released is that discrepancy between 4.2 and 5.1.
+
+36
+00:11:02.950 --> 00:11:10.699
+Aurelien Bouteiller: I really… so I think we would really benefit from having one version that doesn't have discrepancies between the two, like, you know.
+
+37
+00:11:10.870 --> 00:11:18.779
+Aurelien Bouteiller: The fact that we released 4.2 after 5.1, and there was some differences that are not in 5.1 is a problem, in my opinion.
+
+38
+00:11:20.890 --> 00:11:25.139
+Ralph: Is it worth… I mean, I guess a question would be…
+
+39
+00:11:25.390 --> 00:11:27.779
+Ralph: If… if that's what we're doing.
+
+40
+00:11:28.000 --> 00:11:31.740
+Ralph: Why isn't it 5.2 instead of 6.0?
+
+41
+00:11:33.220 --> 00:11:36.440
+Ralph: I mean, I don't know what the versioning number really
+
+42
+00:11:36.690 --> 00:11:40.749
+Ralph: You know, what constitutes a major release change?
+
+43
+00:11:41.030 --> 00:11:46.360
+Ralph: So, I don't know what we would say, hey, that motivates, it has to be a 6.0.
+
+44
+00:11:49.130 --> 00:11:58.470
+Aurelien Bouteiller: Yes. There was some procedures, I don't remember the reason why, but there were some procedures that made us move the pointer to 6.
+
+45
+00:11:58.830 --> 00:12:05.630
+Aurelien Bouteiller: Okay. We can… we can review, like, it doesn't… procedurals is not… should not be in the way of making things that make sense.
+
+46
+00:12:06.420 --> 00:12:11.569
+Aurelien Bouteiller: Yeah, whichever would do… would be fine.
+
+47
+00:12:12.730 --> 00:12:16.230
+Ralph: Okay, I don't have strong opinions, I was just curious.
+
+48
+00:12:30.880 --> 00:12:33.710
+Ralph: I'd say then, if you… if you…
+
+49
+00:12:34.630 --> 00:12:39.910
+Ralph: Feel motivated to… to releasing it, whether it's 5'2 or 6.0,
+
+50
+00:12:40.080 --> 00:12:47.370
+Ralph: I would go ahead and do it, because I think the activity level indicates it… if you're going to wait for any of those items.
+
+51
+00:12:47.590 --> 00:12:50.490
+Ralph: You're gonna basically never release.
+
+52
+00:12:50.900 --> 00:12:53.890
+Aurelien Bouteiller: That is, that is, that is what I think as well, so…
+
+53
+00:12:54.230 --> 00:12:58.099
+Aurelien Bouteiller: I would, I would like to push out,
+
+54
+00:12:59.230 --> 00:13:01.839
+Aurelien Bouteiller: The lowest meaningful increment here, yeah.
+
+55
+00:13:06.800 --> 00:13:12.220
+Aurelien Bouteiller: So that brings us to the next agenda item very neatly, then.
+
+56
+00:13:12.220 --> 00:13:21.440
+Norbert Eicker: Maybe just a comment. I think moving to 6.0, the reason for that was that we wanted to remove deprecated items.
+
+57
+00:13:22.710 --> 00:13:23.560
+Ralph: Okay.
+
+58
+00:13:24.230 --> 00:13:27.760
+Aurelien Bouteiller: That's correct. Okay, that's fair. Yes, we actually did that, by the way, yes.
+
+59
+00:13:27.960 --> 00:13:28.600
+Norbert Eicker: Yep.
+
+60
+00:13:28.890 --> 00:13:35.320
+Norbert Eicker: And, I think there's a rule that you cannot remove a deprecated item in a minor release.
+
+61
+00:13:35.560 --> 00:13:36.090
+Norbert Eicker: Something…
+
+62
+00:13:36.090 --> 00:13:36.840
+Ralph: Okay.
+
+63
+00:13:36.940 --> 00:13:37.900
+Ralph: Yeah.
+
+64
+00:13:37.900 --> 00:13:39.240
+Aurelien Bouteiller: That does make sense, yes.
+
+65
+00:13:39.240 --> 00:13:41.509
+Ralph: Yeah, yeah, it does. Okay.
+
+66
+00:13:50.130 --> 00:13:59.560
+Aurelien Bouteiller: Okay, so then the next plan is, what do we do for PMIC7? And, I was noting in here on the agenda, we have no active PR, we have one PR that would be…
+
+67
+00:13:59.920 --> 00:14:07.329
+Aurelien Bouteiller: Kinda Active, which is reworking the, the, the text in, what version was that? What…
+
+68
+00:14:08.360 --> 00:14:15.710
+Aurelien Bouteiller: published lookup, but that has been postponed, and I don't think we have anybody working on it at the moment.
+
+69
+00:14:16.480 --> 00:14:21.630
+Aurelien Bouteiller: It looks like we're not adding new functionalities, so,
+
+70
+00:14:22.530 --> 00:14:27.329
+Aurelien Bouteiller: What is the… what is the feeling about version 7 for the rest of the group here?
+
+71
+00:14:37.040 --> 00:14:39.279
+Ralph: Yeah, I don't know.
+
+72
+00:14:39.480 --> 00:14:43.189
+Ralph: I don't know the answer for that.
+
+73
+00:14:43.900 --> 00:14:48.699
+Ralph: the… I don't… I don't sense a lot of activity.
+
+74
+00:14:48.870 --> 00:14:51.999
+Ralph: you know, most of what I've…
+
+75
+00:14:52.460 --> 00:15:03.230
+Ralph: encountered so far have been attributes, additions. I did add an API, in the last, I guess it was in January, I think it was.
+
+76
+00:15:03.770 --> 00:15:10.370
+Ralph: But it's not a, you know, a major, API that people are, you know, gonna call a lot.
+
+77
+00:15:16.320 --> 00:15:22.210
+Ralph: So most of it would be… Explanation, clarifications, errata.
+
+78
+00:15:22.390 --> 00:15:26.709
+Ralph: And trying to catch up on all the… all the drift.
+
+79
+00:15:27.720 --> 00:15:30.890
+Ralph: And I, you know, haven't seen
+
+80
+00:15:31.740 --> 00:15:33.850
+Ralph: A lot of energy for doing that.
+
+81
+00:15:38.190 --> 00:15:38.740
+Ralph: Brilliant.
+
+82
+00:15:38.740 --> 00:15:44.680
+Norbert Eicker: Would this go for version 7, or is this more a 6.1?
+
+83
+00:15:45.970 --> 00:15:49.620
+Ralph: Man, I could argue 6.1, unless you wanted, again, to…
+
+84
+00:15:49.990 --> 00:15:55.700
+Ralph: take any deprecated things and remove them. I'm not aware of things being deprecated recently.
+
+85
+00:15:56.190 --> 00:15:59.230
+Ralph: But,
+
+86
+00:16:00.850 --> 00:16:07.540
+Ralph: I think that would be the only reason. I would think, yeah, it'd be a 6.1, more than likely.
+
+87
+00:16:10.470 --> 00:16:13.140
+Ralph: I guess, let's ask this. I mean…
+
+88
+00:16:14.740 --> 00:16:18.410
+Ralph: Obviously, you know, standards go through
+
+89
+00:16:18.970 --> 00:16:22.149
+Ralph: Periods of energy and periods of quiet.
+
+90
+00:16:22.510 --> 00:16:25.720
+Ralph: the MPI standard went quiet for 20 years.
+
+91
+00:16:25.850 --> 00:16:29.600
+Ralph: So… or 10 at least.
+
+92
+00:16:29.910 --> 00:16:37.880
+Ralph: But the, It's not uncommon for this to happen. So I guess the question is,
+
+93
+00:16:38.200 --> 00:16:41.740
+Ralph: You know, looking at people's interests,
+
+94
+00:16:42.680 --> 00:16:49.760
+Ralph: Are we just simply entering a quiet period where we ought to just publish 6.0 to clean that up, and then just…
+
+95
+00:16:50.270 --> 00:16:56.690
+Ralph: You know, let it… let it sit for a while, until somebody has a good reason to… to re…
+
+96
+00:16:57.540 --> 00:16:59.960
+Ralph: Res… What do you want to call it? Resurrect it.
+
+97
+00:17:01.770 --> 00:17:10.130
+Aurelien Bouteiller: Yeah, that's what, yeah, I think that this is… this is a plausible scenario here. It looks like we have achieved the thing we are set to achieve when we started.
+
+98
+00:17:11.170 --> 00:17:18.169
+Aurelien Bouteiller: And at this point, besides, like, fixing the drifts, there is not much of
+
+99
+00:17:19.050 --> 00:17:27.789
+Aurelien Bouteiller: important things that are on the horizon. So, at the minimum, I would consider reducing the cadence of meeting, and
+
+100
+00:17:28.250 --> 00:17:32.729
+Aurelien Bouteiller: And, you know, kind of making it not dormant quickly, maybe, but at least
+
+101
+00:17:33.720 --> 00:17:40.069
+Aurelien Bouteiller: Less active… matching the activity with the… the activity level that we have with the activity
+
+102
+00:17:40.300 --> 00:17:43.010
+Aurelien Bouteiller: Requirements that we see in the future for this.
+
+103
+00:17:47.050 --> 00:17:54.280
+Ralph: You know, I think… I mean, I think that's what I would be… Recommending at this stage.
+
+104
+00:17:56.900 --> 00:18:04.480
+Ralph: Yeah, I think… I think even the activity in the… in the library, we're gonna talk about it later and stuff, has been,
+
+105
+00:18:04.740 --> 00:18:06.320
+Ralph: Drawing down a bit.
+
+106
+00:18:06.860 --> 00:18:10.870
+Ralph: In terms of… New things going on.
+
+107
+00:18:11.640 --> 00:18:17.039
+Ralph: So… I think what I would suggest is publish 6.0,
+
+108
+00:18:17.600 --> 00:18:25.260
+Ralph: And… and basically just put that as a… as a… Stake in the ground, and…
+
+109
+00:18:25.730 --> 00:18:31.100
+Ralph: Call a meeting when something arises that really merits, you know, like.
+
+110
+00:18:31.950 --> 00:18:36.280
+Ralph: what was it, 2 weeks ago, whatever it was, when I needed to ask the question about
+
+111
+00:18:36.710 --> 00:18:39.170
+Ralph: About what to do about,
+
+112
+00:18:39.720 --> 00:18:44.130
+Ralph: local fence operations, and it's like, well, you know, that's something that…
+
+113
+00:18:44.400 --> 00:18:54.249
+Ralph: Getting people together to at least talk about it, make sure we're all on the same page is something worth doing. May or may not result in something changing in the standard.
+
+114
+00:18:54.560 --> 00:19:00.420
+Ralph: You know, maybe doing something with the document, but at least we have a way of getting together and talking about it.
+
+115
+00:19:03.600 --> 00:19:14.989
+Aurelien Bouteiller: Yeah, sounds good to me. So, maybe that's something that we need to prepare for the next ASC meeting, is prepare a plan for a reduced load after we release 6.0.
+
+116
+00:19:18.740 --> 00:19:23.969
+Ralph: Yeah, I would suggest that. I don't know how other people feel, but that's kind of what I see.
+
+117
+00:19:30.450 --> 00:19:31.110
+Norbert Eicker: Nope.
+
+118
+00:19:33.990 --> 00:19:39.280
+Aurelien Bouteiller: Okay, so the other… if we don't have any more comments on that particular issue here…
+
+119
+00:19:43.010 --> 00:19:48.320
+Aurelien Bouteiller: the other things, they are kind of related to the implementation, and I actually wanted to…
+
+120
+00:19:48.750 --> 00:19:55.710
+Aurelien Bouteiller: cut the wall between implementation and standardizations. As we see, we don't have a lot of work to do on the standard anymore.
+
+121
+00:19:56.920 --> 00:20:08.260
+Aurelien Bouteiller: There is still work to be done on the implementation, maybe not, like, defining new features or things like that, but we have to make sure that the implementation doesn't rot away on the… becomes irrelevant.
+
+122
+00:20:10.000 --> 00:20:20.490
+Aurelien Bouteiller: And one of the issues that Ralph brought up is that he wants to create man pages for the… or man pages on documentation for the… for the implementation.
+
+123
+00:20:20.760 --> 00:20:30.280
+Aurelien Bouteiller: And so, essentially, what that means is that he will be extracting pieces of the standard and put them into Markdown format.
+
+124
+00:20:32.090 --> 00:20:33.920
+Ralph: Rst, actually.
+
+125
+00:20:33.920 --> 00:20:36.030
+Aurelien Bouteiller: Well, yeah, same.
+
+126
+00:20:36.300 --> 00:20:37.190
+Ralph: Yeah.
+
+127
+00:20:38.740 --> 00:20:46.319
+Ralph: Yeah, so, I mean, there's two motivations for it, and I've started working on it just because I wanted to see
+
+128
+00:20:46.620 --> 00:20:52.520
+Ralph: you know, A, how… how big a task was I taking on, and… and B,
+
+129
+00:20:53.610 --> 00:20:57.099
+Ralph: you know, what were the secondary impacts of it?
+
+130
+00:20:58.050 --> 00:21:04.470
+Ralph: So… so my, my, my idea was… that…
+
+131
+00:21:07.650 --> 00:21:13.039
+Ralph: The, sorry, I'm trying to think of the best way to say these things on the fly.
+
+132
+00:21:13.280 --> 00:21:14.220
+Ralph: the,
+
+133
+00:21:15.120 --> 00:21:34.840
+Ralph: you know, I do get questions a bunch from people about, you know, well, I read the standard, and the library seems to be, you know, doing something a little different, or, you know, the attributes are a little different, stuff, so where's the documentation that tells me exactly what the library does?
+
+134
+00:21:35.020 --> 00:21:40.730
+Ralph: And what attributes it's looking for, things like that. You go, well, it doesn't exist.
+
+135
+00:21:41.130 --> 00:21:49.849
+Ralph: So… So there's been some motivation to do that. The other motivation was to get something on
+
+136
+00:21:50.170 --> 00:21:52.620
+Ralph: a platform like Read the Docs.
+
+137
+00:21:52.790 --> 00:21:59.800
+Ralph: I don't know how much people actually use that. It seems like it's popular for people to put things on there, but…
+
+138
+00:22:00.310 --> 00:22:07.860
+Ralph: I… I honestly, I don't have strong indication that anybody actually reads it. But…
+
+139
+00:22:08.120 --> 00:22:15.060
+Ralph: You know, it seems to have become the standard way, at least for today, of exposing documentation.
+
+140
+00:22:15.880 --> 00:22:21.700
+Ralph: So, having something, you know, out there on Read the Docs that says, hey.
+
+141
+00:22:21.850 --> 00:22:32.930
+Ralph: here is… here are the APIs, here's what the different structures look like, etc, and… it, it is…
+
+142
+00:22:33.370 --> 00:22:38.719
+Ralph: Is verified to be correct to that particular release.
+
+143
+00:22:39.080 --> 00:22:40.629
+Ralph: of the library.
+
+144
+00:22:40.840 --> 00:22:47.889
+Ralph: I mean, that… that has some… some value in terms of giving people a place to go and look.
+
+145
+00:22:48.790 --> 00:22:55.649
+Ralph: So I started working on that, and I just started with, you know, Pimix, init.
+
+146
+00:22:55.960 --> 00:23:00.940
+Ralph: As the… as a reasonable place to start, and… The secondary
+
+147
+00:23:01.510 --> 00:23:08.070
+Ralph: Impact of it is that when you look at the standard, or Pimix in it.
+
+148
+00:23:08.790 --> 00:23:11.040
+Ralph: It's, it's, it's really out of date.
+
+149
+00:23:11.210 --> 00:23:18.349
+Ralph: I mean, it… It talks about attributes to control USOC components that haven't existed for
+
+150
+00:23:18.500 --> 00:23:21.060
+Ralph: At least 5 or 6 years now.
+
+151
+00:23:21.350 --> 00:23:23.810
+Ralph: And so…
+
+152
+00:23:24.060 --> 00:23:33.309
+Ralph: Well, it's, you know, it's just not totally out of date. You can understand why somebody who reads that and then comes to the library is gonna go, what the heck?
+
+153
+00:23:34.210 --> 00:23:40.710
+Ralph: So… So I think there's some value to doing it,
+
+154
+00:23:40.890 --> 00:23:45.610
+Ralph: It also, because I had to add the Python bindings to the page.
+
+155
+00:23:46.040 --> 00:23:52.560
+Ralph: So, you know, I have the C bindings and the Python bindings on each API page.
+
+156
+00:23:52.960 --> 00:23:59.219
+Ralph: It forced me to go back and look at the Python bindings, and there are a number of them that are missing.
+
+157
+00:23:59.500 --> 00:24:03.059
+Ralph: So that, that's a good thing, to get those filled in.
+
+158
+00:24:03.340 --> 00:24:06.329
+Ralph: And then, and then also to…
+
+159
+00:24:06.830 --> 00:24:09.359
+Ralph: You know, revi- review them.
+
+160
+00:24:09.540 --> 00:24:13.149
+Ralph: you know, so, like, Pimic's error constants.
+
+161
+00:24:13.850 --> 00:24:19.939
+Ralph: We should have done those as an enum, a Python enum class, and we didn't.
+
+162
+00:24:20.680 --> 00:24:24.199
+Ralph: So, there's cleanups like that.
+
+163
+00:24:24.500 --> 00:24:26.010
+Ralph: that it motivates.
+
+164
+00:24:26.830 --> 00:24:33.620
+Ralph: So, all in all, it's not a… it feels like it's not a bad thing to do. The negative to it is…
+
+165
+00:24:33.870 --> 00:24:37.520
+Ralph: You get into this drift situation, if you will.
+
+166
+00:24:37.840 --> 00:24:44.889
+Ralph: Where the standard says, for example, in Pimix and it, that, hey, there are these attributes relating to
+
+167
+00:24:45.350 --> 00:24:47.679
+Ralph: the USOC, support.
+
+168
+00:24:47.810 --> 00:24:51.670
+Ralph: And then you'll look at the… Pimix and It page.
+
+169
+00:24:52.110 --> 00:24:57.080
+Ralph: on Read the Docs, and those attributes won't be there.
+
+170
+00:24:58.070 --> 00:25:01.629
+Ralph: Because we don't… we don't support it.
+
+171
+00:25:02.170 --> 00:25:03.200
+Ralph: So…
+
+172
+00:25:04.140 --> 00:25:11.369
+Ralph: You know, and there'll be a new API that'll appear in the… in the Read the Docs thing that won't be in the standard anywhere.
+
+173
+00:25:13.040 --> 00:25:14.969
+Aurelien Bouteiller: By that, you mean the Python one?
+
+174
+00:25:15.600 --> 00:25:18.240
+Ralph: No, by that I mean the,
+
+175
+00:25:18.630 --> 00:25:24.079
+Ralph: Well, yes, I mean, that'll be in there, though the bindings are really an appendix to the standard.
+
+176
+00:25:24.650 --> 00:25:30.910
+Ralph: But no, like, this PMIX progress thread stop API that I added.
+
+177
+00:25:31.290 --> 00:25:38.890
+Ralph: Because Amazon was having… seeing issues with cleanup that turned out afterwards to have nothing to do with us.
+
+178
+00:25:39.360 --> 00:25:47.489
+Ralph: But, but I left the API in there because there are some people that might have a need for it, like Perte does.
+
+179
+00:25:48.020 --> 00:25:54.110
+Ralph: That API is nowhere in the standard, because I just created it last month.
+
+180
+00:25:54.300 --> 00:25:56.709
+Ralph: But it will be in the Read the Docs.
+
+181
+00:25:57.110 --> 00:26:08.719
+Aurelien Bouteiller: Right. So, I think that's fine. I think that the demand pages on the Read the Doc should describe what the PMIX implementation, like, the open PMIX variant is doing, like, this is what it's for.
+
+182
+00:26:08.860 --> 00:26:19.049
+Aurelien Bouteiller: And I think that's fine. We should just have some clarity about what is standard behavior and what is not standard behavior. Like, we should tag it in demand pages, like.
+
+183
+00:26:19.160 --> 00:26:23.750
+Aurelien Bouteiller: Like, the new function you said is, like, this is not part of the standard.
+
+184
+00:26:25.980 --> 00:26:33.390
+Ralph: I can try to do that. I mean, the API is easy to flag for that purpose. The attributes are a lot harder.
+
+185
+00:26:35.720 --> 00:26:47.069
+Ralph: it just gets a lot… gets really complicated to figure out, you know, how exactly to do that. For example, there are attributes that are defined in the standard, but we change them
+
+186
+00:26:47.260 --> 00:26:49.439
+Ralph: Over year… over the years.
+
+187
+00:26:49.730 --> 00:26:53.299
+Ralph: for example, I forget the name of one of them, but…
+
+188
+00:26:53.530 --> 00:27:01.639
+Ralph: In the standard, it says it's type… I think it's bool or something, or maybe… I think it might be… it only takes one proc.
+
+189
+00:27:02.230 --> 00:27:04.979
+Ralph: And that's been changed.
+
+190
+00:27:05.210 --> 00:27:14.959
+Ralph: So that you have to look at the type of the attribute, the data type of the attribute, to see if it's one proc or an array of procs.
+
+191
+00:27:15.200 --> 00:27:17.999
+Ralph: And, and then treated accordingly.
+
+192
+00:27:18.560 --> 00:27:22.400
+Ralph: Because there are times when one needs to do…
+
+193
+00:27:22.910 --> 00:27:25.619
+Ralph: To pass more than one process for that.
+
+194
+00:27:27.240 --> 00:27:34.430
+Ralph: We had a thing where there was a… there's an attribute that allowed you to specify the port at the listening thread.
+
+195
+00:27:34.600 --> 00:27:35.720
+Ralph: uses.
+
+196
+00:27:35.880 --> 00:27:47.319
+Ralph: Well, we changed that for the Slurm guys, so that it takes a comma delimited list of ports, so it's no longer you could pass… just pass an int, now you pass a string.
+
+197
+00:27:47.720 --> 00:27:59.610
+Ralph: So, we now support both of those in the library. We check for the type, and then if it's a string, we treat it as a comma delimited list. If it's an int, we take it as a single port.
+
+198
+00:28:00.550 --> 00:28:02.199
+Ralph: That's not in the standard.
+
+199
+00:28:02.710 --> 00:28:05.650
+Ralph: but it's the same attribute name.
+
+200
+00:28:06.160 --> 00:28:14.470
+Aurelien Bouteiller: I see. So what you're saying… so I think this would be useful to do, but what you're saying is that it might be a load of work, because we would have to review, essentially.
+
+201
+00:28:14.880 --> 00:28:17.170
+Aurelien Bouteiller: A lot of attributes for this kind of things.
+
+202
+00:28:17.910 --> 00:28:29.880
+Ralph: And it'd be hard to flag them, you know, say, oh, this attribute, well, this one doesn't exist in the standard. This one exists, but it's been modified. And then you have to explain, well, how is it modified?
+
+203
+00:28:31.390 --> 00:28:39.400
+Aurelien Bouteiller: Well, I think this is useful to, like, when you will describe what the attribute does on the piece where it does the thing that is not in the standard.
+
+204
+00:28:40.330 --> 00:28:46.770
+Aurelien Bouteiller: When you do explain it, it would be useful to say this particular behavior is an extension.
+
+205
+00:28:47.760 --> 00:28:52.109
+Aurelien Bouteiller: The thing is that we might miss some, because we might not remember their extensions, but thank you.
+
+206
+00:28:52.110 --> 00:28:53.640
+Ralph: Yeah, yeah.
+
+207
+00:28:54.300 --> 00:28:56.139
+Ralph: Yeah, and when did they become…
+
+208
+00:28:56.500 --> 00:29:03.050
+Ralph: When did they come into existence? Yeah, well, of course, we picked that up just because of the version of the documentation.
+
+209
+00:29:03.940 --> 00:29:14.359
+Ralph: Yeah, I mean, I can try and do those things. I mean, my original reason for raising it was not a, gee, should we do it? Because I think the answer is, yeah, we have to do this.
+
+210
+00:29:15.990 --> 00:29:25.989
+Ralph: what I wasn't sure about is… I mean, there's no way, no automated way to convert tech to RST. I've searched for that. The answer is you can't do it.
+
+211
+00:29:26.460 --> 00:29:32.549
+Ralph: And that's understandable, because there's so much customized macro stuff in our texts.
+
+212
+00:29:32.890 --> 00:29:38.480
+Ralph: That, you know, there's just no way to automate how to handle all that stuff.
+
+213
+00:29:39.070 --> 00:29:48.150
+Ralph: But there… it looks like… well, I know that you can generate PDF, from RST.
+
+214
+00:29:48.600 --> 00:29:51.830
+Aurelien Bouteiller: Yes, we can also… So my…
+
+215
+00:29:51.830 --> 00:29:59.459
+Ralph: So my… what I wasn't sure of is, you know, we have all this drift stuff to deal with, we have…
+
+216
+00:29:59.670 --> 00:30:06.130
+Ralph: These kind of, you know, modifications of, like, what an attribute, Value looks like and stuff.
+
+217
+00:30:06.890 --> 00:30:13.460
+Ralph: Do we want to try and take these stocks as they, you know, as they are completed?
+
+218
+00:30:13.840 --> 00:30:18.429
+Ralph: And try and use that as a mechanism for updating the standard.
+
+219
+00:30:18.890 --> 00:30:20.449
+Ralph: And if so, how?
+
+220
+00:30:20.770 --> 00:30:32.180
+Ralph: I'm not sure if Sphinx will generate text. I think it's the same problem of the complexity is too high, especially with all of our specialty macros. I don't think it can do it.
+
+221
+00:30:32.860 --> 00:30:34.950
+Ralph: So, so I don't know.
+
+222
+00:30:34.950 --> 00:30:47.329
+Aurelien Bouteiller: The rest is… the text of the RST itself, most of it is very simple, so we could copy-paste and then do some… there will… it will require some human interaction, that's the problem, but yeah.
+
+223
+00:30:47.910 --> 00:30:56.179
+Aurelien Bouteiller: So I think it's, it's a low bar. If we have identified the places where we need to copy-paste, it's probably pretty easy to, to do.
+
+224
+00:30:58.320 --> 00:31:03.240
+Ralph: Yeah, okay. That was what I was trying to raise, is, you know.
+
+225
+00:31:03.350 --> 00:31:10.430
+Ralph: Is there a mechanism? And then, of course, it'd just be a question of who has the energy and time to do that?
+
+226
+00:31:11.260 --> 00:31:25.910
+Aurelien Bouteiller: So the opposite thing, like, taking the tech on producing something that is not PDF is possible, but it will not do what you want. It will just generate the standard in RST form or whatever, that is not what you want, or in HTML form.
+
+227
+00:31:28.610 --> 00:31:33.920
+Ralph: Yeah, it won't do RST. They will do HTML, but that doesn't help.
+
+228
+00:31:34.800 --> 00:31:46.089
+Aurelien Bouteiller: Well, I'm pretty sure you can produce RST, it will produce something that doesn't look like the PDF document, for sure. Like, it will… all of the fancy formatting will be lost in the process, but that's okay.
+
+229
+00:31:47.090 --> 00:31:51.680
+Aurelien Bouteiller: But is that even useful, is the real question. We… I don't think it is, actually.
+
+230
+00:31:53.090 --> 00:31:58.150
+Ralph: Will… Yeah, I don't know that it is, because,
+
+231
+00:31:58.690 --> 00:32:03.030
+Ralph: you know, like I say, trying to follow what other people have done.
+
+232
+00:32:03.250 --> 00:32:09.679
+Ralph: you know, integrating the Python bindings in there, and… And dealing with the,
+
+233
+00:32:10.520 --> 00:32:18.950
+Ralph: You know, like, for example, I've taken the attributes and I'm breaking them off into their own little RST snippets, so then I can just include those.
+
+234
+00:32:19.400 --> 00:32:25.150
+Ralph: Kind of like we did in the… In the text document,
+
+235
+00:32:25.680 --> 00:32:33.069
+Ralph: That makes it really easy, then, to, you know, make sure that any notations and changes get reflected everywhere.
+
+236
+00:32:36.220 --> 00:32:44.070
+Ralph: And I don't think that, you know, generating an RST out of the text is going to do any of that. I think it's just going to generate
+
+237
+00:32:44.190 --> 00:32:46.409
+Ralph: flat. This is what it said.
+
+238
+00:32:46.730 --> 00:32:48.070
+Aurelien Bouteiller: Yep, yep.
+
+239
+00:32:48.270 --> 00:32:54.039
+Ralph: So… So I think doing it this other way, it's more… it's gonna take more time.
+
+240
+00:32:54.530 --> 00:32:59.019
+Ralph: But it is forcing some review, and I think the review is good.
+
+241
+00:32:59.410 --> 00:33:07.540
+Ralph: It's not propo… pro… It's not trying to tell people this is the standard.
+
+242
+00:33:07.920 --> 00:33:16.220
+Ralph: That doesn't… there's no thing in there about that. It's just… it's the documentation of the library at that point in time.
+
+243
+00:33:17.130 --> 00:33:23.899
+Ralph: What I don't know is if the standard is going… I won't… well, dormant.
+
+244
+00:33:24.410 --> 00:33:27.950
+Ralph: Dormant, but not dead.
+
+245
+00:33:29.280 --> 00:33:32.010
+Ralph: Are people going to look at this and say, oh, well.
+
+246
+00:33:32.940 --> 00:33:34.819
+Ralph: the only thing I need to look at is…
+
+247
+00:33:35.220 --> 00:33:39.380
+Ralph: they are as the Read the Docs pages off the library.
+
+248
+00:33:39.690 --> 00:33:43.390
+Ralph: And the standard's no longer relevant.
+
+249
+00:33:44.130 --> 00:33:49.580
+Ralph: And that's a real risk, but I don't know how to resolve that.
+
+250
+00:33:53.570 --> 00:33:56.819
+Aurelien Bouteiller: Yes, it is a risk, but also, I mean.
+
+251
+00:33:57.160 --> 00:34:02.170
+Aurelien Bouteiller: Okay, it might not be a massive problem as long as…
+
+252
+00:34:02.980 --> 00:34:07.340
+Aurelien Bouteiller: Everything that is not the same as the standard is marked.
+
+253
+00:34:07.440 --> 00:34:16.069
+Aurelien Bouteiller: Right? We say we have PMIX 6, the standard, and then everything that's departure from the standard, we mark as… this is an addition, this is…
+
+254
+00:34:16.780 --> 00:34:21.759
+Aurelien Bouteiller: something that behaves slightly differently. And then it could be an incubation for when, if.
+
+255
+00:34:22.100 --> 00:34:24.300
+Aurelien Bouteiller: The startup becomes more active again.
+
+256
+00:34:26.070 --> 00:34:32.990
+Ralph: Yeah, I don't think the library contradicts the standard anywhere, and I don't imagine why I would ever do that.
+
+257
+00:34:33.179 --> 00:34:39.419
+Aurelien Bouteiller: Yeah, that's probably something that we would need to think hard on… hard on Rong again about, but yeah.
+
+258
+00:34:39.679 --> 00:34:47.679
+Aurelien Bouteiller: The expectation is that there would be some extra stuff that is not in the standard, and I think that's fine. It could even be seen as incubation for
+
+259
+00:34:48.329 --> 00:34:53.239
+Aurelien Bouteiller: You know, when we have enough of these things, it might be… make sense to revive the standard effort, but…
+
+260
+00:34:56.349 --> 00:35:02.999
+Aurelien Bouteiller: Yeah, so I think the real kicker for me is that we should be able to mark these things, like, identify them.
+
+261
+00:35:03.000 --> 00:35:03.670
+Ralph: Okay.
+
+262
+00:35:03.670 --> 00:35:05.609
+Aurelien Bouteiller: And then it would be enough.
+
+263
+00:35:06.560 --> 00:35:13.650
+Ralph: I'll tell you what I'll do is, let me… let me try… And see how that works.
+
+264
+00:35:13.890 --> 00:35:20.780
+Ralph: when I have a suitable, you know, beta version, I will…
+
+265
+00:35:21.030 --> 00:35:27.649
+Ralph: I mean, everything that gets into Pimix Master goes on to… Read the docs.
+
+266
+00:35:27.940 --> 00:35:31.700
+Ralph: For the, quote, latest, version.
+
+267
+00:35:32.150 --> 00:35:37.079
+Ralph: Let me pass a pointer, a link to that.
+
+268
+00:35:37.340 --> 00:35:43.230
+Ralph: And have people take a look at it, and then, you know, we can talk about it, see what people think.
+
+269
+00:35:45.820 --> 00:35:57.029
+Ralph: I'll try maybe not necessarily to com… it's not… I'm not gonna do them all, and then ask you. Let me do a couple of them where… where things like this might appear.
+
+270
+00:35:59.200 --> 00:36:07.189
+Ralph: Yeah, probably PimixInit is probably one of the main ones, and ServerInit might be another, where there's some of these kind of changes.
+
+271
+00:36:07.570 --> 00:36:12.939
+Ralph: Let me try and do those so we can see what the marking might look like.
+
+272
+00:36:13.140 --> 00:36:17.769
+Ralph: And, and then I'll send you guys a link, and you can take a look and…
+
+273
+00:36:17.890 --> 00:36:19.399
+Ralph: And we can go from there.
+
+274
+00:36:19.630 --> 00:36:21.360
+Aurelien Bouteiller: That sounds good to me.
+
+275
+00:36:23.340 --> 00:36:25.490
+Ralph: Anybody else got any thoughts on it?
+
+276
+00:36:30.590 --> 00:36:33.290
+Ralph: I mean, what I really don't want to do is…
+
+277
+00:36:35.200 --> 00:36:38.850
+Ralph: to create an impression that I'm…
+
+278
+00:36:40.010 --> 00:36:41.370
+Ralph: How do you want to put it?
+
+279
+00:36:44.500 --> 00:36:53.129
+Ralph: decreasing my… the… how do you put… I don't know how the best way to put it is, but, you know, that somehow I'm… I'm… I'm…
+
+280
+00:36:53.820 --> 00:37:00.419
+Ralph: poo-pooing, if you will, all the effort people put into the standard. I'm really not. I appreciate it a great deal.
+
+281
+00:37:00.710 --> 00:37:03.700
+Ralph: I just… I'm trying to find a way to…
+
+282
+00:37:04.480 --> 00:37:12.520
+Ralph: you know, bring… bring what looks like, you know, bringing the Pemex, Perte, and standard projects to a…
+
+283
+00:37:13.610 --> 00:37:17.360
+Ralph: a point of… of closure.
+
+284
+00:37:17.950 --> 00:37:24.940
+Ralph: Where… what's there is basically… Stable, it may not be complete, the standard at least.
+
+285
+00:37:25.180 --> 00:37:29.360
+Ralph: The library, at least, is stable. It's been reasonably bug-proofed.
+
+286
+00:37:29.690 --> 00:37:36.500
+Ralph: And… And then, you know, it can just… Sit there.
+
+287
+00:37:36.920 --> 00:37:44.749
+Ralph: Maybe minor changes come along now and then, but basically, it's okay if it's at a stable point.
+
+288
+00:37:45.490 --> 00:37:50.850
+Ralph: And that doesn't mean that… You know, that we're… Putting the,
+
+289
+00:37:51.060 --> 00:38:00.589
+Ralph: The effort involved at a lower, you know, or not holding it in as much esteem as we did during the time when everybody was busy.
+
+290
+00:38:00.790 --> 00:38:04.029
+Ralph: It's just a reality of… of the…
+
+291
+00:38:04.570 --> 00:38:10.120
+Ralph: energy and interests of the participating parties. So, I hope that's clear.
+
+292
+00:38:13.650 --> 00:38:24.710
+Aurelien Bouteiller: Yeah, it looked like when you say it's gonna be, at a closure or whatever, but yeah, I understand the meaning, like, it should be on autopilot, and we should just be monitoring that it's flying correctly.
+
+293
+00:38:26.130 --> 00:38:28.830
+Ralph: Yeah, you know, it's like auto tools, right?
+
+294
+00:38:28.830 --> 00:38:30.139
+Aurelien Bouteiller: Auto tools…
+
+295
+00:38:30.840 --> 00:38:37.240
+Aurelien Bouteiller: We're happy with where we're at, and as long as it's not broken, we just, like, we leave it as is, and if it's broken, we intervene.
+
+296
+00:38:37.240 --> 00:38:38.960
+Ralph: Yeah, exactly.
+
+297
+00:38:41.100 --> 00:38:54.009
+Ralph: You know, and this is becoming more and more common. H.W. Loke has kind of gone into that mode, because Breeze has been promoted and doing other things now, and so it's going to be another release coming along here, I guess, sometime this year, but…
+
+298
+00:38:54.820 --> 00:38:59.749
+Ralph: You know, it's… the energy level is way down from where it was.
+
+299
+00:39:00.120 --> 00:39:02.830
+Ralph: LibEvent's been idle for 5 years now.
+
+300
+00:39:03.020 --> 00:39:10.160
+Ralph: you know, so it's a common thing for open source software to go through this.
+
+301
+00:39:10.870 --> 00:39:16.910
+Ralph: So it's not like there's anything unusual here. It's just a question of how do you get to a stable point?
+
+302
+00:39:17.370 --> 00:39:24.110
+Ralph: And I think… Releasing 6.0 with a standard, sounds like the right thing to do.
+
+303
+00:39:24.590 --> 00:39:32.259
+Ralph: And then, you know, letting that… letting that stay as the stable point, and then we'll see what happens with the libraries.
+
+304
+00:39:38.640 --> 00:39:42.450
+Ralph: Norbert, you haven't said a word.
+
+305
+00:39:43.830 --> 00:39:49.010
+Norbert Eicker: No, I'm just listening. But it's… it all sounds reasonable.
+
+306
+00:39:51.320 --> 00:39:54.540
+Ralph: Isaias, you… There's any…
+
+307
+00:39:54.540 --> 00:39:57.260
+Isaias (TUM): No, I'm actually just trying to…
+
+308
+00:39:58.970 --> 00:40:05.510
+Isaias (TUM): Basically, commit some time to help you out with keeping the library in good shape.
+
+309
+00:40:07.230 --> 00:40:13.059
+Isaias (TUM): I would… I have been discussing with Dominic and so on, but basically we want to help you.
+
+310
+00:40:13.980 --> 00:40:16.140
+Ralph: Well, I appreciate that. That would be great.
+
+311
+00:40:16.520 --> 00:40:27.919
+Isaias (TUM): The thing is, we also need the features that we want. I think we are pretty close to having things to experiment with, because we need, for example, Party with our rather…
+
+312
+00:40:28.440 --> 00:40:38.400
+Isaias (TUM): Let's say, larger coverage of the standards that we can actually test and verify and help out identifying issues and solving them, right?
+
+313
+00:40:38.710 --> 00:40:39.220
+Ralph: Yep.
+
+314
+00:40:39.220 --> 00:40:40.220
+Isaias (TUM): And…
+
+315
+00:40:40.800 --> 00:40:48.080
+Ralph: So, from my side, the blocker has been that I've been working more with the way SLARN works for a long time.
+
+316
+00:40:48.510 --> 00:40:54.209
+Isaias (TUM): And so, I'm gonna be picking up a party together with Dominic.
+
+317
+00:40:54.750 --> 00:41:00.690
+Ralph: Okay. And that should help out, because the staffing in Slum, you know, is not very comprehensive.
+
+318
+00:41:03.260 --> 00:41:04.210
+Isaias (TUM): Yeah, yeah.
+
+319
+00:41:04.450 --> 00:41:05.360
+Isaias (TUM): Right.
+
+320
+00:41:05.820 --> 00:41:09.919
+Ralph: Yeah, well, yeah, it's true. I've been having conversations with
+
+321
+00:41:10.600 --> 00:41:14.289
+Ralph: Several organizations that are quite large, and…
+
+322
+00:41:14.830 --> 00:41:22.340
+Ralph: Talking about, you know, well, the only thing out there that has, you know, full coverage of the PIMEX standard
+
+323
+00:41:22.720 --> 00:41:34.110
+Ralph: And full runtime support for all of the MPI standard is per day. Now, I don't know about power station, so I can't comment there, but…
+
+324
+00:41:34.390 --> 00:41:36.209
+Norbert Eicker: No, it's not complete.
+
+325
+00:41:37.440 --> 00:41:45.580
+Ralph: So, you know, HPE slash Cray, you know, they don't… they do… well, as long as the…
+
+326
+00:41:46.050 --> 00:41:52.569
+Ralph: national labs over here in the States. As long as they keep putting on their RFPs.
+
+327
+00:41:52.780 --> 00:41:56.519
+Ralph: that they only require MPI2 minus dynamics.
+
+328
+00:41:57.280 --> 00:42:05.500
+Ralph: you know, Cray and Slurm are not motivated to expand their coverage of the MPI standard.
+
+329
+00:42:06.180 --> 00:42:10.600
+Ralph: I mean, I've had this conversation now with both sides over the last few weeks.
+
+330
+00:42:10.900 --> 00:42:21.009
+Ralph: both of those guys, it's the same situation. It's just, as long as that's… those are our biggest customers, as long as those guys say that's what they want.
+
+331
+00:42:21.340 --> 00:42:25.310
+Ralph: We're not extending it unless a specific customer
+
+332
+00:42:25.460 --> 00:42:30.090
+Ralph: cuts a contract for a specific MPI feature.
+
+333
+00:42:30.610 --> 00:42:37.010
+Aurelien Bouteiller: So now there's a new… there's a new alley for these, dynamic features coming in.
+
+334
+00:42:37.120 --> 00:42:45.050
+Aurelien Bouteiller: not from MPI, because I don't think this is very relevant for MPI. Well, somewhat relevant, but not… not very relevant.
+
+335
+00:42:45.430 --> 00:42:54.100
+Aurelien Bouteiller: The AI workloads are using dynamic dispatching a lot more than MPI or scientific workloads do.
+
+336
+00:42:54.750 --> 00:43:03.819
+Aurelien Bouteiller: And they use Slurm as the main deployment system, or the Torch one is only for deploying on node. They need another deployer for multi-node.
+
+337
+00:43:04.280 --> 00:43:05.989
+Aurelien Bouteiller: Most of the time, it's slow.
+
+338
+00:43:07.160 --> 00:43:07.729
+Aurelien Bouteiller: Slow me.
+
+339
+00:43:07.730 --> 00:43:08.189
+Ralph: It was a slur.
+
+340
+00:43:08.190 --> 00:43:08.580
+Aurelien Bouteiller: Makes.
+
+341
+00:43:08.580 --> 00:43:10.970
+Ralph: Slurm doesn't do dynamic spawn.
+
+342
+00:43:11.230 --> 00:43:18.529
+Aurelien Bouteiller: They don't, but I think this is, that might come as a requirement or request, because of that direction.
+
+343
+00:43:19.680 --> 00:43:21.550
+Ralph: Yeah, I know that,
+
+344
+00:43:22.630 --> 00:43:33.480
+Ralph: there had been some pressure to use MPI run to launch the AI jobs because of the dynamic support, and then they wrote their own
+
+345
+00:43:34.030 --> 00:43:35.130
+Ralph: Torch Run.
+
+346
+00:43:35.610 --> 00:43:37.440
+Ralph: Which is fine.
+
+347
+00:43:37.690 --> 00:43:44.479
+Ralph: I know that the Kubernetes guys are actively building PIMX support into Kubernetes.
+
+348
+00:43:44.870 --> 00:43:49.529
+Ralph: Because of the dynamics, and they're using
+
+349
+00:43:50.130 --> 00:43:53.569
+Ralph: predominantly per tag as the runtime
+
+350
+00:43:54.080 --> 00:44:02.519
+Ralph: Usually it's a shim to something like Slurm, so the Slurm scheduler will do the allocation, and then they run Perte underneath, and then Kubernetes underneath that.
+
+351
+00:44:03.240 --> 00:44:09.050
+Ralph: So it's out there, and being used. I…
+
+352
+00:44:10.100 --> 00:44:13.149
+Ralph: I've been disappointed because I thought
+
+353
+00:44:13.390 --> 00:44:20.820
+Ralph: Some of that interest might turn into A willingness to contribute?
+
+354
+00:44:23.250 --> 00:44:24.480
+Aurelien Bouteiller: So one of the problems
+
+355
+00:44:24.870 --> 00:44:34.150
+Aurelien Bouteiller: AI framework is that they implement everything themselves. They are implemented badly. Like, we would have done that, like, 25 years ago, but they do everything themselves.
+
+356
+00:44:34.420 --> 00:44:35.220
+Ralph: Yeah.
+
+357
+00:44:35.470 --> 00:44:43.240
+Ralph: I remember back in the 90s when I… But when data analytics Was… was a big deal.
+
+358
+00:44:43.440 --> 00:44:50.129
+Ralph: And, you know, I actually gave a presentation at a conference about how
+
+359
+00:44:50.890 --> 00:45:05.649
+Ralph: how it happened, that there was this divergence between the MPI world infrastructure and the data analytics infrastructure, largely because the MPI infrastructure had told them to go get lost when they came and asked for support.
+
+360
+00:45:06.410 --> 00:45:11.440
+Ralph: In the runtimes, and so they had developed their own.
+
+361
+00:45:12.160 --> 00:45:21.140
+Ralph: And that created this problem, just like we're seeing today with AI, where it's almost impossible to run these things on the same
+
+362
+00:45:23.370 --> 00:45:24.500
+Ralph: Same metal.
+
+363
+00:45:25.380 --> 00:45:29.369
+Ralph: Because the runtimes are so antithetical to each other.
+
+364
+00:45:30.020 --> 00:45:34.950
+Ralph: And Intel actually had hired me to… to…
+
+365
+00:45:35.270 --> 00:45:42.959
+Ralph: bring those back together, and so I actually had modified what was in Orte, Now, per day.
+
+366
+00:45:43.360 --> 00:45:52.339
+Ralph: to directly support data analytics. So you could ask, you know, give it mapReduce operations and stuff, and it knew how to support that and deal with it.
+
+367
+00:45:52.540 --> 00:45:57.939
+Ralph: And then Intel actually Distributed that for a while until they decided to
+
+368
+00:45:58.130 --> 00:46:04.190
+Ralph: Like they always did with software, you know, is, oh, this was fun for a while, but then they got out of it.
+
+369
+00:46:04.820 --> 00:46:10.869
+Ralph: Sold it, created, or merged it with some cloud company, I forget their name.
+
+370
+00:46:11.360 --> 00:46:15.950
+Ralph: Which promptly died over the years, and and it went away.
+
+371
+00:46:16.200 --> 00:46:23.349
+Ralph: Similar thing with the AI guys now is, you know, that it's always more fun to recreate the wheel.
+
+372
+00:46:23.830 --> 00:46:26.359
+Ralph: And that's what they've done.
+
+373
+00:46:26.780 --> 00:46:27.550
+Ralph: But…
+
+374
+00:46:28.130 --> 00:46:40.260
+Ralph: you know, they create these schisms, and then everybody gets upset at the business level when you sit there going, wait a minute, what do you mean I gotta buy a new cluster just to run the stupid AI thing? Why can't it run on this cluster? The answer is, well, it can't.
+
+375
+00:46:41.220 --> 00:46:45.689
+Ralph: Which is why, of course, businesses today
+
+376
+00:46:45.940 --> 00:46:53.300
+Ralph: the move is to move a… is to, drop AI out of the standard business environments, because
+
+377
+00:46:53.630 --> 00:46:59.190
+Ralph: it's a big investment in hardware and everything, and they're not seeing any return on it, so…
+
+378
+00:46:59.620 --> 00:47:05.170
+Ralph: Outside of data centers, It's… it's fading.
+
+379
+00:47:06.290 --> 00:47:21.509
+Ralph: But that doesn't change things. So, sorry, it's a bit of a rant of mine, because I've spent the last several weeks talking with organizations that are all expressing that frustration, and it's like, geez, guys, we could have solved this, but I understand the problem.
+
+380
+00:47:22.030 --> 00:47:26.070
+Ralph: And I understand why you're making that business decision.
+
+381
+00:47:28.940 --> 00:47:38.230
+Ralph: Anyway, so I don't know where Pimix and Perte are gonna go. There's people talking about it, thinking about it, but I don't have any commitments, and so…
+
+382
+00:47:38.520 --> 00:47:43.029
+Ralph: Until I do, I'm… and this is your last bullet, I mean.
+
+383
+00:47:43.030 --> 00:47:50.449
+Aurelien Bouteiller: Yeah, as you know, the OpenMPI crew has a plan for maintaining Perte, at least the version of Perte.
+
+384
+00:47:51.480 --> 00:47:54.530
+Ralph: Well, they have a fork of perte.
+
+385
+00:47:54.750 --> 00:48:04.350
+Ralph: I have yet to see one single person address a runtime-related issue on the OpenMPI mailing list other than me.
+
+386
+00:48:05.000 --> 00:48:05.780
+Aurelien Bouteiller: Alright.
+
+387
+00:48:06.770 --> 00:48:14.160
+Ralph: So, I don't believe OpenMPI has a solution to the runtime support. I think they…
+
+388
+00:48:14.300 --> 00:48:19.519
+Ralph: They want to believe they do, but it's one of those things of, well, we have the infrastructure to do it.
+
+389
+00:48:19.700 --> 00:48:22.309
+Ralph: But there isn't anybody who's actually going to touch it.
+
+390
+00:48:23.050 --> 00:48:25.130
+Ralph: Which is the way it's been for 20 years.
+
+391
+00:48:25.360 --> 00:48:28.680
+Ralph: So… I don't see it changing.
+
+392
+00:48:29.580 --> 00:48:30.770
+Ralph: But…
+
+393
+00:48:31.080 --> 00:48:40.229
+Ralph: you know, we'll see. Like I said, people are talking, and, you know, Isaiah, I'd be happy to hear whatever you and Dominic think, when you get a chance, but…
+
+394
+00:48:40.650 --> 00:48:41.800
+Ralph: I'm hopeful.
+
+395
+00:48:42.920 --> 00:48:43.450
+Ralph: But…
+
+396
+00:48:43.450 --> 00:48:58.130
+Aurelien Bouteiller: So I was actually bringing that next agenda item exactly for that reason, time frame for getting release manager on open PMIX, right? Not on the standard, like, this is actually implementation work. I think we should move or shift or wait.
+
+397
+00:48:58.880 --> 00:49:01.329
+Aurelien Bouteiller: Towards the implementation support.
+
+398
+00:49:02.760 --> 00:49:11.640
+Aurelien Bouteiller: And one of the things Ralph was discussing is that we need, or Ralph, Tomas, and myself, we were discussing, is that we need to have some sort of release managers for…
+
+399
+00:49:12.290 --> 00:49:17.879
+Aurelien Bouteiller: For the LTS release and for the mainline releases that we will be doing.
+
+400
+00:49:20.350 --> 00:49:21.450
+Aurelien Bouteiller: So, yeah.
+
+401
+00:49:21.490 --> 00:49:29.530
+Isaias (TUM): But back to the point that Ralph made, so I think it's a good approach to have this documentation in the library.
+
+402
+00:49:29.720 --> 00:49:42.060
+Isaias (TUM): And that would also allow you to be more proactive, a little bit more flexible, and then the task of matching the library to the standard can be done by the communities, right? Either the work groups or directly here.
+
+403
+00:49:43.240 --> 00:49:48.369
+Isaias (TUM): So I think that's fine, because the most important thing is to get the system software working.
+
+404
+00:49:48.560 --> 00:49:52.610
+Isaias (TUM): So you wouldn't… you wouldn't want to be hobbled by…
+
+405
+00:49:53.760 --> 00:49:58.450
+Isaias (TUM): block because you're not sure whether it will match the standard or anything like that, right?
+
+406
+00:49:59.110 --> 00:50:04.349
+Isaias (TUM): I think that's a good approach, and it should help Ralph deal with the complexity here.
+
+407
+00:50:07.690 --> 00:50:10.869
+Isaias (TUM): Or, say, simplify, right? Right.
+
+408
+00:50:12.660 --> 00:50:15.119
+Norbert Eicker: Yeah, so to take a step back,
+
+409
+00:50:15.870 --> 00:50:31.610
+Norbert Eicker: So I'm not as pessimistic as Ralph concerning, yeah, dynamic scheduling and stuff like that. So the, the, the Synergies project here over in Europe, so our plan is to actually, yeah.
+
+410
+00:50:31.960 --> 00:50:39.310
+Norbert Eicker: extend Flux in a way that it, yeah, gets proper PIMIC support.
+
+411
+00:50:39.860 --> 00:50:43.409
+Norbert Eicker: And then, of course, we have the…
+
+412
+00:50:43.830 --> 00:50:51.469
+Norbert Eicker: engagement of especially Sonya from Patek in the… the… Mpi forum.
+
+413
+00:50:51.520 --> 00:50:53.759
+Ralph: In order to, yeah.
+
+414
+00:50:53.760 --> 00:50:58.870
+Norbert Eicker: Also, yeah, extend MPI in a way that it gets more flexible.
+
+415
+00:51:00.030 --> 00:51:01.100
+Ralph: You know, I, I…
+
+416
+00:51:01.910 --> 00:51:11.510
+Ralph: I apologize, I'm actually not that pessimistic about dynamics in MPI World, because there's been so much research published on it.
+
+417
+00:51:12.050 --> 00:51:17.089
+Ralph: And what I'm not sure of is the path from
+
+418
+00:51:17.710 --> 00:51:28.680
+Ralph: research and publications into production, you know, because it's hard to… it's hard to push that in.
+
+419
+00:51:28.950 --> 00:51:33.580
+Ralph: I think the Barcelona guys sound like they're trying to do that.
+
+420
+00:51:34.150 --> 00:51:37.160
+Ralph: I thought that the…
+
+421
+00:51:38.060 --> 00:51:44.339
+Ralph: The, nurse guys out here were gonna do that, but that… that went away.
+
+422
+00:51:44.510 --> 00:51:47.800
+Ralph: Because the people that were pushing for it left.
+
+423
+00:51:48.290 --> 00:51:50.580
+Ralph: So…
+
+424
+00:51:51.760 --> 00:51:59.100
+Ralph: So I… if I have any… I don't have any doubts that it's going to happen, I just… I don't personally…
+
+425
+00:51:59.460 --> 00:52:05.240
+Ralph: know the path to getting it into production. I think somebody has to step up and say.
+
+426
+00:52:05.950 --> 00:52:11.570
+Ralph: okay, it's not slurm, it's not… it's not… pray.
+
+427
+00:52:12.050 --> 00:52:14.280
+Ralph: But we have something that works.
+
+428
+00:52:14.530 --> 00:52:19.720
+Ralph: to support it. Maybe it's perte, maybe it's… it's Parastation, I don't know, but it's…
+
+429
+00:52:19.960 --> 00:52:26.700
+Ralph: It's something other than those two, because those two are so reactive, that,
+
+430
+00:52:26.850 --> 00:52:35.089
+Ralph: it's hard to see them taking this step. The only thing I will say that's uncertain yet is what NVIDIA's plans are, because…
+
+431
+00:52:35.430 --> 00:52:39.109
+Ralph: You know, big corporations tend to be strategic, not reactive.
+
+432
+00:52:39.670 --> 00:52:45.329
+Ralph: You know, they like the CEOs, the managers like their 5-year roadmaps.
+
+433
+00:52:45.800 --> 00:52:54.089
+Ralph: And so it's not clear yet what's going to happen to Slurm in NVIDIA. So it may turn out that they move forward.
+
+434
+00:52:56.200 --> 00:53:11.249
+Norbert Eicker: Yeah, so what… so we… in preparation of the Synergies project, so this is where… where these activities are located in. So we, we, yeah, did some kind of investigation, and so we were…
+
+435
+00:53:11.680 --> 00:53:22.940
+Norbert Eicker: not really convinced that the slump pass is a viable way to go, because, well, at that time it was still SCADMD, so they seemed not to be interested at all.
+
+436
+00:53:23.150 --> 00:53:30.530
+Norbert Eicker: In order to accept Community, developments, into their source code.
+
+437
+00:53:31.630 --> 00:53:46.809
+Norbert Eicker: And, so for that reason, yeah, we reached out to the Flux people, and they agreed to accept changes. And our impression was that the basis is way more flexible than
+
+438
+00:53:47.080 --> 00:53:49.889
+Norbert Eicker: what Slurum became in the meantime.
+
+439
+00:53:49.890 --> 00:53:56.050
+Isaias (TUM): Yeah, this is what I wanted to say, Norbert. So, I think that changing the codebase of Slurm is a rather…
+
+440
+00:53:56.640 --> 00:53:59.449
+Isaias (TUM): I… I… I'm speculating it may be…
+
+441
+00:53:59.940 --> 00:54:03.569
+Isaias (TUM): as much work as just writing something from scratch. That's how…
+
+442
+00:54:04.100 --> 00:54:08.479
+Isaias (TUM): how many changes… it's crazy the amount of changes that we need to do to…
+
+443
+00:54:08.490 --> 00:54:09.180
+Norbert Eicker: Yeah.
+
+444
+00:54:09.520 --> 00:54:11.339
+Isaias (TUM): Do things more dynamic.
+
+445
+00:54:11.900 --> 00:54:14.770
+Isaias (TUM): And, that's probably… that's probably the blocker, right?
+
+446
+00:54:15.850 --> 00:54:26.620
+Norbert Eicker: Yeah, and, so, yeah, so Synergies decided to go the flux way, and, so, so one item there is that we are aware that the
+
+447
+00:54:26.900 --> 00:54:39.709
+Norbert Eicker: PIMIC support is pretty poor, but our plan is to, yeah, to kind of enhance it, and this will be one of the contributions that we plan to put into Flux.
+
+448
+00:54:39.710 --> 00:54:40.370
+Ralph: Cool.
+
+449
+00:54:41.050 --> 00:54:45.430
+Isaias (TUM): And their position is much more willing, right?
+
+450
+00:54:45.620 --> 00:54:47.400
+Norbert Eicker: So that's, that's very good.
+
+451
+00:54:48.310 --> 00:54:53.870
+Ralph: Yeah, Jim… Jim Garlick has never… oppose Pimix.
+
+452
+00:54:54.110 --> 00:55:02.359
+Ralph: he's always… when I've dealt with him, and I haven't talked to Jim in years. I don't even know if he's still there, but I assume he is.
+
+453
+00:55:02.970 --> 00:55:10.630
+Ralph: His attitude was always, look, if somebody wants to contribute it, that's great. We're happy to have it. It's just, I can't justify
+
+454
+00:55:11.070 --> 00:55:14.020
+Ralph: With my budget, putting somebody on
+
+455
+00:55:15.080 --> 00:55:19.489
+Ralph: on it to do the work, to do the development work. Yeah.
+
+456
+00:55:19.770 --> 00:55:25.589
+Ralph: And I… I couldn't… I mean, in my position, it's a delicate
+
+457
+00:55:26.130 --> 00:55:37.240
+Ralph: balancing act, because if I am seen to suddenly start working on Flux, I assure you Altair and SCIDMD will be on my case in a heartbeat.
+
+458
+00:55:38.160 --> 00:55:39.420
+Ralph: Right.
+
+459
+00:55:39.570 --> 00:55:40.080
+Ralph: Just like.
+
+460
+00:55:40.080 --> 00:55:40.440
+Norbert Eicker: Like.
+
+461
+00:55:40.440 --> 00:55:48.760
+Ralph: When we worked on Slurm, remember Isaiah, you and I did a fork of Slurm, and we're trying to do some work on it back at the early days of your project.
+
+462
+00:55:48.760 --> 00:55:50.139
+Isaias (TUM): Yeah, everything.
+
+463
+00:55:50.140 --> 00:55:50.590
+Ralph: I had…
+
+464
+00:55:50.590 --> 00:55:51.050
+Isaias (TUM): Right?
+
+465
+00:55:51.050 --> 00:55:55.060
+Ralph: I had Altair on my phone the next day.
+
+466
+00:55:56.010 --> 00:56:00.440
+Ralph: Giving me a hell of a time about picking winners and losers.
+
+467
+00:56:00.920 --> 00:56:02.979
+Isaias (TUM): I see, yes, I remember that.
+
+468
+00:56:02.980 --> 00:56:09.350
+Ralph: Yeah, so… So, like I told Jim, this is several years back, I said, I… I would…
+
+469
+00:56:09.700 --> 00:56:12.229
+Ralph: I would love to do it.
+
+470
+00:56:12.460 --> 00:56:14.290
+Ralph: I… I simply can't.
+
+471
+00:56:14.520 --> 00:56:25.400
+Ralph: And and so that's my… but I'd be happy to… I can provide advice, I can provide, you know, patches or so if necessary, or if it would help.
+
+472
+00:56:25.600 --> 00:56:31.730
+Ralph: I just can't be seen as the person that's motivating it.
+
+473
+00:56:32.280 --> 00:56:32.850
+Norbert Eicker: Sure.
+
+474
+00:56:33.860 --> 00:56:34.490
+Ralph: So…
+
+475
+00:56:35.640 --> 00:56:50.139
+Norbert Eicker: So, my view on these, yeah, more dynamic features is, yeah, of course there are these very high-level research activities in the MPI context.
+
+476
+00:56:50.460 --> 00:56:53.140
+Norbert Eicker: But… and they, they…
+
+477
+00:56:53.480 --> 00:57:00.510
+Norbert Eicker: Might create some prototypes that, yeah, show that there is some benefit, and that it works in principle.
+
+478
+00:57:00.650 --> 00:57:13.330
+Norbert Eicker: But of course, you have to reach through all the layers, right? So you have to modify the MPI, and especially the MPI runtime, so that you have an MPI runtime
+
+479
+00:57:13.560 --> 00:57:19.250
+Norbert Eicker: Which is not considering that there is a static MPI con world.
+
+480
+00:57:19.480 --> 00:57:30.070
+Norbert Eicker: So, yeah, but the session activities lead into this direction. But then, of course, you need all the layers underneath, right?
+
+481
+00:57:30.070 --> 00:57:30.710
+Ralph: Right.
+
+482
+00:57:31.010 --> 00:57:37.220
+Norbert Eicker: And, yeah, and this is what we… try to… Yeah, I…
+
+483
+00:57:37.360 --> 00:57:41.280
+Norbert Eicker: At least try to implement in the Synergies project.
+
+484
+00:57:41.860 --> 00:57:42.320
+Ralph: Cool.
+
+485
+00:57:42.320 --> 00:57:54.749
+Norbert Eicker: So, let's see how far we get, but, so our take on that is, so as long as there is no support from the lower layers, there will be no uptake.
+
+486
+00:57:54.800 --> 00:57:58.510
+Ralph: from the… the… the application developers, because they… Right.
+
+487
+00:57:58.520 --> 00:58:04.539
+Norbert Eicker: Yeah, for sure say, oh, well, nice idea, but how… where can I run that?
+
+488
+00:58:04.770 --> 00:58:13.169
+Ralph: Yeah, that's… that's the catch that I've always run into. It's, this is great, but my cluster doesn't support it. And it's like, yeah.
+
+489
+00:58:13.360 --> 00:58:18.660
+Ralph: That's actually why Curtite, originally got its foothold. I,
+
+490
+00:58:18.870 --> 00:58:23.259
+Ralph: I was explaining this to one of the organizations earlier this week, in fact.
+
+491
+00:58:23.920 --> 00:58:29.780
+Ralph: That… you know, the… the issue… Perte, I originally wrote Perte just as a…
+
+492
+00:58:30.650 --> 00:58:38.800
+Ralph: a development platform for Pimix, because I needed something that would run Pimix, you know, so I could do it. And then…
+
+493
+00:58:39.390 --> 00:58:45.980
+Ralph: I suddenly got this note from the, manager of Blue Waters.
+
+494
+00:58:46.200 --> 00:58:49.690
+Ralph: The big, you know, cray cluster in the…
+
+495
+00:58:49.690 --> 00:58:50.330
+Norbert Eicker: Yep.
+
+496
+00:58:50.730 --> 00:58:54.540
+Ralph: And, and they were running it.
+
+497
+00:58:54.870 --> 00:59:08.379
+Ralph: they'd… they'd heard about it somehow, they downloaded it, they were running it as a shim underneath Cray, because it supported CommSpawn, and another, you know, Connect Accept and things like that.
+
+498
+00:59:08.490 --> 00:59:10.009
+Ralph: Gray doesn't support.
+
+499
+00:59:10.630 --> 00:59:17.270
+Ralph: And so, so that's where it was actually first deployed, and then it sort of spread…
+
+500
+00:59:17.650 --> 00:59:26.230
+Ralph: around the world, basically, from there on cray machines. And it still is, actually, pretty standardly used on cray machines as a shim.
+
+501
+00:59:26.700 --> 00:59:28.550
+Aurelien Bouteiller: under Alps or PALS.
+
+502
+00:59:28.550 --> 00:59:30.819
+Ralph: Take your chew, your poison, and…
+
+503
+00:59:31.250 --> 00:59:36.750
+Ralph: And that's its primary use today, other than as OpenMPI's runtime.
+
+504
+00:59:39.380 --> 00:59:49.390
+Ralph: But that's why, was because people that developed these dynamic programs had a way of running them, even on these machines that don't support it, whether it be Slurm or PALPS and PALs, doesn't matter.
+
+505
+00:59:50.300 --> 00:59:54.700
+Ralph: So I think there's still a use for it.
+
+506
+00:59:55.350 --> 00:59:57.100
+Ralph: In those cases.
+
+507
+00:59:57.930 --> 01:00:03.329
+Ralph: We'll see what happens with flux. I think that's a good place to… for what you're trying to do.
+
+508
+01:00:03.660 --> 01:00:11.599
+Ralph: But I… I don't know, there's… there doesn't seem to be the swelling of uptake of flux
+
+509
+01:00:11.930 --> 01:00:14.670
+Ralph: that I know Livermore had hoped to see.
+
+510
+01:00:15.450 --> 01:00:16.860
+Ralph: For whatever reason.
+
+511
+01:00:17.040 --> 01:00:21.190
+Ralph: And, so we'll have to see how all that works.
+
+512
+01:00:21.190 --> 01:00:23.210
+Norbert Eicker: This might be the thing that prompts it.
+
+513
+01:00:24.140 --> 01:00:29.930
+Norbert Eicker: Well, the people at the HPC sites running the machines are pretty conservative, that's my impression.
+
+514
+01:00:29.930 --> 01:00:31.440
+Ralph: Yeah, yeah.
+
+515
+01:00:31.700 --> 01:00:32.689
+Ralph: I agree.
+
+516
+01:00:33.060 --> 01:00:35.750
+Ralph: Well, we'll see. All we can do is make it available.
+
+517
+01:00:35.890 --> 01:00:41.620
+Ralph: And then, you know, and then push… the users have to push for it to… to be… to be there.
+
+518
+01:00:42.060 --> 01:00:44.920
+Ralph: Yeah, I think…
+
+519
+01:00:45.190 --> 01:00:52.240
+Ralph: the, the one project I'm gonna be working on, and I'm starting, to work on it,
+
+520
+01:00:53.180 --> 01:00:56.010
+Ralph: Now, actually,
+
+521
+01:00:56.620 --> 01:01:04.969
+Ralph: taking 2 days a week to work on it, is I was asked to help, develop a dynamic… a fully dynamic scheduler, and I had…
+
+522
+01:01:05.100 --> 01:01:09.470
+Ralph: I actually started working on this at the request of Samsung.
+
+523
+01:01:09.620 --> 01:01:13.729
+Ralph: And then that project died for other reasons.
+
+524
+01:01:13.980 --> 01:01:18.490
+Ralph: Samhsa pulled the plug on the whole… on their entire effort.
+
+525
+01:01:19.110 --> 01:01:20.380
+Ralph: But,
+
+526
+01:01:20.800 --> 01:01:29.400
+Ralph: But someone else has asked if I'd be willing to help them to do that. It's the Dynasket project. Isaias, I think you and I talked about it at one point.
+
+527
+01:01:30.210 --> 01:01:38.329
+Isaias (TUM): Yeah, so they… actually, this will coincide with… with our working, you know, almost… it sounds like it's gonna be pretty much the same.
+
+528
+01:01:38.550 --> 01:01:46.799
+Isaias (TUM): So, if you like, we can have a conversation, and also in the… if you are busy the next few weeks, it can be in the next,
+
+529
+01:01:47.900 --> 01:01:50.509
+Isaias (TUM): Workgroup meeting, if you like.
+
+530
+01:01:50.510 --> 01:01:51.080
+Ralph: Sure.
+
+531
+01:01:51.440 --> 01:01:51.920
+Isaias (TUM): Otherwise…
+
+532
+01:01:51.920 --> 01:01:52.399
+Ralph: Either way.
+
+533
+01:01:52.400 --> 01:01:56.930
+Isaias (TUM): Just let me know, and then we can sync up. So it's a good time, actually, for…
+
+534
+01:01:57.070 --> 01:01:58.649
+Isaias (TUM): For us to get involved.
+
+535
+01:01:58.940 --> 01:02:02.149
+Isaias (TUM): Okay. If you want to do it as a more collaborative.
+
+536
+01:02:02.700 --> 01:02:05.199
+Ralph: No, that'd be great. That'd be great.
+
+537
+01:02:05.300 --> 01:02:06.470
+Ralph: the.
+
+538
+01:02:07.070 --> 01:02:15.709
+Isaias (TUM): So I think Howard is also interested, by the way, so I think he's not gonna be contributing anything, because his student is graduating in the next few weeks.
+
+539
+01:02:16.360 --> 01:02:28.939
+Isaias (TUM): But other than that, I think that's the conversation we had at the last meeting, which was only covered in me. But it's essentially to start a scheduler that is simplified and more towards…
+
+540
+01:02:29.330 --> 01:02:32.710
+Isaias (TUM): From the ground up, designed for dynamic scheduling.
+
+541
+01:02:33.060 --> 01:02:39.150
+Ralph: Yeah, okay. Well, Dynosked, developed out of a…
+
+542
+01:02:39.310 --> 01:02:44.320
+Ralph: paper that my friend and I wrote Back in the early aughts.
+
+543
+01:02:44.860 --> 01:02:54.430
+Ralph: About a… a, a Lagrangian… based, receding horizon
+
+544
+01:02:54.880 --> 01:02:57.379
+Ralph: Scheduler with a neural net component.
+
+545
+01:02:57.510 --> 01:02:58.620
+Ralph: In it.
+
+546
+01:02:59.290 --> 01:03:03.949
+Ralph: That kept learning and improving the Lagrangian multipliers.
+
+547
+01:03:04.750 --> 01:03:07.120
+Ralph: and so…
+
+548
+01:03:07.460 --> 01:03:14.809
+Ralph: Basically, this is… this… he has other uses for it than HPC, but it doesn't matter.
+
+549
+01:03:15.040 --> 01:03:17.650
+Ralph: The implementation's the same.
+
+550
+01:03:18.150 --> 01:03:20.800
+Ralph: So anyway, let's go.
+
+551
+01:03:20.800 --> 01:03:27.570
+Isaias (TUM): Let's discuss it, because if we can, if we can share the same goals, or many goals.
+
+552
+01:03:27.570 --> 01:03:30.579
+Ralph: are sufficient, then we can, just…
+
+553
+01:03:30.720 --> 01:03:34.880
+Isaias (TUM): Proceed with development in the same style as OpenPMIX and so on.
+
+554
+01:03:35.170 --> 01:03:35.890
+Ralph: Yeah.
+
+555
+01:03:36.220 --> 01:03:36.710
+Ralph: Okay.
+
+556
+01:03:36.710 --> 01:03:39.390
+Isaias (TUM): The only thing that may be different,
+
+557
+01:03:39.600 --> 01:03:45.180
+Isaias (TUM): Maybe not important for you is, we want to use it as a teaching,
+
+558
+01:03:45.770 --> 01:03:46.280
+Ralph: Sure.
+
+559
+01:03:46.280 --> 01:03:49.559
+Isaias (TUM): And so, what this means is that,
+
+560
+01:03:50.130 --> 01:03:52.779
+Isaias (TUM): Certain things need to be, kept.
+
+561
+01:03:52.960 --> 01:04:00.189
+Isaias (TUM): simple, right? So I don't know if you would need something that is common in production softwares, where you need, like, a
+
+562
+01:04:00.360 --> 01:04:05.730
+Isaias (TUM): Plugin systems for different features, and this is where complexity starts to… to increase.
+
+563
+01:04:06.170 --> 01:04:06.610
+Ralph: Right.
+
+564
+01:04:06.610 --> 01:04:11.180
+Isaias (TUM): Maybe we can separate it in a core, right?
+
+565
+01:04:11.920 --> 01:04:19.420
+Isaias (TUM): The more… more… or keep the complexity… the complexity model arise, and that will be acceptable, right?
+
+566
+01:04:19.850 --> 01:04:26.229
+Isaias (TUM): But what we need is that a student should be able to pick it up quickly, the reason, right?
+
+567
+01:04:27.160 --> 01:04:33.010
+Ralph: Well, let's go ahead and talk about that offline, and I'll tell you where we're thinking is, and we're…
+
+568
+01:04:33.360 --> 01:04:37.049
+Ralph: Where we're at, because it's… we're just starting at this point, so…
+
+569
+01:04:37.470 --> 01:04:41.120
+Ralph: We can talk about things and see, you know, what decisions we want to make.
+
+570
+01:04:41.670 --> 01:04:42.930
+Ralph: But I have no problem collapsing.
+
+571
+01:04:42.930 --> 01:04:43.900
+Isaias (TUM): Sounds good.
+
+572
+01:04:45.340 --> 01:04:49.549
+Isaias (TUM): Right, so if it works out, we can do it as a collaborative effort.
+
+573
+01:04:49.750 --> 01:04:50.500
+Ralph: Sure.
+
+574
+01:04:52.560 --> 01:04:59.600
+Ralph: Well, anyway, I think I took us way off topic, I imagine, but… I, I agree.
+
+575
+01:04:59.600 --> 01:05:05.239
+Isaias (TUM): Actually, actually, this summarizes what the workgroup call was, in case we wanted to discuss that.
+
+576
+01:05:05.240 --> 01:05:06.120
+Ralph: I see, okay.
+
+577
+01:05:10.430 --> 01:05:13.260
+Ralph: So, essentially, Howard and, and.
+
+578
+01:05:13.270 --> 01:05:17.309
+Isaias (TUM): I think nobody is, of course, involved in the European efforts and so on.
+
+579
+01:05:17.530 --> 01:05:24.289
+Isaias (TUM): We want to have a scheduler that students can pick up quickly, and that is designed around dynamic
+
+580
+01:05:24.860 --> 01:05:29.330
+Isaias (TUM): Right. You know, dynamic resources, dynamic processes, and so on.
+
+581
+01:05:29.630 --> 01:05:30.589
+Isaias (TUM): On the ground, though.
+
+582
+01:05:31.190 --> 01:05:31.810
+Ralph: Okay.
+
+583
+01:05:31.950 --> 01:05:37.259
+Isaias (TUM): And using PMIX as an interface, right? Interface for interoperability.
+
+584
+01:05:38.070 --> 01:05:39.590
+Ralph: That's the plan, yeah.
+
+585
+01:05:40.470 --> 01:05:41.330
+Ralph: Okay.
+
+586
+01:05:41.920 --> 01:05:48.430
+Ralph: Alright, so it sounds like we have a plan then, right? We're gonna release 6.0,
+
+587
+01:05:48.550 --> 01:05:50.909
+Ralph: And we're gonna sort of let things…
+
+588
+01:05:51.400 --> 01:05:59.860
+Ralph: quiet down, we'll cancel the meetings. If we have needs to get together, we will send out a thing, and we'll set up a meeting just for that particular topic.
+
+589
+01:06:00.260 --> 01:06:01.280
+Ralph: Does that sound right?
+
+590
+01:06:01.280 --> 01:06:11.710
+Aurelien Bouteiller: Yeah, it's about right. We might, we might still do some quarterlies, but maybe not two days, or maybe not even the full-time amount, but yeah. Maybe cancel the monthlies if we don't have an as well.
+
+591
+01:06:11.990 --> 01:06:13.020
+Ralph: Makes sense.
+
+592
+01:06:13.260 --> 01:06:19.349
+Ralph: And then I'll… I will try and mark up the documentation where it's differing.
+
+593
+01:06:19.600 --> 01:06:26.470
+Ralph: And and then I'll rig that as a prototype. It'll probably take me a couple more weeks before I have that.
+
+594
+01:06:26.890 --> 01:06:32.130
+Ralph: Because I'm only working Pimix Perte things, 3 days a week.
+
+595
+01:06:32.470 --> 01:06:36.539
+Ralph: And not even full days, now. And,
+
+596
+01:06:37.010 --> 01:06:44.050
+Ralph: And then I'll send that link out so people can take a look and see if… what… and make comments about… about the markup.
+
+597
+01:06:44.050 --> 01:06:47.999
+Aurelien Bouteiller: That sounds good, and we can, we can also chime in and try to,
+
+598
+01:06:48.410 --> 01:06:49.920
+Aurelien Bouteiller: We see some problems here.
+
+599
+01:06:50.150 --> 01:06:55.009
+Ralph: Yep, and then the long-term thing for Pimix and Perte…
+
+600
+01:06:55.400 --> 01:06:59.859
+Ralph: It's an evolving thing, so we'll keep the doors open.
+
+601
+01:07:00.180 --> 01:07:03.000
+Ralph: And I think…
+
+602
+01:07:03.380 --> 01:07:15.700
+Ralph: I guess, Aurelian, the question really is, you know, you'd wanted to try and maybe use this more for… or bring this more into the implementation side of things to help deal with these long-term strategic kind of questions.
+
+603
+01:07:15.980 --> 01:07:21.580
+Ralph: Probably the way to do that is to pull them into the… Pimix Monthly Developers Meeting.
+
+604
+01:07:22.190 --> 01:07:28.310
+Ralph: And we might want to talk about next month, because that's only a couple of weeks off.
+
+605
+01:07:28.620 --> 01:07:33.560
+Ralph: Do we need to up the frequency of that while we're trying to resolve those questions?
+
+606
+01:07:33.760 --> 01:07:36.729
+Ralph: Or can we do it on a once-a-month basis?
+
+607
+01:07:37.850 --> 01:07:48.130
+Aurelien Bouteiller: Yeah, I think that's fair. I think we should have everybody that's part of the startup attending the implementation meeting, and well, you know, if they want to, but that would be the expectation.
+
+608
+01:07:48.660 --> 01:07:59.620
+Aurelien Bouteiller: And try to, like, even if it is only for doing pull request reviews and, you know, having a role in the administrative side of the business, like, this is also important, yeah.
+
+609
+01:08:02.120 --> 01:08:03.030
+Ralph: Alright.
+
+610
+01:08:04.580 --> 01:08:06.929
+Ralph: Well, I'm sorry, I, I, I, I, I…
+
+611
+01:08:07.390 --> 01:08:13.469
+Ralph: talk so much, guys. But I appreciate your patience with listening to me, so…
+
+612
+01:08:14.890 --> 01:08:15.530
+Norbert Eicker: Shit.
+
+613
+01:08:15.530 --> 01:08:17.290
+Isaias (TUM): I would.
+
+614
+01:08:17.870 --> 01:08:20.890
+Ralph: Alright, I'll talk to you guys later.
+
+615
+01:08:20.899 --> 01:08:22.049
+Aurelien Bouteiller: See you next time.
+
+616
+01:08:22.049 --> 01:08:23.160
+Ralph: Alright, bye-bye.
+
+617
+01:08:23.160 --> 01:08:25.119
+Isaias (TUM): Alright, thank you. Talk to you. Bye-bye.
+
+618
+01:08:25.240 --> 01:08:26.000
+Isaias (TUM): Sure.
+
